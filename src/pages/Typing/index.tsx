@@ -171,15 +171,19 @@ const App: React.FC = () => {
             <DictChapterButton />
           </div>
           <Switcher />
-          {state.isShowSkip && (
-            <Tooltip content="跳过该词">
+          {!isLoading && !state.isFinished && state.chapterData.words.length > 0 && (
+            <Tooltip content={state.isShowSkip ? '多次错误，可以跳过该词' : '跳过当前词'}>
               <button
-                className={`${
-                  state.isShowSkip ? 'bg-orange-400' : 'invisible w-0 bg-gray-300 px-0 opacity-0'
-                } my-btn-primary transition-all duration-300 `}
+                type="button"
+                aria-label="跳过该词"
+                className={`my-btn-primary transition-colors duration-300 ${
+                  state.isShowSkip
+                    ? 'bg-orange-400 text-white hover:bg-orange-500'
+                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
+                }`}
                 onClick={skipWord}
               >
-                Skip
+                跳过
               </button>
             </Tooltip>
           )}

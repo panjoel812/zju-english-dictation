@@ -169,6 +169,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
         state.isFinished = true
       }
       state.chapterData.index = newIndex
+      state.isShowSkip = false
       break
     }
     case TypingStateActionType.REPEAT_CHAPTER: {

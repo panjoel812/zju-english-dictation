@@ -178,6 +178,20 @@ try {
     }
   })
 
+  await check('select a starting word and skip the current word', async (page) => {
+    const wordList = page.getByRole('button', { name: '单词列表', exact: true })
+    await wordList.click()
+    const drawer = page.getByRole('dialog')
+    await expect(drawer.getByRole('button', { name: '从第 2 个词开始练习', exact: true })).toBeVisible()
+    await drawer.getByRole('button', { name: '从第 2 个词开始练习', exact: true }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await page.getByRole('button', { name: '查看答案', exact: true }).click()
+    await expect(page.getByRole('status')).toContainText('mistaken')
+    await page.getByRole('button', { name: '收起答案', exact: true }).click()
+    await page.getByRole('button', { name: '跳过该词', exact: true }).click()
+    await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
+  })
+
   for (const wholeWordMode of [true, false]) {
     for (const hideWordLength of [true, false]) {
       await check(

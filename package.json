@@ -73,6 +73,7 @@
     "test:display": "node scripts/check-display-regressions.mjs",
     "test:gallery": "node scripts/check-gallery.mjs",
     "import:liberal-arts": "node scripts/import-liberal-arts.mjs",
+    "test:liberal-arts": "node --test scripts/import-liberal-arts.test.mjs",
     "test:book1": "node scripts/check-book1.mjs",
     "test:engineering": "node --test scripts/import-engineering.test.mjs scripts/restore-zju-pos.test.mjs",
     "screenshots:readme": "node scripts/capture-readme.mjs",

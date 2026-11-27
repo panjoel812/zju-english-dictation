@@ -55,16 +55,31 @@ export function parseCsv(source) {
   })
 }
 
+function splitAbbreviation(name) {
+  // Keep the actual vocabulary term as the typing target and show its paired
+  // acronym or full form as a note. This avoids making users type reference text.
+  const acronymSuffix = name.match(/^(.+?)\s+\(([A-Z][A-Z0-9-]{1,8})\)$/)
+  if (acronymSuffix) return { name: acronymSuffix[1], supplement: acronymSuffix[2] }
+
+  const match = name.match(/^([A-Za-z0-9]{2,8})\s+\(([^()]+)\)$/)
+  if (!match) return { name, supplement: undefined }
+  return { name: match[1], supplement: match[2].trim() }
+}
+
 export function buildDictionaries(rows) {
   const units = Array.from({ length: 8 }, (_, index) => ({ unit: index + 1, words: [] }))
   const seen = new Set()
   for (const row of rows) {
-    const name = row.english.trim()
+    const parsed = splitAbbreviation(row.english.trim())
+    const name = parsed.name
     const key = name.toLocaleLowerCase()
     if (seen.has(key)) throw new Error(`Duplicate vocabulary item: ${name}`)
     seen.add(key)
     const translation = row.pos ? `${row.pos} ${row.chinese.trim()}` : row.chinese.trim()
-    units[Number(row.unit) - 1].words.push({ name, trans: [translation] })
+    units[Number(row.unit) - 1].words.push({
+      name,
+      trans: [translation, ...(parsed.supplement ? [`词条补充：${parsed.supplement}`] : [])],
+    })
   }
   return units
 }

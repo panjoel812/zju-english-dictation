@@ -2,7 +2,7 @@
   {
     "name": "Seminar",
     "trans": [
-      "(大学）讨论课"
+      "das（中性） · (大学）讨论课"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Unterrichtsraum",
     "trans": [
-      "教室"
+      "der（阳性） · 教室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Hörsaal",
     "trans": [
-      "(大学里的）阶梯教室"
+      "der（阳性） · (大学里的）阶梯教室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Umwandlung",
     "trans": [
-      "转变，转换"
+      "die（阴性） · 转变，转换"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Magisterstudiengang",
     "trans": [
-      "研究生学习"
+      "der（阳性） · 研究生学习"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Bachelor",
     "trans": [
-      "本科学位"
+      "der（阳性） · 本科学位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Master",
     "trans": [
-      "硕士学位"
+      "der（阳性） · 硕士学位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Veränderung",
     "trans": [
-      "变化"
+      "die（阴性） · 变化"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Vergleichbarkeit",
     "trans": [
-      "可比性"
+      "die（阴性） · 可比性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Anerkennung",
     "trans": [
-      "认可，承认"
+      "die（阴性） · 认可，承认"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Maßstab",
     "trans": [
-      "标准，准则"
+      "der（阳性） · 标准，准则"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Semester",
     "trans": [
-      "学期"
+      "das（中性） · 学期"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Eigenständigkeit",
     "trans": [
-      "独立性"
+      "die（阴性） · 独立性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Diskussionsfreudigkeit",
     "trans": [
-      "积极讨论"
+      "die（阴性） · 积极讨论"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Argumentationsstärke",
     "trans": [
-      "陈述理由的能力"
+      "die（阴性） · 陈述理由的能力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Gestaltung",
     "trans": [
-      "组织，设置"
+      "die（阴性） · 组织，设置"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Studienplan",
     "trans": [
-      "学习计划"
+      "der（阳性） · 学习计划"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Studienjahr",
     "trans": [
-      "学年"
+      "das（中性） · 学年"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Vorlesungszeit",
     "trans": [
-      "上课时间"
+      "die（阴性） · 上课时间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Forschung",
     "trans": [
-      "研究"
+      "die（阴性） · 研究"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Studiengebühr",
     "trans": [
-      "学费"
+      "die（阴性） · 学费"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Entscheidungshoheit",
     "trans": [
-      "决定权"
+      "die（阴性） · 决定权"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Bildungsfrage",
     "trans": [
-      "教育问题"
+      "die（阴性） · 教育问题"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Semesterbeitrag",
     "trans": [
-      "学期杂费"
+      "der（阳性） · 学期杂费"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Dozent",
     "trans": [
-      "讲师"
+      "der（阳性） · 讲师"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Vermittlung",
     "trans": [
-      "介绍"
+      "die（阴性） · 介绍"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Studentenwerk",
     "trans": [
-      "学生会"
+      "das（中性） · 学生会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Anzahl",
     "trans": [
-      "数目，数量"
+      "die（阴性） · 数目，数量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Nachteil",
     "trans": [
-      "缺点，短处"
+      "der（阳性） · 缺点，短处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Tipp",
     "trans": [
-      "忠告，好建议"
+      "der（阳性） · 忠告，好建议"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Kassette",
     "trans": [
-      "盒式录音带"
+      "die（阴性） · 盒式录音带"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Notiz",
     "trans": [
-      "笔记"
+      "die（阴性） · 笔记"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Regen",
     "trans": [
-      "下雨"
+      "der（阳性） · 下雨"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Germanistik",
     "trans": [
-      "日耳曼语言文学"
+      "die（阴性） · 日耳曼语言文学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Folge",
     "trans": [
-      "结果，后果"
+      "die（阴性） · 结果，后果"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Wohnungsnot",
     "trans": [
-      "住房紧张，住房缺乏"
+      "die（阴性） · 住房紧张，住房缺乏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Bewerber",
     "trans": [
-      "申请人，求职者"
+      "der（阳性） · 申请人，求职者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Teilnehmer",
     "trans": [
-      "参加者，参与者"
+      "der（阳性） · 参加者，参与者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Literatur",
     "trans": [
-      "文献，文学"
+      "die（阴性） · 文献，文学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Chinesin",
     "trans": [
-      "中国人（女）"
+      "die（阴性） · 中国人（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Bewohner",
     "trans": [
-      "住户"
+      "der（阳性） · 住户"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Heimweh",
     "trans": [
-      "想家，思乡"
+      "das（中性） · 想家，思乡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Niederländerin",
     "trans": [
-      "荷兰人（女）"
+      "die（阴性） · 荷兰人（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Betriebswirtschaftslehre",
     "trans": [
-      "企业经济管理"
+      "die（阴性） · 企业经济管理"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Fachbereich",
     "trans": [
-      "专业领域，专业范围"
+      "der（阳性） · 专业领域，专业范围"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Gegenbesuch",
     "trans": [
-      "回访"
+      "der（阳性） · 回访"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Einschreibegebühr",
     "trans": [
-      "注册费"
+      "die（阴性） · 注册费"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Auslandsamt",
     "trans": [
-      "外事局，外事处"
+      "das（中性） · 外事局，外事处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Austausch",
     "trans": [
-      "交换"
+      "der（阳性） · 交换"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Unterkunft",
     "trans": [
-      "住处"
+      "die（阴性） · 住处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Einschreibung",
     "trans": [
-      "注册"
+      "die（阴性） · 注册"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Anmeldung",
     "trans": [
-      "登记，报名（处）"
+      "die（阴性） · 登记，报名（处）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1055,7 +1055,7 @@
   {
     "name": "Mitbewohnerin",
     "trans": [
-      "同屋（或同室）居住者（女）"
+      "die（阴性） · 同屋（或同室）居住者（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1068,7 +1068,7 @@
   {
     "name": "Unterschied",
     "trans": [
-      "区别"
+      "der（阳性） · 区别"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Klausur",
     "trans": [
-      "笔试"
+      "die（阴性） · 笔试"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Kölsch",
     "trans": [
-      "科隆啤酒"
+      "das（中性） · 科隆啤酒"
     ],
     "usphone": "",
     "ukphone": "",

@@ -2,7 +2,7 @@
   {
     "name": "Europa",
     "trans": [
-      "欧洲"
+      "die（阴性） · 欧洲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Bundesrepublik",
     "trans": [
-      "联邦共和国"
+      "die（阴性） · 联邦共和国"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Fläche",
     "trans": [
-      "面积"
+      "die（阴性） · 面积"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Quadratkilometer",
     "trans": [
-      "平方公里"
+      "der（阳性） · 平方公里"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Einwohner",
     "trans": [
-      "居民"
+      "der（阳性） · 居民"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Ausdehnung",
     "trans": [
-      "延伸"
+      "die（阴性） · 延伸"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Bevölkerungsdichte",
     "trans": [
-      "人口密集度"
+      "die（阴性） · 人口密集度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Nachbarland",
     "trans": [
-      "邻国"
+      "das（中性） · 邻国"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Mitte",
     "trans": [
-      "中间，中部"
+      "die（阴性） · 中间，中部"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Bundesstaat",
     "trans": [
-      "联邦制国家"
+      "der（阳性） · 联邦制国家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Bundesland",
     "trans": [
-      "联邦州"
+      "das（中性） · 联邦州"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Niederlande",
     "trans": [
-      "荷兰"
+      "die（复数） · 荷兰"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Vergleich",
     "trans": [
-      "S. 比较"
+      "der（阳性） · S. 比较"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Alpen",
     "trans": [
-      "阿尔卑斯山脉"
+      "die（复数） · 阿尔卑斯山脉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Tiefland",
     "trans": [
-      "低地"
+      "das（中性） · 低地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Donau",
     "trans": [
-      "多瑙河"
+      "die（阴性） · 多瑙河"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Gebirge",
     "trans": [
-      "山脉"
+      "das（中性） · 山脉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Zugspitze",
     "trans": [
-      "楚格峰"
+      "die（阴性） · 楚格峰"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Bodensee",
     "trans": [
-      "博登湖"
+      "der（阳性） · 博登湖"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Grenze",
     "trans": [
-      "边界，界限；限度"
+      "die（阴性） · 边界，界限；限度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Rhein",
     "trans": [
-      "莱茵河"
+      "der（阳性） · 莱茵河"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Elbe",
     "trans": [
-      "易北河"
+      "die（阴性） · 易北河"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Klima",
     "trans": [
-      "气候"
+      "das（中性） · 气候"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Temperatur",
     "trans": [
-      "温度"
+      "die（阴性） · 温度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Grad",
     "trans": [
-      "度"
+      "der（阳性） · 度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Celsius",
     "trans": [
-      "摄氏"
+      "das（中性） · 摄氏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Durchschnitt",
     "trans": [
-      "S. 平均"
+      "der（阳性） · S. 平均"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Schnee",
     "trans": [
-      "雪"
+      "der（阳性） · 雪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Industriegebiet",
     "trans": [
-      "工业区"
+      "das（中性） · 工业区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Muttersprache",
     "trans": [
-      "母语"
+      "die（阴性） · 母语"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Teil",
     "trans": [
-      "部分"
+      "der（阳性） · 部分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Schweizer",
     "trans": [
-      "瑞士人"
+      "der（阳性） · 瑞士人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Grenzgebiet",
     "trans": [
-      "边境地区"
+      "das（中性） · 边境地区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Minderheit",
     "trans": [
-      "S. 少数"
+      "die（阴性） · S. 少数"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Transitland",
     "trans": [
-      "中转国家，过境国家"
+      "das（中性） · 中转国家，过境国家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Produkt",
     "trans": [
-      "产品"
+      "das（中性） · 产品"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Dokument",
     "trans": [
-      "文件，文献，证书"
+      "das（中性） · 文件，文献，证书"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Erholungsort",
     "trans": [
-      "休养之地"
+      "der（阳性） · 休养之地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Sportanlage",
     "trans": [
-      "体育设施"
+      "die（阴性） · 体育设施"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Bergbahn",
     "trans": [
-      "登山铁道，登山缆车"
+      "die（阴性） · 登山铁道，登山缆车"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Vorliebe",
     "trans": [
-      "偏爱，爱好"
+      "die（阴性） · 偏爱，爱好"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "TV-Programm",
     "trans": [
-      "电视节目"
+      "das（中性） · 电视节目"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Information",
     "trans": [
-      "信息，资料"
+      "die（阴性） · 信息，资料"
     ],
     "usphone": "",
     "ukphone": "",

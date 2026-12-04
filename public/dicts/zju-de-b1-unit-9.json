@@ -2,7 +2,7 @@
   {
     "name": "Körper",
     "trans": [
-      "身体，躯体"
+      "der（阳性） · 身体，躯体"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Gesundheit",
     "trans": [
-      "健康"
+      "die（阴性） · 健康"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Kopf",
     "trans": [
-      "头，顶端"
+      "der（阳性） · 头，顶端"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Ohr",
     "trans": [
-      "耳，耳朵"
+      "das（中性） · 耳，耳朵"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Bein",
     "trans": [
-      "腿"
+      "das（中性） · 腿"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Bauch",
     "trans": [
-      "腹部，肚子"
+      "der（阳性） · 腹部，肚子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Zahn",
     "trans": [
-      "牙，牙齿"
+      "der（阳性） · 牙，牙齿"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Schmerz",
     "trans": [
-      "疼痛，痛苦（名词）"
+      "der（阳性） · 疼痛，痛苦（名词）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Gemeinschaftspraxis",
     "trans": [
-      "联合诊所"
+      "die（阴性） · 联合诊所"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Versichertenkarte",
     "trans": [
-      "（医疗）保险卡"
+      "die（阴性） · （医疗）保险卡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Magen",
     "trans": [
-      "胃，胃部"
+      "der（阳性） · 胃，胃部"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Sprechstundenhilfe",
     "trans": [
-      "门诊医生女助理"
+      "die（阴性） · 门诊医生女助理"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Wartezimmer",
     "trans": [
-      "候诊室"
+      "das（中性） · 候诊室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Meinung",
     "trans": [
-      "看法，意见，观点"
+      "die（阴性） · 看法，意见，观点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Krankenhaus",
     "trans": [
-      "医院"
+      "das（中性） · 医院"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Sorge",
     "trans": [
-      "忧虑，担心"
+      "die（阴性） · 忧虑，担心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Sprechzimmer",
     "trans": [
-      "诊疗室"
+      "das（中性） · 诊疗室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Hals",
     "trans": [
-      "脖子，咽喉"
+      "der（阳性） · 脖子，咽喉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Schnupfen",
     "trans": [
-      "伤风，感冒；流鼻涕"
+      "der（阳性） · 伤风，感冒；流鼻涕"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Husten",
     "trans": [
-      "咳嗽"
+      "der（阳性） · 咳嗽"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Fieber",
     "trans": [
-      "发热，发烧"
+      "das（中性） · 发热，发烧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Grad",
     "trans": [
-      "度，度数，角度；程度"
+      "der（阳性） · 度，度数，角度；程度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Medikament",
     "trans": [
-      "药，药物"
+      "das（中性） · 药，药物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Apotheke",
     "trans": [
-      "药房，药店"
+      "die（阴性） · 药房，药店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Erkältung",
     "trans": [
-      "感冒，着凉（名词）"
+      "die（阴性） · 感冒，着凉（名词）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Recht",
     "trans": [
-      "说得对，做得对"
+      "das（中性） · 说得对，做得对"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Oberkörper",
     "trans": [
-      "上身"
+      "der（阳性） · 上身"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Grippe",
     "trans": [
-      "流行性感冒"
+      "die（阴性） · 流行性感冒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Arm",
     "trans": [
-      "（胳）臂"
+      "der（阳性） · （胳）臂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Cyberdoktor",
     "trans": [
-      "虚拟（网上）医生"
+      "der（阳性） · 虚拟（网上）医生"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Leser",
     "trans": [
-      "读者"
+      "der（阳性） · 读者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Frage",
     "trans": [
-      "问题，提问"
+      "die（阴性） · 问题，提问"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Krankheit",
     "trans": [
-      "病，疾病"
+      "die（阴性） · 病，疾病"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Schlaflosigkeit",
     "trans": [
-      "失眠"
+      "die（阴性） · 失眠"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Rücken",
     "trans": [
-      "背"
+      "der（阳性） · 背"
     ],
     "usphone": "",
     "ukphone": "",

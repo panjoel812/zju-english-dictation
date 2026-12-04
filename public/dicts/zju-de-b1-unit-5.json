@@ -2,7 +2,7 @@
   {
     "name": "Käse",
     "trans": [
-      "奶酪"
+      "der（阳性） · 奶酪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Bier",
     "trans": [
-      "啤酒"
+      "das（中性） · 啤酒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Wurst",
     "trans": [
-      "香肠"
+      "die（阴性） · 香肠"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Reis",
     "trans": [
-      "米饭"
+      "der（阳性） · 米饭"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Kartoffel",
     "trans": [
-      "土豆，马铃薯"
+      "die（阴性） · 土豆，马铃薯"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Milch",
     "trans": [
-      "奶，牛奶"
+      "die（阴性） · 奶，牛奶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Brot",
     "trans": [
-      "面包"
+      "das（中性） · 面包"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Brötchen",
     "trans": [
-      "小面包"
+      "das（中性） · 小面包"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Fleisch",
     "trans": [
-      "肉"
+      "das（中性） · 肉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Fisch",
     "trans": [
-      "鱼"
+      "der（阳性） · 鱼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Ei",
     "trans": [
-      "鸡蛋"
+      "das（中性） · 鸡蛋"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Restaurant",
     "trans": [
-      "餐厅，餐馆"
+      "das（中性） · 餐厅，餐馆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Speisekarte",
     "trans": [
-      "菜单"
+      "die（阴性） · 菜单"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Schnitzel",
     "trans": [
-      "肉排，煎猪排"
+      "der（阳性） / das（中性） · 肉排，煎猪排"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Pommes Frites",
     "trans": [
-      "油炸土豆条"
+      "die（复数） · 油炸土豆条"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Schweinebraten",
     "trans": [
-      "煎猪肉"
+      "der（阳性） · 煎猪肉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Klößchen",
     "trans": [
-      "小丸子"
+      "das（中性） · 小丸子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Rindersteak",
     "trans": [
-      "牛排"
+      "das（中性） · 牛排"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Bratkartoffeln",
     "trans": [
-      "油煎土豆"
+      "die（复数） · 油煎土豆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Salat",
     "trans": [
-      "色拉，生菜"
+      "der（阳性） · 色拉，生菜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Zwiebel",
     "trans": [
-      "洋葱"
+      "die（阴性） · 洋葱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Suppe",
     "trans": [
-      "汤"
+      "die（阴性） · 汤"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Vorspeise",
     "trans": [
-      "头盘，冷盘"
+      "die（阴性） · 头盘，冷盘"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Kellner",
     "trans": [
-      "（餐厅）服务员（男）"
+      "der（阳性） · （餐厅）服务员（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Kellnerin",
     "trans": [
-      "（餐厅）服务员（女）"
+      "die（阴性） · （餐厅）服务员（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Saft",
     "trans": [
-      "汁，果汁，菜汁"
+      "der（阳性） · 汁，果汁，菜汁"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Appetit",
     "trans": [
-      "食欲，胃口"
+      "der（阳性） · 食欲，胃口"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Prost",
     "trans": [
-      "Int. 干杯"
+      "das（中性） · Int. 干杯"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Atmosphäre",
     "trans": [
-      "气氛，环境，大气(层)"
+      "die（阴性） · 气氛，环境，大气(层)"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Nachtisch",
     "trans": [
-      "饭后甜点"
+      "der（阳性） · 饭后甜点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Euro",
     "trans": [
-      "欧元"
+      "der（阳性） · 欧元"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Getränk",
     "trans": [
-      "饮料"
+      "das（中性） · 饮料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Hauptgericht",
     "trans": [
-      "正餐，主食"
+      "das（中性） · 正餐，主食"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Sprite",
     "trans": [
-      "雪碧"
+      "die（阴性） · 雪碧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Fanta",
     "trans": [
-      "芬达"
+      "die（阴性） · 芬达"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Tee",
     "trans": [
-      "茶，茶叶"
+      "der（阳性） · 茶，茶叶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Wein",
     "trans": [
-      "葡萄酒"
+      "der（阳性） · 葡萄酒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Pudding",
     "trans": [
-      "布丁（甜点心）"
+      "der（阳性） · 布丁（甜点心）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Cent",
     "trans": [
-      "欧分"
+      "der（阳性） · 欧分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Blume",
     "trans": [
-      "花，花朵"
+      "die（阴性） · 花，花朵"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Kamera",
     "trans": [
-      "摄影机，照相机"
+      "die（阴性） · 摄影机，照相机"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Flasche",
     "trans": [
-      "瓶"
+      "die（阴性） · 瓶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Spiegel",
     "trans": [
-      "镜子"
+      "der（阳性） · 镜子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Tasse",
     "trans": [
-      "（有柄的）瓷杯子"
+      "die（阴性） · （有柄的）瓷杯子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Kühlschrank",
     "trans": [
-      "冰箱"
+      "der（阳性） · 冰箱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Kuchen",
     "trans": [
-      "糕点，糕饼"
+      "der（阳性） · 糕点，糕饼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Schlüssel",
     "trans": [
-      "钥匙；答案"
+      "der（阳性） · 钥匙；答案"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Stern",
     "trans": [
-      "星星；明星"
+      "der（阳性） · 星星；明星"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Himmel",
     "trans": [
-      "天空"
+      "der（阳性） · 天空"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Arzt",
     "trans": [
-      "医生，大夫"
+      "der（阳性） · 医生，大夫"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Orange",
     "trans": [
-      "橙子"
+      "die（阴性） · 橙子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Cappuccino",
     "trans": [
-      "卡布奇诺咖啡"
+      "der（阳性） · 卡布奇诺咖啡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Zitrone",
     "trans": [
-      "柠檬"
+      "die（阴性） · 柠檬"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1094,7 +1094,7 @@
   {
     "name": "Küche",
     "trans": [
-      "菜肴，饭菜；烹调术；厨房"
+      "die（阴性） · 菜肴，饭菜；烹调术；厨房"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Spezialität",
     "trans": [
-      "特色菜，特产"
+      "die（阴性） · 特色菜，特产"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1133,7 +1133,7 @@
   {
     "name": "Norden",
     "trans": [
-      "北方"
+      "der（阳性） · 北方"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1211,7 +1211,7 @@
   {
     "name": "Käsespätzle",
     "trans": [
-      "奶酪面疙瘩"
+      "die（复数） · 奶酪面疙瘩"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1224,7 +1224,7 @@
   {
     "name": "Maultasche",
     "trans": [
-      "饺子"
+      "die（阴性） · 饺子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1237,7 +1237,7 @@
   {
     "name": "Rostbratwurst",
     "trans": [
-      "烤香肠"
+      "die（阴性） · 烤香肠"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1276,7 +1276,7 @@
   {
     "name": "Sorte",
     "trans": [
-      "种类，品种"
+      "die（阴性） · 种类，品种"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1354,7 +1354,7 @@
   {
     "name": "Schnellimbiss",
     "trans": [
-      "小吃店"
+      "der（阳性） · 小吃店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1367,7 +1367,7 @@
   {
     "name": "Snackbar",
     "trans": [
-      "快餐店"
+      "die（阴性） · 快餐店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1380,7 +1380,7 @@
   {
     "name": "Ketchup",
     "trans": [
-      "番茄酱"
+      "der（阳性） / das（中性） · 番茄酱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1393,7 +1393,7 @@
   {
     "name": "Pizza",
     "trans": [
-      "比萨饼"
+      "die（阴性） · 比萨饼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1406,7 +1406,7 @@
   {
     "name": "Frühstück",
     "trans": [
-      "早餐，早点"
+      "das（中性） · 早餐，早点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1419,7 +1419,7 @@
   {
     "name": "Müsli",
     "trans": [
-      "混合麦片"
+      "das（中性） · 混合麦片"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1432,7 +1432,7 @@
   {
     "name": "Marmelade",
     "trans": [
-      "果酱"
+      "die（阴性） · 果酱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1445,7 +1445,7 @@
   {
     "name": "Honig",
     "trans": [
-      "蜂蜜"
+      "der（阳性） · 蜂蜜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1458,7 +1458,7 @@
   {
     "name": "Kantine",
     "trans": [
-      "（企业、兵营等的）公共食堂"
+      "die（阴性） · （企业、兵营等的）公共食堂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1471,7 +1471,7 @@
   {
     "name": "Cafeteria",
     "trans": [
-      "自助餐馆（或咖啡馆）"
+      "die（阴性） · 自助餐馆（或咖啡馆）"
     ],
     "usphone": "",
     "ukphone": "",

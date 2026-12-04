@@ -2,7 +2,7 @@
   {
     "name": "Nachricht",
     "trans": [
-      "新闻；消息"
+      "die（阴性） · 新闻；消息"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Webseite",
     "trans": [
-      "网页"
+      "die（阴性） · 网页"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Job",
     "trans": [
-      "工作，职业"
+      "der（阳性） · 工作，职业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Ding",
     "trans": [
-      "事物，东西"
+      "das（中性） · 事物，东西"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Arbeitsstelle",
     "trans": [
-      "工作职位"
+      "die（阴性） · 工作职位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Programm",
     "trans": [
-      "程序；节目；计划"
+      "das（中性） · 程序；节目；计划"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Datei",
     "trans": [
-      "资料，数据"
+      "die（阴性） · 资料，数据"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Mausklick",
     "trans": [
-      "点击鼠标"
+      "der（阳性） · 点击鼠标"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Abruf",
     "trans": [
-      "S. 取用（信息），调用（数据）"
+      "der（阳性） · S. 取用（信息），调用（数据）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Ergebnis",
     "trans": [
-      "结果，成果，成绩"
+      "das（中性） · 结果，成果，成绩"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Computerfachmann",
     "trans": [
-      "电脑专家"
+      "der（阳性） · 电脑专家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Landkarte",
     "trans": [
-      "地图"
+      "die（阴性） · 地图"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Arbeitsamt",
     "trans": [
-      "劳动局，劳工局"
+      "das（中性） · 劳动局，劳工局"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Maschine",
     "trans": [
-      "机器"
+      "die（阴性） · 机器"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Apparat",
     "trans": [
-      "装置，器械，仪器，器材"
+      "der（阳性） · 装置，器械，仪器，器材"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Tätigkeit",
     "trans": [
-      "活动，工作"
+      "die（阴性） · 活动，工作"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Pilot",
     "trans": [
-      "飞行员"
+      "der（阳性） · 飞行员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Altersgruppe",
     "trans": [
-      "年龄组，年龄段"
+      "die（阴性） · 年龄组，年龄段"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Lehrling",
     "trans": [
-      "学徒，徒工"
+      "der（阳性） · 学徒，徒工"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Auflage",
     "trans": [
-      "印数；印次"
+      "die（阴性） · 印数；印次"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Suchfunktion",
     "trans": [
-      "搜索功能"
+      "die（阴性） · 搜索功能"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Zitat",
     "trans": [
-      "引文，引语"
+      "das（中性） · 引文，引语"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Taschenbuch",
     "trans": [
-      "袖珍本，简装本"
+      "das（中性） · 袖珍本，简装本"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Speicher",
     "trans": [
-      "存储器，存储设备"
+      "der（阳性） · 存储器，存储设备"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Inhalt",
     "trans": [
-      "内容"
+      "der（阳性） · 内容"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Display",
     "trans": [
-      "显示器，显示面板"
+      "das（中性） · 显示器，显示面板"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Oberseite",
     "trans": [
-      "上面"
+      "die（阴性） · 上面"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Kunde",
     "trans": [
-      "顾客，客户"
+      "der（阳性） · 顾客，客户"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Stärke",
     "trans": [
-      "强项，特长，优点"
+      "die（阴性） · 强项，特长，优点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Vorteil",
     "trans": [
-      "好处，优点，利益"
+      "der（阳性） · 好处，优点，利益"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Verbreitung",
     "trans": [
-      "推广，流行，传播"
+      "die（阴性） · 推广，流行，传播"
     ],
     "usphone": "",
     "ukphone": "",

@@ -2,7 +2,7 @@
   {
     "name": "Stock",
     "trans": [
-      "楼层"
+      "der（阳性） · 楼层"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Kaufhaus",
     "trans": [
-      "百货大楼，百货商店"
+      "das（中性） · 百货大楼，百货商店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Sportbekleidung",
     "trans": [
-      "运动服"
+      "die（阴性） · 运动服"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Gerät",
     "trans": [
-      "器具，器械，用具"
+      "das（中性） · 器具，器械，用具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Dame",
     "trans": [
-      "女士"
+      "die（阴性） · 女士"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Toilette",
     "trans": [
-      "厕所，洗手间"
+      "die（阴性） · 厕所，洗手间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Schreibware",
     "trans": [
-      "文具，办公用品"
+      "die（阴性） · 文具，办公用品"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Zeitschrift",
     "trans": [
-      "杂志，期刊"
+      "die（阴性） · 杂志，期刊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Haushalt",
     "trans": [
-      "家政，家务"
+      "der（阳性） · 家政，家务"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Geschenk",
     "trans": [
-      "礼物"
+      "das（中性） · 礼物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Mütze",
     "trans": [
-      "（无帽檐的）帽子，便帽"
+      "die（阴性） · （无帽檐的）帽子，便帽"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Mädchen",
     "trans": [
-      "少女，姑娘"
+      "das（中性） · 少女，姑娘"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Etage",
     "trans": [
-      "楼层"
+      "die（阴性） · 楼层"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Farbe",
     "trans": [
-      "颜色"
+      "die（阴性） · 颜色"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Kasse",
     "trans": [
-      "付款处"
+      "die（阴性） · 付款处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "September",
     "trans": [
-      "九月"
+      "der（阳性） · 九月"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Glückwunsch",
     "trans": [
-      "庆祝，祝贺"
+      "der（阳性） · 庆祝，祝贺"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Pullover",
     "trans": [
-      "套头毛衣，套衫"
+      "der（阳性） · 套头毛衣，套衫"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Leute",
     "trans": [
-      "人们"
+      "die（复数） · 人们"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Spaziergang",
     "trans": [
-      "散步"
+      "der（阳性） · 散步"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Fahrstuhl",
     "trans": [
-      "电梯"
+      "der（阳性） · 电梯"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Couch",
     "trans": [
-      "长沙发椅，睡椅"
+      "der（阳性） / die（阴性） · 长沙发椅，睡椅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Weihnachten",
     "trans": [
-      "圣诞节"
+      "das（中性） · 圣诞节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Hochzeit",
     "trans": [
-      "婚礼"
+      "die（阴性） · 婚礼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -650,9 +650,9 @@
     "sourceNotes": ""
   },
   {
-    "name": "Erflog",
+    "name": "Erfolg",
     "trans": [
-      "成功，成就"
+      "der（阳性） · 成功，成就"
     ],
     "usphone": "",
     "ukphone": "",
@@ -660,12 +660,13 @@
     "sourceSheet": "B1E7",
     "sourceMeaning": "成功，成就",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "Erflog"
   },
   {
     "name": "Reise",
     "trans": [
-      "旅行"
+      "die（阴性） · 旅行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +679,7 @@
   {
     "name": "Fahrt",
     "trans": [
-      "旅行，行程"
+      "die（阴性） · 旅行，行程"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +692,7 @@
   {
     "name": "Besserung",
     "trans": [
-      "好转，改变，变好"
+      "die（阴性） · 好转，改变，变好"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +705,7 @@
   {
     "name": "Vergnügen",
     "trans": [
-      "愉快，高兴；娱乐，消遣"
+      "das（中性） · 愉快，高兴；娱乐，消遣"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +718,7 @@
   {
     "name": "Wochenende",
     "trans": [
-      "周末"
+      "das（中性） · 周末"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +731,7 @@
   {
     "name": "Wörterbuch",
     "trans": [
-      "字典"
+      "das（中性） · 字典"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +757,7 @@
   {
     "name": "Theater",
     "trans": [
-      "剧院"
+      "das（中性） · 剧院"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +783,7 @@
   {
     "name": "Übergabe",
     "trans": [
-      "递交，交出"
+      "die（阴性） · 递交，交出"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +796,7 @@
   {
     "name": "Gastgeber",
     "trans": [
-      "主人（男）"
+      "der（阳性） · 主人（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +809,7 @@
   {
     "name": "Gastgeberin",
     "trans": [
-      "主人（女）"
+      "die（阴性） · 主人（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +822,7 @@
   {
     "name": "Begrüßung",
     "trans": [
-      "迎接，问候"
+      "die（阴性） · 迎接，问候"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +848,7 @@
   {
     "name": "Freude",
     "trans": [
-      "愉快，高兴，快乐"
+      "die（阴性） · 愉快，高兴，快乐"
     ],
     "usphone": "",
     "ukphone": "",

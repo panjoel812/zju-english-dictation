@@ -2,7 +2,7 @@
   {
     "name": "Maskottchen",
     "trans": [
-      "吉祥物"
+      "das（中性） · 吉祥物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Phase",
     "trans": [
-      "阶段，时期"
+      "die（阴性） · 阶段，时期"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Kandidatur",
     "trans": [
-      "竞选，候选"
+      "die（阴性） · 竞选，候选"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Kandidat",
     "trans": [
-      "候选人"
+      "der（阳性） · 候选人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Schluss",
     "trans": [
-      "结束，结尾"
+      "der（阳性） · 结束，结尾"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Sieger",
     "trans": [
-      "胜利者，获胜者"
+      "der（阳性） · 胜利者，获胜者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Abstimmung",
     "trans": [
-      "表决"
+      "die（阴性） · 表决"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Persönlichkeit",
     "trans": [
-      "人物，人士"
+      "die（阴性） · 人物，人士"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Philosoph",
     "trans": [
-      "哲学家，思想家"
+      "der（阳性） · 哲学家，思想家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Publikum",
     "trans": [
-      "公众，观众，听众"
+      "das（中性） · 公众，观众，听众"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Sekunde",
     "trans": [
-      "秒"
+      "die（阴性） · 秒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Foul",
     "trans": [
-      "犯规"
+      "das（中性） · 犯规"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Strafraum",
     "trans": [
-      "禁区"
+      "der（阳性） · 禁区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Schiedsrichter",
     "trans": [
-      "裁判员"
+      "der（阳性） · 裁判员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Nerv",
     "trans": [
-      "神经"
+      "der（阳性） · 神经"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Schlägerei",
     "trans": [
-      "厮打，格斗"
+      "die（阴性） · 厮打，格斗"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Gegenstand",
     "trans": [
-      "物件，东西，对象"
+      "der（阳性） · 物件，东西，对象"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Popularität",
     "trans": [
-      "普及，流行"
+      "die（阴性） · 普及，流行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Profi",
     "trans": [
-      "职业选手"
+      "der（阳性） · 职业选手"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Jahrhundert",
     "trans": [
-      "一百年，世纪"
+      "das（中性） · 一百年，世纪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Bogen",
     "trans": [
-      "弓；弧线；纸张"
+      "der（阳性） · 弓；弧线；纸张"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Verband",
     "trans": [
-      "协会，联合会"
+      "der（阳性） · 协会，联合会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Dach",
     "trans": [
-      "屋顶"
+      "das（中性） · 屋顶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Träger",
     "trans": [
-      "搬运者；承担者；获得者"
+      "der（阳性） · 搬运者；承担者；获得者"
     ],
     "usphone": "",
     "ukphone": "",

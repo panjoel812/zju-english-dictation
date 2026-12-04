@@ -2,7 +2,7 @@
   {
     "name": "Fest",
     "trans": [
-      "节日，庆祝活动"
+      "das（中性） · 节日，庆祝活动"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Feiertag",
     "trans": [
-      "节假日，节日"
+      "der（阳性） · 节假日，节日"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Karneval",
     "trans": [
-      "狂欢节"
+      "der（阳性） · 狂欢节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Valentinstag",
     "trans": [
-      "情人节"
+      "der（阳性） · 情人节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Advent",
     "trans": [
-      "基督降临节"
+      "der（阳性） · 基督降临节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Weihnachtsfest",
     "trans": [
-      "圣诞节"
+      "das（中性） · 圣诞节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Adventskranz",
     "trans": [
-      "基督降临节枞树花环"
+      "der（阳性） · 基督降临节枞树花环"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Kerze",
     "trans": [
-      "蜡烛"
+      "die（阴性） · 蜡烛"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Adventskalender",
     "trans": [
-      "基督降临节日历"
+      "der（阳性） · 基督降临节日历"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Liebe",
     "trans": [
-      "爱，爱情"
+      "die（阴性） · 爱，爱情"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Weihnachtsbaum",
     "trans": [
-      "圣诞树"
+      "der（阳性） · 圣诞树"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Tannenbaum",
     "trans": [
-      "枞树"
+      "der（阳性） · 枞树"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Hoffnung",
     "trans": [
-      "希望，期望"
+      "die（阴性） · 希望，期望"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Ende",
     "trans": [
-      "结束，尽头"
+      "das（中性） · 结束，尽头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Weihnachtsmann",
     "trans": [
-      "圣诞老人"
+      "der（阳性） · 圣诞老人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Neujahr",
     "trans": [
-      "新年"
+      "das（中性） · 新年"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Jahreswechsel",
     "trans": [
-      "两年相交之际"
+      "der（阳性） · 两年相交之际"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Silvester",
     "trans": [
-      "除夕"
+      "der（阳性） / das（中性） · 除夕"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Feuerwerk",
     "trans": [
-      "烟火，礼花"
+      "das（中性） · 烟火，礼花"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Rakete",
     "trans": [
-      "焰火；火箭"
+      "die（阴性） · 焰火；火箭"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Knaller",
     "trans": [
-      "鞭炮"
+      "der（阳性） · 鞭炮"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Sekt",
     "trans": [
-      "香槟酒"
+      "der（阳性） · 香槟酒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Oktoberfest",
     "trans": [
-      "慕尼黑十月啤酒节"
+      "das（中性） · 慕尼黑十月啤酒节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Volksfest",
     "trans": [
-      "民间节日"
+      "das（中性） · 民间节日"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Brathähnchen",
     "trans": [
-      "烤鸡"
+      "das（中性） · 烤鸡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Bratwürstchen",
     "trans": [
-      "烤肠"
+      "das（中性） · 烤肠"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Blasmusik",
     "trans": [
-      "管乐"
+      "die（阴性） · 管乐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Höhepunkt",
     "trans": [
-      "顶点，高潮"
+      "der（阳性） · 顶点，高潮"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Umzug",
     "trans": [
-      "游行"
+      "der（阳性） · 游行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Rheinland",
     "trans": [
-      "莱茵河地区"
+      "das（中性） · 莱茵河地区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Fasching",
     "trans": [
-      "狂欢节"
+      "der（阳性） · 狂欢节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Frühling",
     "trans": [
-      "春天，春季"
+      "der（阳性） · 春天，春季"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Rosenmontag",
     "trans": [
-      "玫瑰星期一"
+      "der（阳性） · 玫瑰星期一"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Lichtlein",
     "trans": [
-      "（微小的）光，光亮，灯火"
+      "das（中性） · （微小的）光，光亮，灯火"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Überraschung",
     "trans": [
-      "惊喜，意想不到的事"
+      "die（阴性） · 惊喜，意想不到的事"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Süßigkeit",
     "trans": [
-      "糖果，甜食"
+      "die（阴性） · 糖果，甜食"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Erwachsene",
     "trans": [
-      "d.w. Adj. 成年人"
+      "die（阴性） · d.w. Adj. 成年人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Mondkalender",
     "trans": [
-      "月历，农历"
+      "der（阳性） · 月历，农历"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Frühlingsfest",
     "trans": [
-      "春节"
+      "das（中性） · 春节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Vorabend",
     "trans": [
-      "前夕，前夜"
+      "der（阳性） · 前夕，前夜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Festessen",
     "trans": [
-      "节日盛宴，（这里指）年夜饭"
+      "das（中性） · 节日盛宴，（这里指）年夜饭"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Kracher",
     "trans": [
-      "爆竹"
+      "der（阳性） · 爆竹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Geist",
     "trans": [
-      "魔怪，鬼神，精灵；精神"
+      "der（阳性） · 魔怪，鬼神，精灵；精神"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Löwentanz",
     "trans": [
-      "舞狮子"
+      "der（阳性） · 舞狮子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Drachentanz",
     "trans": [
-      "舞龙"
+      "der（阳性） · 舞龙"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Laternenfest",
     "trans": [
-      "元宵节"
+      "das（中性） · 元宵节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Ausstellung",
     "trans": [
-      "展览（会）"
+      "die（阴性） · 展览（会）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Sitte",
     "trans": [
-      "习俗，风俗"
+      "die（阴性） · 习俗，风俗"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Drachenbootfest",
     "trans": [
-      "端午节"
+      "das（中性） · 端午节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Gedenken",
     "trans": [
-      "纪念，怀念"
+      "das（中性） · 纪念，怀念"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Rennen",
     "trans": [
-      "举行（速度）比赛"
+      "das（中性） · 举行（速度）比赛"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Drachenboot",
     "trans": [
-      "龙船"
+      "das（中性） · 龙船"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Mondfest",
     "trans": [
-      "中秋节"
+      "das（中性） · 中秋节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1055,7 +1055,7 @@
   {
     "name": "Mond",
     "trans": [
-      "月亮，月球"
+      "der（阳性） · 月亮，月球"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1068,7 +1068,7 @@
   {
     "name": "Familienangehörige",
     "trans": [
-      "d.w. Adj. 家庭成员"
+      "die（阴性） · d.w. Adj. 家庭成员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1081,7 +1081,7 @@
   {
     "name": "Mondkuchen",
     "trans": [
-      "月饼"
+      "der（阳性） · 月饼"
     ],
     "usphone": "",
     "ukphone": "",

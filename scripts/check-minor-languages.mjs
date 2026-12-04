@@ -26,7 +26,7 @@ async function check(name, run, { width = 1440, dictionary, words } = {}) {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
         localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
         // Small-language input must work even for returning users who chose per-letter English input.
-        localStorage.setItem('wholeWordMode', 'false')
+        localStorage.setItem('wholeWordMode', dictionary?.startsWith('zju-english-') ? 'true' : 'false')
         if (dictionary) localStorage.setItem('currentDict-zju-english3', JSON.stringify(dictionary))
         sessionStorage.setItem('minor-language-seeded', 'true')
       }
@@ -79,7 +79,7 @@ try {
           await expect(page).toHaveTitle('ZED')
           await expect(input(page)).toBeVisible()
           const translation = page.getByText(words[0].trans[0], { exact: true })
-          await expect(translation).toBeVisible()
+          await expect(language === 'de' ? page.getByText('die（阴性） · 天秤', { exact: true }) : translation).toBeVisible()
           const transBounds = await translation.boundingBox()
           const peekBounds = await peek(page).boundingBox()
           assert.ok(peekBounds.y >= transBounds.y + transBounds.height, 'Answer button belongs below Chinese')
@@ -93,7 +93,9 @@ try {
           await page.getByRole('button', { name: '提交答案', exact: true }).click()
           await expect(page.getByText('拼写不正确，请修改后重试', { exact: true })).toBeVisible()
           await peek(page).click()
-          await expect(page.getByRole('status').filter({ hasText: words[0].name })).toBeVisible()
+          const revealed = page.getByRole('status').filter({ hasText: words[0].name })
+          await expect(revealed).toBeVisible()
+          if (language === 'de') await expect(revealed).toContainText('die（阴性） · 天秤')
           await expect(input(page)).toHaveValue('wrong')
           await page.getByRole('button', { name: '收起答案', exact: true }).click()
           if (width === 390 && language === 'ja') await page.screenshot({ path: '/private/tmp/lexi-japanese-mobile.png', fullPage: true })
@@ -149,6 +151,26 @@ try {
       },
     )
   }
+
+  await check(
+    'English III grades the corrected fossilize spelling',
+    async (page) => {
+      await page.getByRole('button', { name: '单词列表', exact: true }).click()
+      const list = page.getByRole('dialog')
+      await expect(list.getByText('fossilze', { exact: true })).toHaveCount(0)
+      await list.getByText('fossilize', { exact: true }).click()
+      await expect(list).toHaveCount(0)
+      await page.getByRole('button', { name: '开始', exact: true }).click()
+      const answer = page.getByRole('textbox', { name: '英文默写输入', exact: true })
+      await answer.fill('fossilze')
+      await answer.press('Enter')
+      await expect(page.getByText('拼写不正确，请修改后重试')).toBeVisible()
+      await answer.fill('fossilize')
+      await answer.press('Enter')
+      await expect(page.getByText('adj. 火山的', { exact: true })).toBeVisible()
+    },
+    { dictionary: 'zju-english-3-unit-2-reading-2' },
+  )
 
   for (const width of [1440, 390]) {
     await check(

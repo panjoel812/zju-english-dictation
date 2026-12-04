@@ -2,7 +2,7 @@
   {
     "name": "Finanzzentrum",
     "trans": [
-      "金融中心"
+      "das（中性） · 金融中心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Komponist",
     "trans": [
-      "作曲家"
+      "der（阳性） · 作曲家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Automobilpionier",
     "trans": [
-      "汽车工业的先驱"
+      "der（阳性） · 汽车工业的先驱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Automobilstadt",
     "trans": [
-      "汽车城"
+      "die（阴性） · 汽车城"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Beamte",
     "trans": [
-      "d.w. Adj. 官员，公务员"
+      "der（阳性） · d.w. Adj. 官员，公务员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Werk",
     "trans": [
-      "著作，杰作，巨著；工厂"
+      "das（中性） · 著作，杰作，巨著；工厂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Geburtsstadt",
     "trans": [
-      "出生的城市"
+      "die（阴性） · 出生的城市"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Bundesbank",
     "trans": [
-      "联邦银行"
+      "die（阴性） · 联邦银行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Zentralbank",
     "trans": [
-      "中央银行"
+      "die（阴性） · 中央银行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Sitz",
     "trans": [
-      "所在地，驻地，座位"
+      "der（阳性） · 所在地，驻地，座位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Börse",
     "trans": [
-      "证券交易所"
+      "die（阴性） · 证券交易所"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Geschäftsbank",
     "trans": [
-      "商业银行"
+      "die（阴性） · 商业银行"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Musikerfamilie",
     "trans": [
-      "音乐之家"
+      "die（阴性） · 音乐之家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Wunderkind",
     "trans": [
-      "神童"
+      "das（中性） · 神童"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Komposition",
     "trans": [
-      "作曲，谱曲，乐曲"
+      "die（阴性） · 作曲，谱曲，乐曲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Ansehen",
     "trans": [
-      "声望，声益，尊重"
+      "das（中性） · 声望，声益，尊重"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Hörschwäche",
     "trans": [
-      "听力衰弱"
+      "die（阴性） · 听力衰弱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Sinfonie",
     "trans": [
-      "交响乐，交响曲"
+      "die（阴性） · 交响乐，交响曲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Vereinigung",
     "trans": [
-      "统一，联合，结合"
+      "die（阴性） · 统一，联合，结合"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Bedeutung",
     "trans": [
-      "重要性，意义"
+      "die（阴性） · 重要性，意义"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Dienstleistungszentrum",
     "trans": [
-      "服务性行业中心，第三产业中心"
+      "das（中性） · 服务性行业中心，第三产业中心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Wissenschaftszentrum",
     "trans": [
-      "科学中心"
+      "das（中性） · 科学中心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Erfahrung",
     "trans": [
-      "经验"
+      "die（阴性） · 经验"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Maschinenbauindustrie",
     "trans": [
-      "机器制造业"
+      "die（阴性） · 机器制造业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Unternehmen",
     "trans": [
-      "企业"
+      "das（中性） · 企业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Fahrzeug",
     "trans": [
-      "车辆，交通工具"
+      "das（中性） · 车辆，交通工具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Pferd",
     "trans": [
-      "马"
+      "das（中性） · 马"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Benzinauto",
     "trans": [
-      "用汽油作燃料的汽车"
+      "das（中性） · 用汽油作燃料的汽车"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Erfindung",
     "trans": [
-      "发明，创造"
+      "die（阴性） · 发明，创造"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Hersteller",
     "trans": [
-      "制造者，生产者"
+      "der（阳性） · 制造者，生产者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Weinberg",
     "trans": [
-      "葡萄园"
+      "der（阳性） · 葡萄园"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Grünanlage",
     "trans": [
-      "绿化地带"
+      "die（阴性） · 绿化地带"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Ruhe",
     "trans": [
-      "安宁，安静"
+      "die（阴性） · 安宁，安静"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Erholung",
     "trans": [
-      "休养，休息，复元"
+      "die（阴性） · 休养，休息，复元"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Mitternacht",
     "trans": [
-      "午夜，子夜，半夜"
+      "die（阴性） · 午夜，子夜，半夜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Angabe",
     "trans": [
-      "S. 说明，陈述"
+      "die（阴性） · S. 说明，陈述"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Hafen",
     "trans": [
-      "港口"
+      "der（阳性） · 港口"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Kulturschatz",
     "trans": [
-      "文化宝藏，文化遗产"
+      "der（阳性） · 文化宝藏，文化遗产"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Sehenswürdigkeit",
     "trans": [
-      "名胜，古迹"
+      "die（阴性） · 名胜，古迹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Residenz",
     "trans": [
-      "官邸"
+      "die（阴性） · 官邸"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Kultur",
     "trans": [
-      "文化"
+      "die（阴性） · 文化"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Metropole",
     "trans": [
-      "大都市，......中心，......枢纽"
+      "die（阴性） · 大都市，......中心，......枢纽"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Umgebung",
     "trans": [
-      "周围（地区），环境"
+      "die（阴性） · 周围（地区），环境"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Oper",
     "trans": [
-      "歌剧院；歌剧"
+      "die（阴性） · 歌剧院；歌剧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Gasse",
     "trans": [
-      "胡同，巷子"
+      "die（阴性） · 胡同，巷子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1055,7 +1055,7 @@
   {
     "name": "Innenhof",
     "trans": [
-      "内院，内庭"
+      "der（阳性） · 内院，内庭"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1068,7 +1068,7 @@
   {
     "name": "Gegend",
     "trans": [
-      "地区，地带"
+      "die（阴性） · 地区，地带"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1081,7 +1081,7 @@
   {
     "name": "Lamatempel",
     "trans": [
-      "藏传佛教寺庙"
+      "der（阳性） · 藏传佛教寺庙"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1094,7 +1094,7 @@
   {
     "name": "Rikscha",
     "trans": [
-      "人力车，黄包车"
+      "die（阴性） · 人力车，黄包车"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1107,7 @@
   {
     "name": "Ehefrau",
     "trans": [
-      "妻子"
+      "die（阴性） · 妻子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Autor",
     "trans": [
-      "作者，作家"
+      "der（阳性） · 作者，作家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1133,7 +1133,7 @@
   {
     "name": "Jahrhundert",
     "trans": [
-      "一百年，世纪"
+      "das（中性） · 一百年，世纪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Austragungsort",
     "trans": [
-      "举办地，承办地"
+      "der（阳性） · 举办地，承办地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1159,7 +1159,7 @@
   {
     "name": "Nationalstadion",
     "trans": [
-      "国家体育场"
+      "das（中性） · 国家体育场"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1198,7 +1198,7 @@
   {
     "name": "Bauweise",
     "trans": [
-      "建筑方式"
+      "die（阴性） · 建筑方式"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1211,7 +1211,7 @@
   {
     "name": "Architekturdenkmal",
     "trans": [
-      "建筑丰碑，建筑瑰宝"
+      "das（中性） · 建筑丰碑，建筑瑰宝"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1250,7 +1250,7 @@
   {
     "name": "Wachstum",
     "trans": [
-      "生长，增长"
+      "das（中性） · 生长，增长"
     ],
     "usphone": "",
     "ukphone": "",

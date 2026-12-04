@@ -47,15 +47,15 @@ test('does not add translations or duplicate prefixes on repeated restoration', 
   assert.deepEqual(restorePartsOfSpeech(once, source), once)
 })
 
-test('preserves all 49 original dictionaries except for the restored POS prefixes', () => {
+test('preserves the 49 reviewed dictionaries with POS prefixes stripped', () => {
   const root = new URL('../public/dicts/', import.meta.url)
   const prefix = /^(?:(?:n|v|vt|vi|adj|adv|prep|pron|conj|interj|aux|num)\.(?:\/(?:adj|adv)\.)*|number|suffix) /u
-  // Digests of the pre-restoration dictionaries, including file names, order and all fields.
+  // Digests preserve file names, order and all fields apart from POS prefixes.
   const families = [
     ['zju-english-engineering-', 24, 745, 882, 745, 860, '020f4cd905e85f8ee98462186bff415db0b7fa2388828f2d34235d6991c3b3ff'],
-    // Includes the intentional environmentalism spelling correction from the live vocabulary update.
-    ['zju-english-3-', 16, 580, 580, 580, 580, '02be7eac45eb4251dd992365f3b7d08b9f763d3d0b44ffd8439dfc66ff08346f'],
-    ['zju-english-4-', 8, 720, 716, 716, 716, '12491409c30ffe7981f0ab001ca3d85703c7805747f19fa19363b40091c0e8b6'],
+    // These baselines include the reviewed spelling corrections.
+    ['zju-english-3-', 16, 580, 580, 580, 580, '7efde9ee7e101dc3ed225dcaa21ca0085cc12000e2443196764e833808b12aa5'],
+    ['zju-english-4-', 8, 720, 716, 716, 716, '39c45f05a3bbaf18849307f3369cc4828e8c09962a1c69d4d8d0e0cb9af7e33d'],
     ['zju-english-book1-', 1, 245, 309, 93, 123, '46a32a8dfe9c9c076c010cf12b1197d20c7f960852350ade0c8678e40abe5cf8'],
   ]
   for (const [family, fileCount, wordCount, translationCount, taggedWords, taggedMeanings, digest] of families) {

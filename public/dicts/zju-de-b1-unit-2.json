@@ -2,7 +2,7 @@
   {
     "name": "Kennenlernen",
     "trans": [
-      "结识"
+      "das（中性） · 结识"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Deutsch",
     "trans": [
-      "德语"
+      "das（中性） · 德语"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Entschuldigung",
     "trans": [
-      "N. 原谅"
+      "die（阴性） · N. 原谅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Seite",
     "trans": [
-      "页，边"
+      "die（阴性） · 页，边"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Text",
     "trans": [
-      "课文，文章，文本"
+      "der（阳性） · 课文，文章，文本"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Übung",
     "trans": [
-      "练习"
+      "die（阴性） · 练习"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Mensa",
     "trans": [
-      "学生食堂"
+      "die（阴性） · 学生食堂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Platz",
     "trans": [
-      "座位，地方，场所"
+      "der（阳性） · 座位，地方，场所"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Chemie",
     "trans": [
-      "化学"
+      "die（阴性） · 化学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Informatik",
     "trans": [
-      "计算机科学与技术"
+      "die（阴性） · 计算机科学与技术"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Elektrotechnik",
     "trans": [
-      "电气工程，电工学"
+      "die（阴性） · 电气工程，电工学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Studentenwohnheim",
     "trans": [
-      "学生宿舍"
+      "das（中性） · 学生宿舍"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Student",
     "trans": [
-      "大学生（男）"
+      "der（阳性） · 大学生（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Studentin",
     "trans": [
-      "大学生（女）"
+      "die（阴性） · 大学生（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Fußball",
     "trans": [
-      "足球"
+      "der（阳性） · 足球"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Dialog",
     "trans": [
-      "对话"
+      "der（阳性） · 对话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Satz",
     "trans": [
-      "句，句子"
+      "der（阳性） · 句，句子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Musik",
     "trans": [
-      "音乐"
+      "die（阴性） · 音乐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Brief",
     "trans": [
-      "信，书信，信礼，函件"
+      "der（阳性） · 信，书信，信礼，函件"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Freund",
     "trans": [
-      "朋友（男）"
+      "der（阳性） · 朋友（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Freundin",
     "trans": [
-      "朋友（女）"
+      "die（阴性） · 朋友（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Hobby",
     "trans": [
-      "业余爱好"
+      "das（中性） · 业余爱好"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Wirtschaftswissenschaft",
     "trans": [
-      "经济学"
+      "die（阴性） · 经济学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Universität",
     "trans": [
-      "综合性大学"
+      "die（阴性） · 综合性大学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Englisch",
     "trans": [
-      "英文"
+      "das（中性） · 英文"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Welt",
     "trans": [
-      "世界，世间"
+      "die（阴性） · 世界，世间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1068,7 +1068,7 @@
   {
     "name": "Chinesisch",
     "trans": [
-      "中文"
+      "das（中性） · 中文"
     ],
     "usphone": "",
     "ukphone": "",

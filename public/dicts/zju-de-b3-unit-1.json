@@ -2,7 +2,7 @@
   {
     "name": "Gedicht",
     "trans": [
-      "诗，诗歌"
+      "das（中性） · 诗，诗歌"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Gefühl",
     "trans": [
-      "感觉，感情"
+      "das（中性） · 感觉，感情"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Geborgenheit",
     "trans": [
-      "安全"
+      "die（阴性） · 安全"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Partner",
     "trans": [
-      "同伴；合作者"
+      "der（阳性） · 同伴；合作者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Vertrauen",
     "trans": [
-      "信任，信赖"
+      "das（中性） · 信任，信赖"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Ehrlichkeit",
     "trans": [
-      "诚实，真诚"
+      "die（阴性） · 诚实，真诚"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Mut",
     "trans": [
-      "勇气，勇敢"
+      "der（阳性） · 勇气，勇敢"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Situation",
     "trans": [
-      "形势；处境；场合"
+      "die（阴性） · 形势；处境；场合"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Schwierigkeit",
     "trans": [
-      "困难，困境；难度"
+      "die（阴性） · 困难，困境；难度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Verständnis",
     "trans": [
-      "理解，领会"
+      "das（中性） · 理解，领会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Harmonie",
     "trans": [
-      "和谐，和睦"
+      "die（阴性） · 和谐，和睦"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Treue",
     "trans": [
-      "忠实，忠诚"
+      "die（阴性） · 忠实，忠诚"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Kompromiss",
     "trans": [
-      "妥协，让步"
+      "der（阳性） · 妥协，让步"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Vermutung",
     "trans": [
-      "猜想，猜测"
+      "die（阴性） · 猜想，猜测"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Zufall",
     "trans": [
-      "偶然，巧合"
+      "der（阳性） · 偶然，巧合"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Beziehung",
     "trans": [
-      "关系"
+      "die（阴性） · 关系"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Entfernung",
     "trans": [
-      "距离"
+      "die（阴性） · 距离"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Eifersucht",
     "trans": [
-      "嫉妒"
+      "die（阴性） · 嫉妒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Krise",
     "trans": [
-      "危机"
+      "die（阴性） · 危机"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Sandburg",
     "trans": [
-      "（海边的）沙堡"
+      "die（阴性） · （海边的）沙堡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Hauptdarstellerin",
     "trans": [
-      "女主角"
+      "die（阴性） · 女主角"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Schauspielerin",
     "trans": [
-      "女演员"
+      "die（阴性） · 女演员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Stellenwert",
     "trans": [
-      "作用，价值"
+      "der（阳性） · 作用，价值"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Schlag",
     "trans": [
-      "打击"
+      "der（阳性） · 打击"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Hauptsache",
     "trans": [
-      "最重要的事，要点"
+      "die（阴性） · 最重要的事，要点"
     ],
     "usphone": "",
     "ukphone": "",

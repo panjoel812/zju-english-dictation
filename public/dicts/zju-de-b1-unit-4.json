@@ -2,7 +2,7 @@
   {
     "name": "Familie",
     "trans": [
-      "家庭，家人"
+      "die（阴性） · 家庭，家人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Mitglied",
     "trans": [
-      "成员"
+      "das（中性） · 成员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Eltern",
     "trans": [
-      "（Pl.）父母亲，双亲"
+      "die（复数） · （Pl.）父母亲，双亲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Vater",
     "trans": [
-      "父亲，爸爸"
+      "der（阳性） · 父亲，爸爸"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Mutter",
     "trans": [
-      "母亲，妈妈"
+      "die（阴性） · 母亲，妈妈"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Onkel",
     "trans": [
-      "叔叔，舅舅"
+      "der（阳性） · 叔叔，舅舅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Tante",
     "trans": [
-      "姑妈，姨妈"
+      "die（阴性） · 姑妈，姨妈"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Sohn",
     "trans": [
-      "儿子"
+      "der（阳性） · 儿子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Tochter",
     "trans": [
-      "女儿"
+      "die（阴性） · 女儿"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Bruder",
     "trans": [
-      "兄弟，哥哥，弟弟"
+      "der（阳性） · 兄弟，哥哥，弟弟"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Schwester",
     "trans": [
-      "姐妹，姐姐，妹妹"
+      "die（阴性） · 姐妹，姐姐，妹妹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Schwiegertochter",
     "trans": [
-      "儿媳，媳妇"
+      "die（阴性） · 儿媳，媳妇"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Geschwister",
     "trans": [
-      "（Pl.）兄弟姐妹"
+      "die（复数） · （Pl.）兄弟姐妹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Generation",
     "trans": [
-      "世代，代"
+      "die（阴性） · 世代，代"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Enkelkind",
     "trans": [
-      "（外）孙子/孙女"
+      "das（中性） · （外）孙子/孙女"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Oma",
     "trans": [
-      "祖母，奶奶，外婆"
+      "die（阴性） · 祖母，奶奶，外婆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Opa",
     "trans": [
-      "祖父，爷爷，外公"
+      "der（阳性） · 祖父，爷爷，外公"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Großeltern",
     "trans": [
-      "（Pl.）祖父母"
+      "die（复数） · （Pl.）祖父母"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Geburtstag",
     "trans": [
-      "生日"
+      "der（阳性） · 生日"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Telefon",
     "trans": [
-      "电话机，电话"
+      "das（中性） · 电话机，电话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Gespräch",
     "trans": [
-      "谈话，交谈，会话"
+      "das（中性） · 谈话，交谈，会话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Schatz",
     "trans": [
-      "宝贝，亲爱的"
+      "der（阳性） · 宝贝，亲爱的"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Feier",
     "trans": [
-      "庆祝活动，庆典"
+      "die（阴性） · 庆祝活动，庆典"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Moment",
     "trans": [
-      "片刻，瞬息"
+      "der（阳性） · 片刻，瞬息"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Samstag",
     "trans": [
-      "星期六，周六"
+      "der（阳性） · 星期六，周六"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Verwandte",
     "trans": [
-      "亲戚（男）"
+      "die（阴性） · 亲戚（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Verwandte",
     "trans": [
-      "亲戚（女）"
+      "die（阴性） · 亲戚（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Torte",
     "trans": [
-      "圆蛋糕"
+      "die（阴性） · 圆蛋糕"
     ],
     "usphone": "",
     "ukphone": "",
@@ -572,9 +572,9 @@
     "sourceNotes": ""
   },
   {
-    "name": "Geburtstagkind",
+    "name": "Geburtstagskind",
     "trans": [
-      "寿星"
+      "das（中性） · 寿星"
     ],
     "usphone": "",
     "ukphone": "",
@@ -582,7 +582,8 @@
     "sourceSheet": "B1E4",
     "sourceMeaning": "寿星",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "Geburtstagkind"
   },
   {
     "name": "mitmachen",
@@ -600,7 +601,7 @@
   {
     "name": "Idee",
     "trans": [
-      "注意，想法，点子"
+      "die（阴性） · 注意，想法，点子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +718,7 @@
   {
     "name": "Alkohol",
     "trans": [
-      "酒精，酒；含酒精的饮料"
+      "der（阳性） · 酒精，酒；含酒精的饮料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +796,7 @@
   {
     "name": "Ingenieur",
     "trans": [
-      "工程师（男）"
+      "der（阳性） · 工程师（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +809,7 @@
   {
     "name": "Ingenieurin",
     "trans": [
-      "工程师（女）"
+      "die（阴性） · 工程师（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +822,7 @@
   {
     "name": "Sekretär",
     "trans": [
-      "秘书（男）"
+      "der（阳性） · 秘书（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +835,7 @@
   {
     "name": "Sekretärin",
     "trans": [
-      "秘书（女）"
+      "die（阴性） · 秘书（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +887,7 @@
   {
     "name": "Gefährte",
     "trans": [
-      "伴侣，同伴（男）"
+      "der（阳性） · 伴侣，同伴（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +900,7 @@
   {
     "name": "Gefährtin",
     "trans": [
-      "伴侣，同伴（女）"
+      "die（阴性） · 伴侣，同伴（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +939,7 @@
   {
     "name": "Handy",
     "trans": [
-      "手机，移动电话"
+      "das（中性） · 手机，移动电话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +952,7 @@
   {
     "name": "Polizei",
     "trans": [
-      "警察局；警方人员"
+      "die（阴性） · 警察局；警方人员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +978,7 @@
   {
     "name": "Beruf",
     "trans": [
-      "职业"
+      "der（阳性） · 职业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1017,7 @@
   {
     "name": "Vorschlag",
     "trans": [
-      "建议，提议"
+      "der（阳性） · 建议，提议"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1030,7 @@
   {
     "name": "Einladung",
     "trans": [
-      "邀请"
+      "die（阴性） · 邀请"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1094,7 +1095,7 @@
   {
     "name": "Verabredung",
     "trans": [
-      "约会，约定"
+      "die（阴性） · 约会，约定"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1108,7 @@
   {
     "name": "Lust",
     "trans": [
-      "兴趣，兴致"
+      "die（阴性） · 兴趣，兴致"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1133,7 +1134,7 @@
   {
     "name": "Lied",
     "trans": [
-      "歌，歌曲"
+      "das（中性） · 歌，歌曲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1159,7 +1160,7 @@
   {
     "name": "Tier",
     "trans": [
-      "动物"
+      "das（中性） · 动物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1172,7 +1173,7 @@
   {
     "name": "Hund",
     "trans": [
-      "狗"
+      "der（阳性） · 狗"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1185,7 +1186,7 @@
   {
     "name": "Form",
     "trans": [
-      "形式"
+      "die（阴性） · 形式"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1198,7 +1199,7 @@
   {
     "name": "Urlaub",
     "trans": [
-      "假期，度假"
+      "der（阳性） · 假期，度假"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1276,7 +1277,7 @@
   {
     "name": "Rollenverteilung",
     "trans": [
-      "角色分配"
+      "die（阴性） · 角色分配"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1328,7 +1329,7 @@
   {
     "name": "Kaufmann",
     "trans": [
-      "商务职员，商人"
+      "der（阳性） · 商务职员，商人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1354,7 +1355,7 @@
   {
     "name": "Wohnung",
     "trans": [
-      "套房，住房"
+      "die（阴性） · 套房，住房"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1367,7 +1368,7 @@
   {
     "name": "Stelle",
     "trans": [
-      "职位，岗位"
+      "die（阴性） · 职位，岗位"
     ],
     "usphone": "",
     "ukphone": "",

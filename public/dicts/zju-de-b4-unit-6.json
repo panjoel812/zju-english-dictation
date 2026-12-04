@@ -2,7 +2,7 @@
   {
     "name": "Weise",
     "trans": [
-      "方式，方法"
+      "die（阴性） · 方式，方法"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Dichter",
     "trans": [
-      "诗人"
+      "der（阳性） · 诗人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Genie",
     "trans": [
-      "天才"
+      "das（中性） · 天才"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Philosophie",
     "trans": [
-      "哲学"
+      "die（阴性） · 哲学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Professor",
     "trans": [
-      "教授"
+      "der（阳性） · 教授"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Lektor",
     "trans": [
-      "教师"
+      "der（阳性） · 教师"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Zunge",
     "trans": [
-      "舌头"
+      "die（阴性） · 舌头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Punkt",
     "trans": [
-      "点；句号；正点，时刻；（比赛、考试等的）分；问题，要点"
+      "der（阳性） · 点；句号；正点，时刻；（比赛、考试等的）分；问题，要点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Bart",
     "trans": [
-      "胡子"
+      "der（阳性） · 胡子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Brille",
     "trans": [
-      "眼镜"
+      "die（阴性） · 眼镜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Wolke",
     "trans": [
-      "云"
+      "die（阴性） · 云"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Dissertation",
     "trans": [
-      "博士论文"
+      "die（阴性） · 博士论文"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Mentalität",
     "trans": [
-      "气质，思维方式，特性"
+      "die（阴性） · 气质，思维方式，特性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Thermoskanne",
     "trans": [
-      "热水壶"
+      "die（阴性） · 热水壶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Wohlstand",
     "trans": [
-      "富裕"
+      "der（阳性） · 富裕"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Gefälligkeit",
     "trans": [
-      "效劳，乐于助人"
+      "die（阴性） · 效劳，乐于助人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Einwanderer",
     "trans": [
-      "移居者，迁入（别国）者"
+      "der（阳性） · 移居者，迁入（别国）者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Künstler",
     "trans": [
-      "艺术家"
+      "der（阳性） · 艺术家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Rasen",
     "trans": [
-      "草地"
+      "der（阳性） · 草地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Fleiß",
     "trans": [
-      "努力，勤劳"
+      "der（阳性） · 努力，勤劳"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Disziplin",
     "trans": [
-      "o. Pl. 纪律；学科，项目"
+      "die（阴性） · o. Pl. 纪律；学科，项目"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Sehnsucht",
     "trans": [
-      "渴望"
+      "die（阴性） · 渴望"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Umstellung",
     "trans": [
-      "调整，转变"
+      "die（阴性） · 调整，转变"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Feedback",
     "trans": [
-      "反馈"
+      "das（中性） · 反馈"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Hinweis",
     "trans": [
-      "指示，提示"
+      "der（阳性） · 指示，提示"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Bedienung",
     "trans": [
-      "服务，服务员；使用，操作"
+      "die（阴性） · 服务，服务员；使用，操作"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Kooperation",
     "trans": [
-      "合作"
+      "die（阴性） · 合作"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Plattform",
     "trans": [
-      "平台；基础"
+      "die（阴性） · 平台；基础"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Intensität",
     "trans": [
-      "强化，加强，尽力"
+      "die（阴性） · 强化，加强，尽力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Vielfalt",
     "trans": [
-      "多样化，多种多样"
+      "die（阴性） · 多样化，多种多样"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Quantität",
     "trans": [
-      "量，数量"
+      "die（阴性） · 量，数量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Euphorie",
     "trans": [
-      "狂热，高昂的情绪"
+      "die（阴性） · 狂热，高昂的情绪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Missverständnis",
     "trans": [
-      "误会，误解"
+      "das（中性） · 误会，误解"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Version",
     "trans": [
-      "文本，版本；解释，说法；类型，款式"
+      "die（阴性） · 文本，版本；解释，说法；类型，款式"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Rubrik",
     "trans": [
-      "栏目"
+      "die（阴性） · 栏目"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Fokus",
     "trans": [
-      "焦点"
+      "der（阳性） · 焦点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Artikel",
     "trans": [
-      "文章；商品，货物；冠词；条款"
+      "der（阳性） · 文章；商品，货物；冠词；条款"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Magazin",
     "trans": [
-      "杂志，画报"
+      "das（中性） · 杂志，画报"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Kommentar",
     "trans": [
-      "评论，述评"
+      "der（阳性） · 评论，述评"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Kalender",
     "trans": [
-      "日历，年历"
+      "der（阳性） · 日历，年历"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Bezug",
     "trans": [
-      "涉及，联系到"
+      "der（阳性） · 涉及，联系到"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Institution",
     "trans": [
-      "公共机构，机构；习俗"
+      "die（阴性） · 公共机构，机构；习俗"
     ],
     "usphone": "",
     "ukphone": "",

@@ -1,8 +1,8 @@
 [
   {
-    "name": "Arbeitlose",
+    "name": "Arbeitslose",
     "trans": [
-      "d.w. Adj. 失业者"
+      "der（阳性） / die（阴性） · d.w. Adj. 失业者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -10,12 +10,13 @@
     "sourceSheet": "B2E10",
     "sourceMeaning": "d.w. Adj. 失业者",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "Arbeitlose"
   },
   {
     "name": "Bettler",
     "trans": [
-      "乞丐"
+      "der（阳性） · 乞丐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +29,7 @@
   {
     "name": "Mars",
     "trans": [
-      "火星"
+      "der（阳性） · 火星"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +42,7 @@
   {
     "name": "Planet",
     "trans": [
-      "星球"
+      "der（阳性） · 星球"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +55,7 @@
   {
     "name": "Sonnensystem",
     "trans": [
-      "太阳系"
+      "das（中性） · 太阳系"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +68,7 @@
   {
     "name": "Umdrehung",
     "trans": [
-      "旋转，转圈"
+      "die（阴性） · 旋转，转圈"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +159,7 @@
   {
     "name": "Labor",
     "trans": [
-      "实验室"
+      "das（中性） · 实验室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +185,7 @@
   {
     "name": "Zelle",
     "trans": [
-      "细胞"
+      "die（阴性） · 细胞"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +224,7 @@
   {
     "name": "Hauptthema",
     "trans": [
-      "主题"
+      "das（中性） · 主题"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +263,7 @@
   {
     "name": "Tierart",
     "trans": [
-      "动物种类"
+      "die（阴性） · 动物种类"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +276,7 @@
   {
     "name": "Pflanzenart",
     "trans": [
-      "植物种类"
+      "die（阴性） · 植物种类"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +302,7 @@
   {
     "name": "Krieg",
     "trans": [
-      "战争"
+      "der（阳性） · 战争"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +315,7 @@
   {
     "name": "Umweltverschmutzung",
     "trans": [
-      "环境污染"
+      "die（阴性） · 环境污染"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +328,7 @@
   {
     "name": "Ozonloch",
     "trans": [
-      "臭氧层空洞"
+      "das（中性） · 臭氧层空洞"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +341,7 @@
   {
     "name": "Biotechnologie",
     "trans": [
-      "生物技术"
+      "die（阴性） · 生物技术"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +393,7 @@
   {
     "name": "Natur",
     "trans": [
-      "大自然"
+      "die（阴性） · 大自然"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +419,7 @@
   {
     "name": "Hass",
     "trans": [
-      "仇恨"
+      "der（阳性） · 仇恨"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +432,7 @@
   {
     "name": "Streit",
     "trans": [
-      "争吵"
+      "der（阳性） · 争吵"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +471,7 @@
   {
     "name": "Versuch",
     "trans": [
-      "尝试，试图；试验"
+      "der（阳性） · 尝试，试图；试验"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +484,7 @@
   {
     "name": "Vernunft",
     "trans": [
-      "理智"
+      "die（阴性） · 理智"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +497,7 @@
   {
     "name": "Gedanke",
     "trans": [
-      "思想，主意；思考"
+      "der（阳性） · 思想，主意；思考"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +523,7 @@
   {
     "name": "Umgang",
     "trans": [
-      "打交道，交际"
+      "der（阳性） · 打交道，交际"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +536,7 @@
   {
     "name": "Gefahr",
     "trans": [
-      "危险"
+      "die（阴性） · 危险"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +575,7 @@
   {
     "name": "Wahrheit",
     "trans": [
-      "实情，真相，真理"
+      "die（阴性） · 实情，真相，真理"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +588,7 @@
   {
     "name": "Macht",
     "trans": [
-      "权力，政权"
+      "die（阴性） · 权力，政权"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +614,7 @@
   {
     "name": "Politiker",
     "trans": [
-      "政治家"
+      "der（阳性） · 政治家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +640,7 @@
   {
     "name": "Waffe",
     "trans": [
-      "武器"
+      "die（阴性） · 武器"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +679,7 @@
   {
     "name": "Existenz",
     "trans": [
-      "生存，生计"
+      "die（阴性） · 生存，生计"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +692,7 @@
   {
     "name": "Dach",
     "trans": [
-      "屋顶"
+      "das（中性） · 屋顶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +718,7 @@
   {
     "name": "Laden",
     "trans": [
-      "商店"
+      "der（阳性） · 商店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +783,7 @@
   {
     "name": "Lehrstelle",
     "trans": [
-      "学徒名额，培训名额"
+      "die（阴性） · 学徒名额，培训名额"
     ],
     "usphone": "",
     "ukphone": "",

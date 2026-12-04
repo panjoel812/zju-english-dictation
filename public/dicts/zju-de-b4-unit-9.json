@@ -2,7 +2,7 @@
   {
     "name": "Verkehr",
     "trans": [
-      "交通，交往"
+      "der（阳性） · 交通，交往"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Vorstand",
     "trans": [
-      "董事会，理事会"
+      "der（阳性） · 董事会，理事会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Fleck",
     "trans": [
-      "污渍，斑点"
+      "der（阳性） · 污渍，斑点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Tarif",
     "trans": [
-      "价目表"
+      "der（阳性） · 价目表"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Wirrwarr",
     "trans": [
-      "混乱，杂乱"
+      "der（阳性） / das（中性） · 混乱，杂乱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Panne",
     "trans": [
-      "故障，损坏"
+      "die（阴性） · 故障，损坏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Funk",
     "trans": [
-      "无线电（广播），无线电台"
+      "der（阳性） · 无线电（广播），无线电台"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Einsatz",
     "trans": [
-      "使用"
+      "der（阳性） · 使用"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Schalter",
     "trans": [
-      "开关，（营业）窗口"
+      "der（阳性） · 开关，（营业）窗口"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Personal",
     "trans": [
-      "（全体）职工，（全体）职员"
+      "das（中性） · （全体）职工，（全体）职员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Einsparung",
     "trans": [
-      "节省，精简"
+      "die（阴性） · 节省，精简"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Kiosk",
     "trans": [
-      "书报亭，小卖部"
+      "der（阳性） · 书报亭，小卖部"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Schlange",
     "trans": [
-      "蛇，长队"
+      "die（阴性） · 蛇，长队"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Gewerkschaft",
     "trans": [
-      "工会"
+      "die（阴性） · 工会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Geburtswehen",
     "trans": [
-      "（分娩时的）阵痛"
+      "die（复数） · （分娩时的）阵痛"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Galgenhumor",
     "trans": [
-      "痛苦的幽默"
+      "der（阳性） · 痛苦的幽默"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Pendler",
     "trans": [
-      "（在固定路线上）乘车上下班的人"
+      "der（阳性） · （在固定路线上）乘车上下班的人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Symptom",
     "trans": [
-      "症状，征兆"
+      "das（中性） · 症状，征兆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Bremse",
     "trans": [
-      "刹车，制动器"
+      "die（阴性） · 刹车，制动器"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Visum",
     "trans": [
-      "签证"
+      "das（中性） · 签证"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Tempo",
     "trans": [
-      "速度"
+      "das（中性） · 速度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Durchsage",
     "trans": [
-      "广播通知"
+      "die（阴性） · 广播通知"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Gleis",
     "trans": [
-      "轨道，站台"
+      "das（中性） · 轨道，站台"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Gepäck",
     "trans": [
-      "行李，包裹"
+      "das（中性） · 行李，包裹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Abflug",
     "trans": [
-      "起飞"
+      "der（阳性） · 起飞"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Arzneimittel",
     "trans": [
-      "药，药物"
+      "das（中性） · 药，药物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Thrombose",
     "trans": [
-      "血栓形成"
+      "die（阴性） · 血栓形成"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Genuss",
     "trans": [
-      "饮用"
+      "der（阳性） · 饮用"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Zufuhr",
     "trans": [
-      "供给，补给"
+      "die（阴性） · 供给，补给"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Durchblutung",
     "trans": [
-      "供血"
+      "die（阴性） · 供血"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Vene",
     "trans": [
-      "静脉"
+      "die（阴性） · 静脉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Schwäche",
     "trans": [
-      "虚弱，衰弱"
+      "die（阴性） · 虚弱，衰弱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Gang",
     "trans": [
-      "通道，过道"
+      "der（阳性） · 通道，过道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Nacken",
     "trans": [
-      "颈背，脖颈"
+      "der（阳性） · 颈背，脖颈"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Kissen",
     "trans": [
-      "软垫，枕头"
+      "das（中性） · 软垫，枕头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Muskulatur",
     "trans": [
-      "肌肉"
+      "die（阴性） · 肌肉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Schleimhaut",
     "trans": [
-      "黏膜"
+      "die（阴性） · 黏膜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Keim",
     "trans": [
-      "病菌"
+      "der（阳性） · 病菌"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Stöpsel",
     "trans": [
-      "塞子"
+      "der（阳性） · 塞子"
     ],
     "usphone": "",
     "ukphone": "",

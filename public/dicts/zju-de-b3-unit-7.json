@@ -2,7 +2,7 @@
   {
     "name": "Ernährung",
     "trans": [
-      "营养供给；营养，食物"
+      "die（阴性） · 营养供给；营养，食物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Lebensmittel",
     "trans": [
-      "食物"
+      "das（中性） · 食物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Gemüse",
     "trans": [
-      "蔬菜"
+      "das（中性） · 蔬菜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Olive",
     "trans": [
-      "橄榄"
+      "die（阴性） · 橄榄"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Pyramide",
     "trans": [
-      "金字塔；三角椎"
+      "die（阴性） · 金字塔；三角椎"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Menge",
     "trans": [
-      "量，数量"
+      "die（阴性） · 量，数量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Basis",
     "trans": [
-      "基础，基地"
+      "die（阴性） · 基础，基地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Flüssigkeit",
     "trans": [
-      "液体"
+      "die（阴性） · 液体"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Form",
     "trans": [
-      "形式，形状"
+      "die（阴性） · 形式，形状"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Getreide",
     "trans": [
-      "粮食；谷物"
+      "das（中性） · 粮食；谷物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Bestandteil",
     "trans": [
-      "组成部分"
+      "der（阳性） · 组成部分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Fett",
     "trans": [
-      "脂肪"
+      "das（中性） · 脂肪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Nährstoff",
     "trans": [
-      "营养物，养分"
+      "der（阳性） · 营养物，养分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Dichte",
     "trans": [
-      "密度，浓度"
+      "die（阴性） · 密度，浓度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Gehalt",
     "trans": [
-      "含量，成分"
+      "der（阳性） · 含量，成分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Calcium",
     "trans": [
-      "钙"
+      "das（中性） · 钙"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Vitamin",
     "trans": [
-      "维生素"
+      "das（中性） · 维生素"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Lachs",
     "trans": [
-      "鲑鱼"
+      "der（阳性） · 鲑鱼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Thunfisch",
     "trans": [
-      "金枪鱼"
+      "der（阳性） · 金枪鱼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Herz-Kreislauf-System",
     "trans": [
-      "心血管系统"
+      "das（中性） · 心血管系统"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Kost",
     "trans": [
-      "饭食，膳食"
+      "die（阴性） · 饭食，膳食"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Raps",
     "trans": [
-      "油菜籽"
+      "der（阳性） · 油菜籽"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Walnuss",
     "trans": [
-      "核桃，胡桃"
+      "die（阴性） · 核桃，胡桃"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Fettsäure",
     "trans": [
-      "脂肪酸"
+      "die（阴性） · 脂肪酸"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Zusammensetzung",
     "trans": [
-      "组成，组合"
+      "die（阴性） · 组成，组合"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Auswirkung",
     "trans": [
-      "作用，影响，后果"
+      "die（阴性） · 作用，影响，后果"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Leistungsfähigkeit",
     "trans": [
-      "能力"
+      "die（阴性） · 能力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Kräutertee",
     "trans": [
-      "药草茶"
+      "der（阳性） · 药草茶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Frucht",
     "trans": [
-      "水果"
+      "die（阴性） · 水果"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Fazit",
     "trans": [
-      "结论，结果"
+      "das（中性） · 结论，结果"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Kilogramm",
     "trans": [
-      "千克，公斤"
+      "das（中性） · 千克，公斤"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Tafel",
     "trans": [
-      "（板）块（状商品）黑板"
+      "die（阴性） · （板）块（状商品）黑板"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Zucker",
     "trans": [
-      "糖"
+      "der（阳性） · 糖"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Kakaomasse",
     "trans": [
-      "可可块"
+      "die（阴性） · 可可块"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Substanz",
     "trans": [
-      "物质，材料"
+      "die（阴性） · 物质，材料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Wohlbefinden",
     "trans": [
-      "健康，舒适"
+      "das（中性） · 健康，舒适"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Sicht",
     "trans": [
-      "（看问题的）眼光，角度"
+      "die（阴性） · （看问题的）眼光，角度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Therapie",
     "trans": [
-      "治疗，疗法"
+      "die（阴性） · 治疗，疗法"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Organismus",
     "trans": [
-      "机体"
+      "der（阳性） · 机体"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Sprichwort",
     "trans": [
-      "谚语，俗语"
+      "das（中性） · 谚语，俗语"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Region",
     "trans": [
-      "地区，区域"
+      "die（阴性） · 地区，区域"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Grundzug",
     "trans": [
-      "基本特征"
+      "der（阳性） · 基本特征"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Zutat",
     "trans": [
-      "配料"
+      "die（阴性） · 配料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Beilage",
     "trans": [
-      "配菜"
+      "die（阴性） · 配菜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Zubereitung",
     "trans": [
-      "烹调"
+      "die（阴性） · 烹调"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Kalorie",
     "trans": [
-      "卡路里"
+      "die（阴性） · 卡路里"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Fall",
     "trans": [
-      "情况；事例"
+      "der（阳性） · 情况；事例"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Geschmack",
     "trans": [
-      "味道；鉴赏力"
+      "der（阳性） · 味道；鉴赏力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Geruch",
     "trans": [
-      "气味"
+      "der（阳性） · 气味"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Komponente",
     "trans": [
-      "因素，组成部分"
+      "die（阴性） · 因素，组成部分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Angelegenheit",
     "trans": [
-      "事情，事务"
+      "die（阴性） · 事情，事务"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Schüssel",
     "trans": [
-      "碗"
+      "die（阴性） · 碗"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Stäbchen",
     "trans": [
-      "筷子"
+      "das（中性） · 筷子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1055,7 +1055,7 @@
   {
     "name": "Mahlzeit",
     "trans": [
-      "一餐，一顿饭"
+      "die（阴性） · 一餐，一顿饭"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Verdauung",
     "trans": [
-      "消化"
+      "die（阴性） · 消化"
     ],
     "usphone": "",
     "ukphone": "",

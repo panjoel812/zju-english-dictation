@@ -15,7 +15,7 @@
   {
     "name": "Druck",
     "trans": [
-      "压力，负担；压"
+      "der（阳性） · 压力，负担；压"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Sozialwissenschaften",
     "trans": [
-      "社会科学"
+      "die（复数） · 社会科学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Forscher",
     "trans": [
-      "研究者，学者"
+      "der（阳性） · 研究者，学者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Studie",
     "trans": [
-      "（科学）研究，论文"
+      "die（阴性） · （科学）研究，论文"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Perspektive",
     "trans": [
-      "前景，前途；观点，看法"
+      "die（阴性） · 前景，前途；观点，看法"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Verantwortung",
     "trans": [
-      "责任，责任心"
+      "die（阴性） · 责任，责任心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Beschäftigung",
     "trans": [
-      "工作，职业"
+      "die（阴性） · 工作，职业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Bedingung",
     "trans": [
-      "条件"
+      "die（阴性） · 条件"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Schlüsselfaktor",
     "trans": [
-      "关键因素"
+      "der（阳性） · 关键因素"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Zukunft",
     "trans": [
-      "未来"
+      "die（阴性） · 未来"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Konsequenz",
     "trans": [
-      "结果，后果"
+      "die（阴性） · 结果，后果"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Haltung",
     "trans": [
-      "态度，立场"
+      "die（阴性） · 态度，立场"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Ehrgeiz",
     "trans": [
-      "抱负，雄心；野心"
+      "der（阳性） · 抱负，雄心；野心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Schulabschluss",
     "trans": [
-      "中学学历"
+      "der（阳性） · 中学学历"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Ventil",
     "trans": [
-      "阀门"
+      "das（中性） · 阀门"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Herausforderung",
     "trans": [
-      "挑战"
+      "die（阴性） · 挑战"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Droge",
     "trans": [
-      "毒品；药物"
+      "die（阴性） · 毒品；药物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Überalterung",
     "trans": [
-      "人口老化"
+      "die（阴性） · 人口老化"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Gegenteil",
     "trans": [
-      "相反，反面"
+      "das（中性） · 相反，反面"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Zwang",
     "trans": [
-      "束缚，约束；强迫，迫使"
+      "der（阳性） · 束缚，约束；强迫，迫使"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Förderung",
     "trans": [
-      "支持，促进，推动"
+      "die（阴性） · 支持，促进，推动"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Ideal",
     "trans": [
-      "理想"
+      "das（中性） · 理想"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Kommunikationsmittel",
     "trans": [
-      "通讯手段，交际工具"
+      "das（中性） · 通讯手段，交际工具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Leiter",
     "trans": [
-      "梯子，阶梯"
+      "die（阴性） · 梯子，阶梯"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Stand",
     "trans": [
-      "状况；水平"
+      "der（阳性） · 状况；水平"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Selbstdarstellung",
     "trans": [
-      "自我表现，自我描述"
+      "die（阴性） · 自我表现，自我描述"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Identität",
     "trans": [
-      "认同；一致"
+      "die（阴性） · 认同；一致"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Klingelton",
     "trans": [
-      "铃声"
+      "der（阳性） · 铃声"
     ],
     "usphone": "",
     "ukphone": "",

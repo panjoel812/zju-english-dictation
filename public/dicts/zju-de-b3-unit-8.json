@@ -2,7 +2,7 @@
   {
     "name": "Restmüll",
     "trans": [
-      "剩余垃圾"
+      "der（阳性） · 剩余垃圾"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Sondermüll",
     "trans": [
-      "特殊垃圾"
+      "der（阳性） · 特殊垃圾"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Tonne",
     "trans": [
-      "桶；吨"
+      "die（阴性） · 桶；吨"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Biotonne",
     "trans": [
-      "有机垃圾桶"
+      "die（阴性） · 有机垃圾桶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Sack",
     "trans": [
-      "袋子"
+      "der（阳性） · 袋子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Knappheit",
     "trans": [
-      "短缺，不足"
+      "die（阴性） · 短缺，不足"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Pol",
     "trans": [
-      "极，极地；电极"
+      "der（阳性） · 极，极地；电极"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Süßwasser",
     "trans": [
-      "淡水"
+      "das（中性） · 淡水"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Vorrat",
     "trans": [
-      "储备，储存"
+      "der（阳性） · 储备，储存"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Wasserhahn",
     "trans": [
-      "水龙头"
+      "der（阳性） · 水龙头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Waschmittel",
     "trans": [
-      "洗涤剂"
+      "das（中性） · 洗涤剂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Erdöl",
     "trans": [
-      "石油，原油"
+      "das（中性） · 石油，原油"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Erdgas",
     "trans": [
-      "天然气"
+      "das（中性） · 天然气"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Kohle",
     "trans": [
-      "煤"
+      "die（阴性） · 煤"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Energieträger",
     "trans": [
-      "能产生能量的物质"
+      "der（阳性） · 能产生能量的物质"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Kraftwerk",
     "trans": [
-      "发电厂"
+      "das（中性） · 发电厂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Kohlendioxyd",
     "trans": [
-      "二氧化碳"
+      "das（中性） · 二氧化碳"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Treibhauseffekt",
     "trans": [
-      "温室效应"
+      "der（阳性） · 温室效应"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Biomasse",
     "trans": [
-      "生物质"
+      "die（阴性） · 生物质"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Glühbirne",
     "trans": [
-      "白炽灯泡"
+      "die（阴性） · 白炽灯泡"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Dose",
     "trans": [
-      "易拉罐，盒，罐头"
+      "die（阴性） · 易拉罐，盒，罐头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Umweltkiller",
     "trans": [
-      "环境杀手"
+      "der（阳性） · 环境杀手"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Aluminium",
     "trans": [
-      "铝"
+      "das（中性） · 铝"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Produktion",
     "trans": [
-      "生产，制造；产量"
+      "die（阴性） · 生产，制造；产量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Dioxin",
     "trans": [
-      "二恶英"
+      "das（中性） · 二恶英"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Mehrwegflasche",
     "trans": [
-      "可回收瓶"
+      "die（阴性） · 可回收瓶"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Limo",
     "trans": [
-      "汽水"
+      "die（阴性） / das（中性） · 汽水"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Batterie",
     "trans": [
-      "电池"
+      "die（阴性） · 电池"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Radio",
     "trans": [
-      "收音机"
+      "das（中性） · 收音机"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Fernbedienung",
     "trans": [
-      "遥控器"
+      "die（阴性） · 遥控器"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Spielzeug",
     "trans": [
-      "玩具"
+      "das（中性） · 玩具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Ratschlag",
     "trans": [
-      "建议，劝告"
+      "der（阳性） · 建议，劝告"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Plastik",
     "trans": [
-      "塑料"
+      "das（中性） · 塑料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Becher",
     "trans": [
-      "杯子（平底无把）"
+      "der（阳性） · 杯子（平底无把）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Deponie",
     "trans": [
-      "垃圾堆放场"
+      "die（阴性） · 垃圾堆放场"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Rohstoff",
     "trans": [
-      "原材料"
+      "der（阳性） · 原材料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Heizenergie",
     "trans": [
-      "供暖能源"
+      "die（阴性） · 供暖能源"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Kunststoff",
     "trans": [
-      "塑料，合成材料"
+      "der（阳性） · 塑料，合成材料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Transport",
     "trans": [
-      "运输，运送"
+      "der（阳性） · 运输，运送"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Reinigung",
     "trans": [
-      "洗，清洗"
+      "die（阴性） · 洗，清洗"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Verfahren",
     "trans": [
-      "方法"
+      "das（中性） · 方法"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Lagerplatz",
     "trans": [
-      "储藏处"
+      "der（阳性） · 储藏处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Abfall",
     "trans": [
-      "垃圾，废物，废料"
+      "der（阳性） · 垃圾，废物，废料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Mehrfamilienhaus",
     "trans": [
-      "多户住宅"
+      "das（中性） · 多户住宅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Verpackung",
     "trans": [
-      "包装材料；包装"
+      "die（阴性） · 包装材料；包装"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Container",
     "trans": [
-      "大型垃圾箱；集装箱"
+      "der（阳性） · 大型垃圾箱；集装箱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Anwohner",
     "trans": [
-      "临街的居民"
+      "der（阳性） · 临街的居民"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Keller",
     "trans": [
-      "地下室"
+      "der（阳性） · 地下室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Karton",
     "trans": [
-      "硬纸盒；纸板"
+      "der（阳性） · 硬纸盒；纸板"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1094,7 +1094,7 @@
   {
     "name": "Zahnbürste",
     "trans": [
-      "牙刷"
+      "die（阴性） · 牙刷"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1107,7 @@
   {
     "name": "Einmalwindel",
     "trans": [
-      "一次性尿布"
+      "die（阴性） · 一次性尿布"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Pfand",
     "trans": [
-      "押金；抵押金"
+      "das（中性） · 押金；抵押金"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Einblick",
     "trans": [
-      "认识，了解"
+      "der（阳性） · 认识，了解"
     ],
     "usphone": "",
     "ukphone": "",

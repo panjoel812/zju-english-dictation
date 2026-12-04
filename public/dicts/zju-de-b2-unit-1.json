@@ -2,7 +2,7 @@
   {
     "name": "Persönlichkeit",
     "trans": [
-      "个性，性格"
+      "die（阴性） · 个性，性格"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Aussehen",
     "trans": [
-      "外貌，外表"
+      "das（中性） · 外貌，外表"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Person",
     "trans": [
-      "(单个的）人；人物"
+      "die（阴性） · (单个的）人；人物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Anzug",
     "trans": [
-      "西装，西服"
+      "der（阳性） · 西装，西服"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Kleid",
     "trans": [
-      "连衣裙，女服"
+      "das（中性） · 连衣裙，女服"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Lieblingslehrer",
     "trans": [
-      "喜爱的老师"
+      "der（阳性） · 喜爱的老师"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Geschichte",
     "trans": [
-      "历史；故事，童话"
+      "die（阴性） · 历史；故事，童话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Hilfe",
     "trans": [
-      "S. 帮助，救助"
+      "die（阴性） · S. 帮助，救助"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Note",
     "trans": [
-      "分数，成绩"
+      "die（阴性） · 分数，成绩"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Fach",
     "trans": [
-      "专业"
+      "das（中性） · 专业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Mensch",
     "trans": [
-      "人"
+      "der（阳性） · 人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Witz",
     "trans": [
-      "玩笑，笑话"
+      "der（阳性） · 玩笑，笑话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Thema",
     "trans": [
-      "题目，主题"
+      "das（中性） · 题目，主题"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Bierbauch",
     "trans": [
-      "啤酒肚"
+      "der（阳性） · 啤酒肚"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Erklärung",
     "trans": [
-      "S. 解释"
+      "die（阴性） · S. 解释"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Geduld",
     "trans": [
-      "耐心"
+      "die（阴性） · 耐心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Laune",
     "trans": [
-      "情绪，心境"
+      "die（阴性） · 情绪，心境"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Chance",
     "trans": [
-      "机会"
+      "die（阴性） · 机会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Mantel",
     "trans": [
-      "大衣，外套"
+      "der（阳性） · 大衣，外套"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Bluse",
     "trans": [
-      "女衬衣，女上衣"
+      "die（阴性） · 女衬衣，女上衣"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Hose",
     "trans": [
-      "裤子"
+      "die（阴性） · 裤子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Grund",
     "trans": [
-      "理由，动机，原因；土地"
+      "der（阳性） · 理由，动机，原因；土地"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Besuch",
     "trans": [
-      "访问，做客；客人"
+      "der（阳性） · 访问，做客；客人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Schokolade",
     "trans": [
-      "巧克力"
+      "die（阴性） · 巧克力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Junge",
     "trans": [
-      "小伙子，男孩，少年"
+      "der（阳性） · 小伙子，男孩，少年"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Sonnenbrille",
     "trans": [
-      "太阳镜"
+      "die（阴性） · 太阳镜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Typ",
     "trans": [
-      "(人的）类型；（物的）种类；(青年用语）人，家伙（指男的）"
+      "der（阳性） · (人的）类型；（物的）种类；(青年用语）人，家伙（指男的）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -741,9 +741,9 @@
     "sourceNotes": ""
   },
   {
-    "name": "T-shirt",
+    "name": "T-Shirt",
     "trans": [
-      "T恤衫"
+      "das（中性） · T恤衫"
     ],
     "usphone": "",
     "ukphone": "",
@@ -751,12 +751,13 @@
     "sourceSheet": "B2E1",
     "sourceMeaning": "T恤衫",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "T-shirt"
   },
   {
     "name": "Klasse",
     "trans": [
-      "班级"
+      "die（阴性） · 班级"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +783,7 @@
   {
     "name": "Gewicht",
     "trans": [
-      "重量"
+      "das（中性） · 重量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +835,7 @@
   {
     "name": "Figur",
     "trans": [
-      "身材，身段，体型"
+      "die（阴性） · 身材，身段，体型"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +926,7 @@
   {
     "name": "Charakter",
     "trans": [
-      "性格，品性"
+      "der（阳性） · 性格，品性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +939,7 @@
   {
     "name": "Herz",
     "trans": [
-      "心，心脏，心灵，心肠"
+      "das（中性） · 心，心脏，心灵，心肠"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +952,7 @@
   {
     "name": "Alter",
     "trans": [
-      "年龄；老年"
+      "das（中性） · 年龄；老年"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +965,7 @@
   {
     "name": "Größe",
     "trans": [
-      "身高，大小，尺码，面积"
+      "die（阴性） · 身高，大小，尺码，面积"
     ],
     "usphone": "",
     "ukphone": "",

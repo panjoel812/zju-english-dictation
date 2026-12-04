@@ -2,7 +2,7 @@
   {
     "name": "Windkraft",
     "trans": [
-      "风力"
+      "die（阴性） · 风力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Windkraftwerk",
     "trans": [
-      "风力发电厂"
+      "das（中性） · 风力发电厂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Kapazität",
     "trans": [
-      "电容量"
+      "die（阴性） · 电容量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Küste",
     "trans": [
-      "海岸，沿海地区"
+      "die（阴性） · 海岸，沿海地区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Seemeile",
     "trans": [
-      "海里"
+      "die（阴性） · 海里"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Streifen",
     "trans": [
-      "条（状物），带"
+      "der（阳性） · 条（状物），带"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Rotor",
     "trans": [
-      "机器的转动部分"
+      "der（阳性） · 机器的转动部分"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Umfang",
     "trans": [
-      "范围，规模"
+      "der（阳性） · 范围，规模"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Grundlage",
     "trans": [
-      "基础，根据"
+      "die（阴性） · 基础，根据"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Fabrikant",
     "trans": [
-      "工厂主"
+      "der（阳性） · 工厂主"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Assistent",
     "trans": [
-      "助教，助手"
+      "der（阳性） · 助教，助手"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Ruhm",
     "trans": [
-      "声誉，名望"
+      "der（阳性） · 声誉，名望"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Zufall",
     "trans": [
-      "偶然（事件），巧合"
+      "der（阳性） · 偶然（事件），巧合"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Skelett",
     "trans": [
-      "骨骼，骷髅"
+      "das（中性） · 骨骼，骷髅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Talent",
     "trans": [
-      "天赋，才能"
+      "das（中性） · 天赋，才能"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Entschluss",
     "trans": [
-      "决定，决心"
+      "der（阳性） · 决定，决心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Volontär",
     "trans": [
-      "实习生，志愿者"
+      "der（阳性） · 实习生，志愿者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Patent",
     "trans": [
-      "专利"
+      "das（中性） · 专利"
     ],
     "usphone": "",
     "ukphone": "",

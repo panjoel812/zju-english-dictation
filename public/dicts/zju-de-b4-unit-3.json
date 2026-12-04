@@ -2,7 +2,7 @@
   {
     "name": "Geheimnis",
     "trans": [
-      "秘密，机密"
+      "das（中性） · 秘密，机密"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Nervosität",
     "trans": [
-      "紧张，焦躁"
+      "die（阴性） · 紧张，焦躁"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Langeweile",
     "trans": [
-      "无聊"
+      "die（阴性） · 无聊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Energie",
     "trans": [
-      "能量，精力"
+      "die（阴性） · 能量，精力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Schach",
     "trans": [
-      "（国际）象棋"
+      "das（中性） · （国际）象棋"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Stress",
     "trans": [
-      "压力"
+      "der（阳性） · 压力"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Rhythmus",
     "trans": [
-      "节奏"
+      "der（阳性） · 节奏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Kreislauf",
     "trans": [
-      "循环（运动）"
+      "der（阳性） · 循环（运动）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Wechsel",
     "trans": [
-      "变化；更换"
+      "der（阳性） · 变化；更换"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Immunsystem",
     "trans": [
-      "免疫系统"
+      "das（中性） · 免疫系统"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Zusammenbruch",
     "trans": [
-      "崩溃，中断，倒塌"
+      "der（阳性） · 崩溃，中断，倒塌"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Zeichen",
     "trans": [
-      "符号，信号，征兆"
+      "das（中性） · 符号，信号，征兆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Signal",
     "trans": [
-      "信号"
+      "das（中性） · 信号"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Luxus",
     "trans": [
-      "奢侈，豪华"
+      "der（阳性） · 奢侈，豪华"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Qual",
     "trans": [
-      "痛苦，烦恼，折磨"
+      "die（阴性） · 痛苦，烦恼，折磨"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Faktor",
     "trans": [
-      "要素，因素"
+      "der（阳性） · 要素，因素"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Abwechslung",
     "trans": [
-      "消遣，调剂"
+      "die（阴性） · 消遣，调剂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Übergangszone",
     "trans": [
-      "过渡区"
+      "die（阴性） · 过渡区"
     ],
     "usphone": "",
     "ukphone": "",
@@ -559,9 +559,9 @@
     "sourceNotes": ""
   },
   {
-    "name": "Matraze",
+    "name": "Matratze",
     "trans": [
-      "垫子，床垫"
+      "die（阴性） · 垫子，床垫"
     ],
     "usphone": "",
     "ukphone": "",
@@ -569,7 +569,8 @@
     "sourceSheet": "B4E3",
     "sourceMeaning": "垫子，床垫",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "Matraze"
   },
   {
     "name": "dösen",
@@ -587,7 +588,7 @@
   {
     "name": "Akte",
     "trans": [
-      "文件，档案"
+      "die（阴性） · 文件，档案"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +601,7 @@
   {
     "name": "Viertelstunde",
     "trans": [
-      "一刻钟"
+      "die（阴性） · 一刻钟"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +666,7 @@
   {
     "name": "Angestellte",
     "trans": [
-      "d. w. Adj. 职员，雇员"
+      "die（阴性） · d. w. Adj. 职员，雇员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +679,7 @@
   {
     "name": "Experiment",
     "trans": [
-      "实验"
+      "das（中性） · 实验"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +744,7 @@
   {
     "name": "Prozent",
     "trans": [
-      "百分率，百分数；Pl. 折扣，回扣"
+      "das（中性） · 百分率，百分数；Pl. 折扣，回扣"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +770,7 @@
   {
     "name": "Umstand",
     "trans": [
-      "情况；Pl. 麻烦，过分（准备等）"
+      "der（阳性） · 情况；Pl. 麻烦，过分（准备等）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +809,7 @@
   {
     "name": "Serie",
     "trans": [
-      "系列剧，连续剧"
+      "die（阴性） · 系列剧，连续剧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +822,7 @@
   {
     "name": "Held",
     "trans": [
-      "英雄；主角"
+      "der（阳性） · 英雄；主角"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +835,7 @@
   {
     "name": "Folge",
     "trans": [
-      "次序，连续"
+      "die（阴性） · 次序，连续"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +874,7 @@
   {
     "name": "Haushalt",
     "trans": [
-      "家庭；预算，财政"
+      "der（阳性） · 家庭；预算，财政"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +900,7 @@
   {
     "name": "Bildschirm",
     "trans": [
-      "屏幕，荧光屏"
+      "der（阳性） · 屏幕，荧光屏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +926,7 @@
   {
     "name": "Hitliste",
     "trans": [
-      "排行榜"
+      "die（阴性） · 排行榜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +939,7 @@
   {
     "name": "Talkshow",
     "trans": [
-      "电视谈话节目"
+      "die（阴性） · 电视谈话节目"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +978,7 @@
   {
     "name": "Sinn",
     "trans": [
-      "意义，感觉"
+      "der（阳性） · 意义，感觉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1004,7 @@
   {
     "name": "Figur",
     "trans": [
-      "角色，人物"
+      "die（阴性） · 角色，人物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1017,7 @@
   {
     "name": "Geschehnis",
     "trans": [
-      "事件，意外的事"
+      "das（中性） · 事件，意外的事"
     ],
     "usphone": "",
     "ukphone": "",

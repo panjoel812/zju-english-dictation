@@ -2,7 +2,7 @@
   {
     "name": "Wissen",
     "trans": [
-      "知识；知道"
+      "das（中性） · 知识；知道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Technik",
     "trans": [
-      "技术（o. Pl.）；技能，技巧"
+      "die（阴性） · 技术（o. Pl.）；技能，技巧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Strategie",
     "trans": [
-      "战略，策略"
+      "die（阴性） · 战略，策略"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Motivation",
     "trans": [
-      "动力；诱因"
+      "die（阴性） · 动力；诱因"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Überblick",
     "trans": [
-      "概貌，概要"
+      "der（阳性） · 概貌，概要"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Struktur",
     "trans": [
-      "结构"
+      "die（阴性） · 结构"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Stoff",
     "trans": [
-      "物质；材料；资料"
+      "der（阳性） · 物质；材料；资料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Zusammenhang",
     "trans": [
-      "相互关系，关联"
+      "der（阳性） · 相互关系，关联"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Eindruck",
     "trans": [
-      "印象"
+      "der（阳性） · 印象"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Gehirn",
     "trans": [
-      "脑，大脑"
+      "das（中性） · 脑，大脑"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Fortschritt",
     "trans": [
-      "进步"
+      "der（阳性） · 进步"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Wortschatz",
     "trans": [
-      "词汇量"
+      "der（阳性） · 词汇量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Campus",
     "trans": [
-      "校园"
+      "der（阳性） · 校园"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Bibel",
     "trans": [
-      "圣经；经典"
+      "die（阴性） · 圣经；经典"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Metapher",
     "trans": [
-      "隐喻，比喻"
+      "die（阴性） · 隐喻，比喻"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Scham",
     "trans": [
-      "羞耻，羞愧"
+      "die（阴性） · 羞耻，羞愧"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Verhältnis",
     "trans": [
-      "关系"
+      "das（中性） · 关系"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Katalog",
     "trans": [
-      "目录"
+      "der（阳性） · 目录"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Heft",
     "trans": [
-      "本子，笔记本"
+      "das（中性） · 本子，笔记本"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Zettel",
     "trans": [
-      "纸条，纸片，便条"
+      "der（阳性） · 纸条，纸片，便条"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Tausch",
     "trans": [
-      "交换，互换"
+      "der（阳性） · 交换，互换"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Briefmarke",
     "trans": [
-      "邮票"
+      "die（阴性） · 邮票"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Schrift",
     "trans": [
-      "文字"
+      "die（阴性） · 文字"
     ],
     "usphone": "",
     "ukphone": "",

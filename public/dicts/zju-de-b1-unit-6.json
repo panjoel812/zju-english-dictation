@@ -2,7 +2,7 @@
   {
     "name": "Wohnhaus",
     "trans": [
-      "住宅"
+      "das（中性） · 住宅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Einfamilienhaus",
     "trans": [
-      "独宅，单户住宅"
+      "das（中性） · 独宅，单户住宅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Reihenhaus",
     "trans": [
-      "连排房屋"
+      "das（中性） · 连排房屋"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Wohngemeinschaft",
     "trans": [
-      "集体住房，合住套房"
+      "die（阴性） · 集体住房，合住套房"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Zimmer",
     "trans": [
-      "房间"
+      "das（中性） · 房间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Wohnzimmer",
     "trans": [
-      "起居室，客厅"
+      "das（中性） · 起居室，客厅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Schlafzimmer",
     "trans": [
-      "卧室，寝室"
+      "das（中性） · 卧室，寝室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Bad",
     "trans": [
-      "浴室"
+      "das（中性） · 浴室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Balkon",
     "trans": [
-      "阳台"
+      "der（阳性） · 阳台"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Flur",
     "trans": [
-      "走廊，过道"
+      "der（阳性） · 走廊，过道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Suche",
     "trans": [
-      "寻找"
+      "die（阴性） · 寻找"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Informatiker",
     "trans": [
-      "电脑工程师"
+      "der（阳性） · 电脑工程师"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Firma",
     "trans": [
-      "公司"
+      "die（阴性） · 公司"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Anzeige",
     "trans": [
-      "广告，告示"
+      "die（阴性） · 广告，告示"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Vermieter",
     "trans": [
-      "出租者（男）"
+      "der（阳性） · 出租者（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Vermieterin",
     "trans": [
-      "出租者（女）"
+      "die（阴性） · 出租者（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Problem",
     "trans": [
-      "问题，困难"
+      "das（中性） · 问题，困难"
     ],
     "usphone": "",
     "ukphone": "",
@@ -392,7 +392,7 @@
   {
     "name": "Fenster",
     "trans": [
-      "窗户，窗子"
+      "das（中性） · 窗户，窗子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Süden",
     "trans": [
-      "南部，南方，南面"
+      "der（阳性） · 南部，南方，南面"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Internetanschluss",
     "trans": [
-      "网络接口"
+      "der（阳性） · 网络接口"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Parkplatz",
     "trans": [
-      "停车场"
+      "der（阳性） · 停车场"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Miete",
     "trans": [
-      "租金"
+      "die（阴性） · 租金"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Monat",
     "trans": [
-      "月，月份"
+      "der（阳性） · 月，月份"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Nachbar",
     "trans": [
-      "邻居（男）"
+      "der（阳性） · 邻居（男）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Nachbarin",
     "trans": [
-      "邻居（女）"
+      "die（阴性） · 邻居（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Haustier",
     "trans": [
-      "宠物"
+      "das（中性） · 宠物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Umzug",
     "trans": [
-      "搬家"
+      "der（阳性） · 搬家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Drehstuhl",
     "trans": [
-      "转椅"
+      "der（阳性） · 转椅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +678,7 @@
   {
     "name": "Nachttisch",
     "trans": [
-      "床头柜"
+      "der（阳性） · 床头柜"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Lampe",
     "trans": [
-      "灯"
+      "die（阴性） · 灯"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Wand",
     "trans": [
-      "墙壁，墙面"
+      "die（阴性） · 墙壁，墙面"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Ecke",
     "trans": [
-      "角落，隅"
+      "die（阴性） · 角落，隅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Regal",
     "trans": [
-      "架子，书架"
+      "das（中性） · 架子，书架"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Sache",
     "trans": [
-      "物品，东西，事情"
+      "die（阴性） · 物品，东西，事情"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Ordnung",
     "trans": [
-      "规则，秩序"
+      "die（阴性） · 规则，秩序"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Laptop",
     "trans": [
-      "手提电脑"
+      "der（阳性） / das（中性） · 手提电脑"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Stecker",
     "trans": [
-      "插头"
+      "der（阳性） · 插头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Steckdose",
     "trans": [
-      "插座"
+      "die（阴性） · 插座"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Koffer",
     "trans": [
-      "箱子"
+      "der（阳性） · 箱子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Kleidung",
     "trans": [
-      "衣服（总称）"
+      "die（阴性） · 衣服（总称）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Schrank",
     "trans": [
-      "柜，橱"
+      "der（阳性） · 柜，橱"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Wecker",
     "trans": [
-      "闹钟"
+      "der（阳性） · 闹钟"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Lärm",
     "trans": [
-      "噪音，嘈吵声"
+      "der（阳性） · 噪音，嘈吵声"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Rechnung",
     "trans": [
-      "账单"
+      "die（阴性） · 账单"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Termin",
     "trans": [
-      "约期，期限"
+      "der（阳性） · 约期，期限"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Schuh",
     "trans": [
-      "鞋，鞋子"
+      "der（阳性） · 鞋，鞋子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1081,7 +1081,7 @@
   {
     "name": "Doktor",
     "trans": [
-      "大夫，博士"
+      "der（阳性） · 大夫，博士"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1107,7 @@
   {
     "name": "Bus",
     "trans": [
-      "公共汽车"
+      "der（阳性） · 公共汽车"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Station",
     "trans": [
-      "车站"
+      "die（阴性） · 车站"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Heizung",
     "trans": [
-      "暖气"
+      "die（阴性） · 暖气"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1159,7 +1159,7 @@
   {
     "name": "Möbel",
     "trans": [
-      "家具"
+      "die（复数） · 家具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1172,7 +1172,7 @@
   {
     "name": "Lage",
     "trans": [
-      "位置，环境"
+      "die（阴性） · 位置，环境"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1224,7 +1224,7 @@
   {
     "name": "Park",
     "trans": [
-      "公园"
+      "der（阳性） · 公园"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1237,7 +1237,7 @@
   {
     "name": "Geschirrspülmaschine",
     "trans": [
-      "洗碗机"
+      "die（阴性） · 洗碗机"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1250,7 +1250,7 @@
   {
     "name": "Dusche",
     "trans": [
-      "沐浴；沐浴龙头；沐浴室"
+      "die（阴性） · 沐浴；沐浴龙头；沐浴室"
     ],
     "usphone": "",
     "ukphone": "",

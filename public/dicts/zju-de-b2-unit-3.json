@@ -80,7 +80,7 @@
   {
     "name": "Sauberkeit",
     "trans": [
-      "干净"
+      "die（阴性） · 干净"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Genauigkeit",
     "trans": [
-      "准确性；认真；准时"
+      "die（阴性） · 准确性；认真；准时"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Verkehrsregel",
     "trans": [
-      "交通规则"
+      "die（阴性） · 交通规则"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Gleichberechtigung",
     "trans": [
-      "平等权利"
+      "die（阴性） · 平等权利"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Blick",
     "trans": [
-      "目光，实现"
+      "der（阳性） · 目光，实现"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Schnaps",
     "trans": [
-      "烧酒"
+      "der（阳性） · 烧酒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Südamerikaner",
     "trans": [
-      "南美人"
+      "der（阳性） · 南美人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Stimmung",
     "trans": [
-      "情绪，气氛，情调"
+      "die（阴性） · 情绪，气氛，情调"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Vorurteil",
     "trans": [
-      "偏见，成见"
+      "das（中性） · 偏见，成见"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Religion",
     "trans": [
-      "宗教"
+      "die（阴性） · 宗教"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Wunsch",
     "trans": [
-      "愿望，意愿；希望，要求"
+      "der（阳性） · 愿望，意愿；希望，要求"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Kollege",
     "trans": [
-      "同事"
+      "der（阳性） · 同事"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Kontakt",
     "trans": [
-      "联系，接触"
+      "der（阳性） · 联系，接触"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Einkommen",
     "trans": [
-      "收入"
+      "das（中性） · 收入"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Stipendium",
     "trans": [
-      "奖学金"
+      "das（中性） · 奖学金"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Aufenthalt",
     "trans": [
-      "S. 逗留"
+      "der（阳性） · S. 逗留"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Möglichkeit",
     "trans": [
-      "可能性"
+      "die（阴性） · 可能性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Formalität",
     "trans": [
-      "手续"
+      "die（阴性） · 手续"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Plan",
     "trans": [
-      "S. (p..)计划，打算"
+      "der（阳性） · S. (p..)计划，打算"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Pflicht",
     "trans": [
-      "义务，责任"
+      "die（阴性） · 义务，责任"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Absicht",
     "trans": [
-      "S. (a...)打算，意图，目的"
+      "die（阴性） · S. (a...)打算，意图，目的"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Picknick",
     "trans": [
-      "野餐"
+      "das（中性） · 野餐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Roman",
     "trans": [
-      "长篇小说"
+      "der（阳性） · 长篇小说"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Sprachlabor",
     "trans": [
-      "语音实验室"
+      "das（中性） · 语音实验室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Kneipe",
     "trans": [
-      "小酒馆"
+      "die（阴性） · 小酒馆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Anfang",
     "trans": [
-      "S. 开始"
+      "der（阳性） · S. 开始"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Jugendliche",
     "trans": [
-      "d.w. Adj. 年轻人"
+      "die（阴性） · d.w. Adj. 年轻人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -925,7 +925,7 @@
   {
     "name": "Popmusik",
     "trans": [
-      "流行音乐"
+      "die（阴性） · 流行音乐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Konkurrenz",
     "trans": [
-      "竞争"
+      "die（阴性） · 竞争"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Gesamtbevölkerung",
     "trans": [
-      "人口总数"
+      "die（阴性） · 人口总数"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Bürger",
     "trans": [
-      "公民，市民"
+      "der（阳性） · 公民，市民"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1055,7 +1055,7 @@
   {
     "name": "Umfrage",
     "trans": [
-      "民意测试"
+      "die（阴性） · 民意测试"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1159,7 +1159,7 @@
   {
     "name": "Schutz",
     "trans": [
-      "保障，保护"
+      "der（阳性） · 保障，保护"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1172,7 +1172,7 @@
   {
     "name": "Konflikt",
     "trans": [
-      "冲突，纠纷"
+      "der（阳性） · 冲突，纠纷"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1198,7 +1198,7 @@
   {
     "name": "Nationalität",
     "trans": [
-      "民族，国籍"
+      "die（阴性） · 民族，国籍"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1211,7 +1211,7 @@
   {
     "name": "Gesellschaft",
     "trans": [
-      "社会，团体"
+      "die（阴性） · 社会，团体"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1237,7 +1237,7 @@
   {
     "name": "Entwicklung",
     "trans": [
-      "S. 发展；生长；提高"
+      "die（阴性） · S. 发展；生长；提高"
     ],
     "usphone": "",
     "ukphone": "",

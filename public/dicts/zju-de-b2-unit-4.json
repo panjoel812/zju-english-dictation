@@ -2,7 +2,7 @@
   {
     "name": "Wolf",
     "trans": [
-      "狼"
+      "der（阳性） · 狼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Geißlein",
     "trans": [
-      "小山羊"
+      "das（中性） · 小山羊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Schneewittchen",
     "trans": [
-      "白雪公主"
+      "das（中性） · 白雪公主"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Kaiser",
     "trans": [
-      "皇帝"
+      "der（阳性） · 皇帝"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Rotkäppchen",
     "trans": [
-      "小红帽"
+      "das（中性） · 小红帽"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Märchen",
     "trans": [
-      "童话"
+      "das（中性） · 童话"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Geiß",
     "trans": [
-      "（雌）山羊"
+      "die（阴性） · （雌）山羊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Holz",
     "trans": [
-      "木头"
+      "das（中性） · 木头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Wald",
     "trans": [
-      "森林"
+      "der（阳性） · 森林"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Stimme",
     "trans": [
-      "声音"
+      "die（阴性） · 声音"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Weile",
     "trans": [
-      "短时间，片刻"
+      "die（阴性） · 短时间，片刻"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Kreide",
     "trans": [
-      "粉笔"
+      "die（阴性） · 粉笔"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Türspalt",
     "trans": [
-      "门缝"
+      "der（阳性） · 门缝"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Mühle",
     "trans": [
-      "磨坊厂"
+      "die（阴性） · 磨坊厂"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Mehl",
     "trans": [
-      "面粉，米粉"
+      "das（中性） · 面粉，米粉"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Milchtopf",
     "trans": [
-      "奶锅"
+      "der（阳性） · 奶锅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Kasten",
     "trans": [
-      "盒子，箱子"
+      "der（阳性） · 盒子，箱子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Schere",
     "trans": [
-      "剪刀"
+      "die（阴性） · 剪刀"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Stein",
     "trans": [
-      "石头"
+      "der（阳性） · 石头"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Durst",
     "trans": [
-      "口渴"
+      "der（阳性） · 口渴"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Brunnen",
     "trans": [
-      "井"
+      "der（阳性） · 井"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Schritt",
     "trans": [
-      "步，步伐"
+      "der（阳性） · 步，步伐"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Ziel",
     "trans": [
-      "目标，目的"
+      "das（中性） · 目标，目的"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Korb",
     "trans": [
-      "篮子，筐子"
+      "der（阳性） · 篮子，筐子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Vortrag",
     "trans": [
-      "报告，演讲"
+      "der（阳性） · 报告，演讲"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Kindergarten",
     "trans": [
-      "幼儿园"
+      "der（阳性） · 幼儿园"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Mittelschule",
     "trans": [
-      "中学"
+      "die（阴性） · 中学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Flughafen",
     "trans": [
-      "飞机场"
+      "der（阳性） · 飞机场"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Regenschirm",
     "trans": [
-      "雨伞"
+      "der（阳性） · 雨伞"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Buchhandlung",
     "trans": [
-      "书店"
+      "die（阴性） · 书店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Wäsche",
     "trans": [
-      "洗涤物（指床上用品、衣物等）"
+      "die（阴性） · 洗涤物（指床上用品、衣物等）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -964,7 +964,7 @@
   {
     "name": "Anekdote",
     "trans": [
-      "（名人）轶事"
+      "die（阴性） · （名人）轶事"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1029,7 +1029,7 @@
   {
     "name": "Erinnerung",
     "trans": [
-      "纪念；回忆"
+      "die（阴性） · 纪念；回忆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1081,7 +1081,7 @@
   {
     "name": "Saal",
     "trans": [
-      "礼堂，大厅"
+      "der（阳性） · 礼堂，大厅"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1107,7 @@
   {
     "name": "Zuschauer",
     "trans": [
-      "观众"
+      "der（阳性） · 观众"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1120,7 +1120,7 @@
   {
     "name": "Franc",
     "trans": [
-      "法国法郎"
+      "der（阳性） · 法国法郎"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1146,7 +1146,7 @@
   {
     "name": "Jäger",
     "trans": [
-      "猎人"
+      "der（阳性） · 猎人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1172,7 +1172,7 @@
   {
     "name": "Volkssage",
     "trans": [
-      "民间传说"
+      "die（阴性） · 民间传说"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1198,7 +1198,7 @@
   {
     "name": "Nachbarschaft",
     "trans": [
-      "邻里关系"
+      "die（阴性） · 邻里关系"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1211,7 +1211,7 @@
   {
     "name": "Schlange",
     "trans": [
-      "蛇"
+      "die（阴性） · 蛇"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1224,7 +1224,7 @@
   {
     "name": "Umweg",
     "trans": [
-      "绕道"
+      "der（阳性） · 绕道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1237,7 +1237,7 @@
   {
     "name": "Augenblick",
     "trans": [
-      "瞬间"
+      "der（阳性） · 瞬间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1263,7 +1263,7 @@
   {
     "name": "Kranich",
     "trans": [
-      "鹤"
+      "der（阳性） · 鹤"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1315,7 +1315,7 @@
   {
     "name": "Drachenkönig",
     "trans": [
-      "龙王"
+      "der（阳性） · 龙王"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1328,7 +1328,7 @@
   {
     "name": "Edelstein",
     "trans": [
-      "宝石"
+      "der（阳性） · 宝石"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1367,7 +1367,7 @@
   {
     "name": "Abschied",
     "trans": [
-      "N. 告别，离别"
+      "der（阳性） · N. 告别，离别"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1393,7 +1393,7 @@
   {
     "name": "Hochwasser",
     "trans": [
-      "洪水"
+      "das（中性） · 洪水"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1419,7 +1419,7 @@
   {
     "name": "Berggipfel",
     "trans": [
-      "山巅，山顶"
+      "der（阳性） · 山巅，山顶"
     ],
     "usphone": "",
     "ukphone": "",

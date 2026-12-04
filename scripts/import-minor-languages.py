@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import the supplied six-language archive without rewriting source vocabulary."""
+"""Import the supplied six-language archive and apply reviewed course annotations."""
 import argparse
 import json
 import re
@@ -10,10 +10,15 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'de': '德语', 'es': '西班牙语', 'fr': '法语', 'ja': '日语', 'ko': '韩语', 'ru': '俄语'}
 EXPECTED = {'de': 3277, 'es': 656, 'fr': 433, 'ja': 2112, 'ko': 1060, 'ru': 376}
+GERMAN_ARTICLES = {
+    'm': 'der（阳性）', 'f': 'die（阴性）', 'n': 'das（中性）', 'p': 'die（复数）',
+}
 
 
 def prepare(archive):
     resources, outputs = [], {}
+    german = json.loads((ROOT / 'scripts/data/zju-german-articles.json').read_text())
+    german_entries = dict(german['entries'])
     with ZipFile(archive) as source:
         for lang, title in LANGUAGES.items():
             manifest = json.loads(source.read(f'data/{lang}/manifest.json'))
@@ -31,11 +36,19 @@ def prepare(archive):
                 prefix = ' / '.join(tags)
                 if prefix and not meaning.startswith(prefix):
                     meaning = f'{prefix} {meaning}'
+                name = row['word']
+                if lang == 'de':
+                    correction, articles = german_entries.pop(row['id'], [None, ''])
+                    name = correction or name
+                    if articles:
+                        meaning = f'{" / ".join(GERMAN_ARTICLES[article] for article in articles)} · {meaning}'
                 word = {
-                    'name': row['word'], 'trans': [meaning], 'usphone': '', 'ukphone': '',
+                    'name': name, 'trans': [meaning], 'usphone': '', 'ukphone': '',
                     'sourceId': row['id'], 'sourceSheet': row['sourceSheet'],
                     'sourceMeaning': row['meaning'], 'sourceTags': tags, 'sourceNotes': row['notes'],
                 }
+                if name != row['word']:
+                    word['sourceWord'] = row['word']
                 phonetic = re.fullmatch(r'音标:\s*(.+)', row['notes'])
                 if phonetic:
                     word['phonetic'] = phonetic[1]
@@ -57,6 +70,7 @@ def prepare(archive):
                     'inputHint': manifest.get('keyboard', {}).get('hint', '请切换至俄语输入法输入。' if lang == 'ru' else '可使用系统输入法输入；重音字母需保留。'),
                 })
                 outputs[ROOT / 'public' / 'dicts' / f'{identifier}.json'] = words
+    assert not german_entries, f'Unknown German source IDs: {sorted(german_entries)}'
     outputs[ROOT / 'src' / 'resources' / 'minorLanguages.json'] = resources
     return outputs
 

@@ -2,7 +2,7 @@
   {
     "name": "Service",
     "trans": [
-      "服务"
+      "der（阳性） · 服务"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Design",
     "trans": [
-      "设计，款式，样式"
+      "das（中性） · 设计，款式，样式"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Marke",
     "trans": [
-      "品牌，商标"
+      "die（阴性） · 品牌，商标"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Werbung",
     "trans": [
-      "广告"
+      "die（阴性） · 广告"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Reklame",
     "trans": [
-      "广告"
+      "die（阴性） · 广告"
     ],
     "usphone": "",
     "ukphone": "",
@@ -93,7 +93,7 @@
   {
     "name": "Treibstoff",
     "trans": [
-      "燃料"
+      "der（阳性） · 燃料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Zweig",
     "trans": [
-      "细枝；分支机构，部门"
+      "der（阳性） · 细枝；分支机构，部门"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Plakat",
     "trans": [
-      "招贴，广告画，海报"
+      "das（中性） · 招贴，广告画，海报"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Haufen",
     "trans": [
-      "堆，大量"
+      "der（阳性） · 堆，大量"
     ],
     "usphone": "",
     "ukphone": "",
@@ -145,7 +145,7 @@
   {
     "name": "Konsument",
     "trans": [
-      "消费者"
+      "der（阳性） · 消费者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Printmedium",
     "trans": [
-      "图书与报刊，书刊"
+      "das（中性） · 图书与报刊，书刊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -182,9 +182,9 @@
     "sourceNotes": ""
   },
   {
-    "name": "Brauche",
+    "name": "Branche",
     "trans": [
-      "部门，行业，专业"
+      "die（阴性） · 部门，行业，专业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -192,7 +192,8 @@
     "sourceSheet": "B4E7",
     "sourceMeaning": "部门，行业，专业",
     "sourceTags": [],
-    "sourceNotes": ""
+    "sourceNotes": "",
+    "sourceWord": "Brauche"
   },
   {
     "name": "vermarkten",
@@ -210,7 +211,7 @@
   {
     "name": "Budget",
     "trans": [
-      "预算，收支计划"
+      "das（中性） · 预算，收支计划"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +237,7 @@
   {
     "name": "Opfer",
     "trans": [
-      "牺牲，牺牲品"
+      "das（中性） · 牺牲，牺牲品"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +250,7 @@
   {
     "name": "Blatt",
     "trans": [
-      "叶子，纸张，报刊"
+      "das（中性） · 叶子，纸张，报刊"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +289,7 @@
   {
     "name": "Zunahme",
     "trans": [
-      "增加，增长"
+      "die（阴性） · 增加，增长"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +367,7 @@
   {
     "name": "Sorgfalt",
     "trans": [
-      "细心，周到，谨慎"
+      "die（阴性） · 细心，周到，谨慎"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +380,7 @@
   {
     "name": "Spur",
     "trans": [
-      "痕迹，踪迹"
+      "die（阴性） · 痕迹，踪迹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +406,7 @@
   {
     "name": "Vergangenheit",
     "trans": [
-      "过去"
+      "die（阴性） · 过去"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +471,7 @@
   {
     "name": "Instrument",
     "trans": [
-      "乐器，工具，仪器，手段"
+      "das（中性） · 乐器，工具，仪器，手段"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +497,7 @@
   {
     "name": "Mode",
     "trans": [
-      "时尚，时髦"
+      "die（阴性） · 时尚，时髦"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +549,7 @@
   {
     "name": "Produzent",
     "trans": [
-      "生产者，生产企业"
+      "der（阳性） · 生产者，生产企业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +601,7 @@
   {
     "name": "Teilnahmslosigkeit",
     "trans": [
-      "淡漠，无动于衷，漠不关心"
+      "die（阴性） · 淡漠，无动于衷，漠不关心"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +627,7 @@
   {
     "name": "Agentur",
     "trans": [
-      "代理处，代表处"
+      "die（阴性） · 代理处，代表处"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +640,7 @@
   {
     "name": "Übersättigung",
     "trans": [
-      "吃饱，吃腻"
+      "die（阴性） · 吃饱，吃腻"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +653,7 @@
   {
     "name": "Zeitpunkt",
     "trans": [
-      "时机，时刻"
+      "der（阳性） · 时机，时刻"
     ],
     "usphone": "",
     "ukphone": "",
@@ -678,7 +679,7 @@
   {
     "name": "Manager",
     "trans": [
-      "经理"
+      "der（阳性） · 经理"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +744,7 @@
   {
     "name": "Misserfolg",
     "trans": [
-      "失败，挫折"
+      "der（阳性） · 失败，挫折"
     ],
     "usphone": "",
     "ukphone": "",

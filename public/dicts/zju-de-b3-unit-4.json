@@ -15,7 +15,7 @@
   {
     "name": "Ski",
     "trans": [
-      "滑雪板"
+      "der（阳性） · 滑雪板"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Aktivität",
     "trans": [
-      "活动；积极性"
+      "die（阴性） · 活动；积极性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Studienaufenthalt",
     "trans": [
-      "（为了学习在国外）居留"
+      "der（阳性） · （为了学习在国外）居留"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Kommilitone",
     "trans": [
-      "大学同学"
+      "der（阳性） · 大学同学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Erscheinung",
     "trans": [
-      "现象，出现"
+      "die（阴性） · 现象，出现"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Reporter",
     "trans": [
-      "记者，通讯员"
+      "der（阳性） · 记者，通讯员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Material",
     "trans": [
-      "材料，资料"
+      "das（中性） · 材料，资料"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Statistik",
     "trans": [
-      "统计，统计表"
+      "die（阴性） · 统计，统计表"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Geselligkeit",
     "trans": [
-      "社交，交际"
+      "die（阴性） · 社交，交际"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Verhältnis",
     "trans": [
-      "比例，关系；情况"
+      "das（中性） · 比例，关系；情况"
     ],
     "usphone": "",
     "ukphone": "",
@@ -236,7 +236,7 @@
   {
     "name": "Mitgliedschaft",
     "trans": [
-      "获得成员资格"
+      "die（阴性） · 获得成员资格"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Schützenverein",
     "trans": [
-      "射击协会"
+      "der（阳性） · 射击协会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -288,7 +288,7 @@
   {
     "name": "Feuerwehr",
     "trans": [
-      "消防队"
+      "die（阴性） · 消防队"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Kreuz",
     "trans": [
-      "十字，十字形符号"
+      "das（中性） · 十字，十字形符号"
     ],
     "usphone": "",
     "ukphone": "",
@@ -314,7 +314,7 @@
   {
     "name": "Gesang",
     "trans": [
-      "歌唱，歌咏"
+      "der（阳性） · 歌唱，歌咏"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Taubenzüchter",
     "trans": [
-      "养鸽者"
+      "der（阳性） · 养鸽者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Liebhaber",
     "trans": [
-      "爱好者，倾慕者"
+      "der（阳性） · 爱好者，倾慕者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Sportbund",
     "trans": [
-      "体育协会"
+      "der（阳性） · 体育协会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Organisation",
     "trans": [
-      "组织，机构"
+      "die（阴性） · 组织，机构"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Datum",
     "trans": [
-      "日期；数据（复数）"
+      "das（中性） · 日期；数据（复数）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Prägung",
     "trans": [
-      "具有......特色，特征，特性"
+      "die（阴性） · 具有......特色，特征，特性"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Schlittschuh",
     "trans": [
-      "滑冰鞋"
+      "der（阳性） · 滑冰鞋"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Ruder",
     "trans": [
-      "桨（固定式）；船舵"
+      "das（中性） · 桨（固定式）；船舵"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Hälfte",
     "trans": [
-      "一半，二分之一"
+      "die（阴性） · 一半，二分之一"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Anteil",
     "trans": [
-      "部分，份额"
+      "der（阳性） · 部分，份额"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Art",
     "trans": [
-      "种类，方式，方法"
+      "die（阴性） · 种类，方式，方法"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Seele",
     "trans": [
-      "灵魂；核心人物"
+      "die（阴性） · 灵魂；核心人物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Probe",
     "trans": [
-      "排练；试验；样品"
+      "die（阴性） · 排练；试验；样品"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Beitrag",
     "trans": [
-      "会费；贡献"
+      "der（阳性） · 会费；贡献"
     ],
     "usphone": "",
     "ukphone": "",
@@ -600,7 +600,7 @@
   {
     "name": "Fahrbahn",
     "trans": [
-      "车行道"
+      "die（阴性） · 车行道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Lebensgefahr",
     "trans": [
-      "生命危险"
+      "die（阴性） · 生命危险"
     ],
     "usphone": "",
     "ukphone": "",
@@ -626,7 +626,7 @@
   {
     "name": "Vietnamesin",
     "trans": [
-      "越南人（女）"
+      "die（阴性） · 越南人（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Einstellung",
     "trans": [
-      "（只用单数）态度，看法；聘用，雇用"
+      "die（阴性） · （只用单数）态度，看法；聘用，雇用"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Ärger",
     "trans": [
-      "生气，恼火"
+      "der（阳性） · 生气，恼火"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Wirklichkeit",
     "trans": [
-      "事实，现实"
+      "die（阴性） · 事实，现实"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Floß",
     "trans": [
-      "筏子、木排、竹排"
+      "das（中性） · 筏子、木排、竹排"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Hindernislauf",
     "trans": [
-      "障碍赛跑"
+      "der（阳性） · 障碍赛跑"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Stange",
     "trans": [
-      "长棍；杆，竿"
+      "die（阴性） · 长棍；杆，竿"
     ],
     "usphone": "",
     "ukphone": "",
@@ -886,7 +886,7 @@
   {
     "name": "Rücksicht",
     "trans": [
-      "顾及，考虑"
+      "die（阴性） · 顾及，考虑"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Fähigkeit",
     "trans": [
-      "能力，才能"
+      "die（阴性） · 能力，才能"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Paddel",
     "trans": [
-      "（不固定的）桨"
+      "das（中性） · （不固定的）桨"
     ],
     "usphone": "",
     "ukphone": "",
@@ -951,7 +951,7 @@
   {
     "name": "Schwung",
     "trans": [
-      "推动力，冲力；活力，生机"
+      "der（阳性） · 推动力，冲力；活力，生机"
     ],
     "usphone": "",
     "ukphone": "",

@@ -2,7 +2,7 @@
   {
     "name": "Senior",
     "trans": [
-      "老年人，退休老人"
+      "der（阳性） · 老年人，退休老人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Lebensabschnitt",
     "trans": [
-      "生命的阶段"
+      "der（阳性） · 生命的阶段"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Apothekerin",
     "trans": [
-      "女药剂师"
+      "die（阴性） · 女药剂师"
     ],
     "usphone": "",
     "ukphone": "",
@@ -119,7 +119,7 @@
   {
     "name": "Schein",
     "trans": [
-      "证明；假币；假象"
+      "der（阳性） · 证明；假币；假象"
     ],
     "usphone": "",
     "ukphone": "",
@@ -158,7 +158,7 @@
   {
     "name": "Studienführer",
     "trans": [
-      "大学学习指南"
+      "der（阳性） · 大学学习指南"
     ],
     "usphone": "",
     "ukphone": "",
@@ -184,7 +184,7 @@
   {
     "name": "Theologie",
     "trans": [
-      "神学"
+      "die（阴性） · 神学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Biologie",
     "trans": [
-      "生物学"
+      "die（阴性） · 生物学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Ellenbogenmentalität",
     "trans": [
-      "肆无忌惮的心态"
+      "die（阴性） · 肆无忌惮的心态"
     ],
     "usphone": "",
     "ukphone": "",
@@ -353,7 +353,7 @@
   {
     "name": "Anweisung",
     "trans": [
-      "指示；指南，说明书"
+      "die（阴性） · 指示；指南，说明书"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Knie",
     "trans": [
-      "膝盖"
+      "das（中性） · 膝盖"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Träne",
     "trans": [
-      "眼泪"
+      "die（阴性） · 眼泪"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Teller",
     "trans": [
-      "盘子，碟子"
+      "der（阳性） · 盘子，碟子"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Boden",
     "trans": [
-      "地面；土地；（容器的）底部"
+      "der（阳性） · 地面；土地；（容器的）底部"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Heim",
     "trans": [
-      "家，住宅；......之家"
+      "das（中性） · 家，住宅；......之家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -509,7 +509,7 @@
   {
     "name": "Regierung",
     "trans": [
-      "政府"
+      "die（阴性） · 政府"
     ],
     "usphone": "",
     "ukphone": "",
@@ -522,7 +522,7 @@
   {
     "name": "Verfügung",
     "trans": [
-      "使用，利用，支配"
+      "die（阴性） · 使用，利用，支配"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Einrichtung",
     "trans": [
-      "设置，装置，设施"
+      "die（阴性） · 设置，装置，设施"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Wohlfahrtsanstalt",
     "trans": [
-      "福利院"
+      "die（阴性） · 福利院"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Apartment",
     "trans": [
-      "套房，公寓住房"
+      "das（中性） · 套房，公寓住房"
     ],
     "usphone": "",
     "ukphone": "",
@@ -639,7 +639,7 @@
   {
     "name": "Alternative",
     "trans": [
-      "其他可能性，不同方案；二者择一"
+      "die（阴性） · 其他可能性，不同方案；二者择一"
     ],
     "usphone": "",
     "ukphone": "",
@@ -652,7 +652,7 @@
   {
     "name": "Mangel",
     "trans": [
-      "缺少，缺乏某物"
+      "der（阳性） · 缺少，缺乏某物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Personal",
     "trans": [
-      "人员，职工"
+      "das（中性） · 人员，职工"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Leiterin",
     "trans": [
-      "女领导人"
+      "die（阴性） · 女领导人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Komitee",
     "trans": [
-      "委员会"
+      "das（中性） · 委员会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Dienstleistung",
     "trans": [
-      "服务性行业"
+      "die（阴性） · 服务性行业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Modell",
     "trans": [
-      "模式；模型；模特儿"
+      "das（中性） · 模式；模型；模特儿"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Argument",
     "trans": [
-      "论据"
+      "das（中性） · 论据"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Gebäude",
     "trans": [
-      "楼房，大厦，建筑物"
+      "das（中性） · 楼房，大厦，建筑物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Stammtisch",
     "trans": [
-      "常客的固定桌位"
+      "der（阳性） · 常客的固定桌位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Mitarbeiter",
     "trans": [
-      "同事，合作者"
+      "der（阳性） · 同事，合作者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Bescheid",
     "trans": [
-      "通知、告知、答复"
+      "der（阳性） · 通知、告知、答复"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Freiheit",
     "trans": [
-      "自由；自由的权利（复数）"
+      "die（阴性） · 自由；自由的权利（复数）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Projekt",
     "trans": [
-      "项目、方案；草案"
+      "das（中性） · 项目、方案；草案"
     ],
     "usphone": "",
     "ukphone": "",

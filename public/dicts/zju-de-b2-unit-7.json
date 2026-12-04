@@ -2,7 +2,7 @@
   {
     "name": "Krankenschwester",
     "trans": [
-      "女护士"
+      "die（阴性） · 女护士"
     ],
     "usphone": "",
     "ukphone": "",
@@ -15,7 +15,7 @@
   {
     "name": "Kfz-Mechaniker",
     "trans": [
-      "机动车机械师，机动车机械工"
+      "der（阳性） · 机动车机械师，机动车机械工"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Reisegruppe",
     "trans": [
-      "旅游团"
+      "die（阴性） · 旅游团"
     ],
     "usphone": "",
     "ukphone": "",
@@ -54,7 +54,7 @@
   {
     "name": "Geschäft",
     "trans": [
-      "生意，买卖；商店"
+      "das（中性） · 生意，买卖；商店"
     ],
     "usphone": "",
     "ukphone": "",
@@ -67,7 +67,7 @@
   {
     "name": "Spritze",
     "trans": [
-      "注射，打针"
+      "die（阴性） · 注射，打针"
     ],
     "usphone": "",
     "ukphone": "",
@@ -80,7 +80,7 @@
   {
     "name": "Bürokaufmann",
     "trans": [
-      "商务人员"
+      "der（阳性） · 商务人员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Werkstatt",
     "trans": [
-      "车间"
+      "die（阴性） · 车间"
     ],
     "usphone": "",
     "ukphone": "",
@@ -171,7 +171,7 @@
   {
     "name": "Vorschrift",
     "trans": [
-      "规定，规章"
+      "die（阴性） · 规定，规章"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Abitur",
     "trans": [
-      "文理中学毕业考试"
+      "das（中性） · 文理中学毕业考试"
     ],
     "usphone": "",
     "ukphone": "",
@@ -210,7 +210,7 @@
   {
     "name": "Realschule",
     "trans": [
-      "实科中学"
+      "die（阴性） · 实科中学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Schichtarbeit",
     "trans": [
-      "倒班制工作"
+      "die（阴性） · 倒班制工作"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Glück",
     "trans": [
-      "幸运，运气；幸福，成功"
+      "das（中性） · 幸运，运气；幸福，成功"
     ],
     "usphone": "",
     "ukphone": "",
@@ -275,7 +275,7 @@
   {
     "name": "Berufsschule",
     "trans": [
-      "职业学校"
+      "die（阴性） · 职业学校"
     ],
     "usphone": "",
     "ukphone": "",
@@ -301,7 +301,7 @@
   {
     "name": "Bewerbung",
     "trans": [
-      "求职信"
+      "die（阴性） · 求职信"
     ],
     "usphone": "",
     "ukphone": "",
@@ -327,7 +327,7 @@
   {
     "name": "Reisebüro",
     "trans": [
-      "旅行社"
+      "das（中性） · 旅行社"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Handelsfirma",
     "trans": [
-      "贸易公司"
+      "die（阴性） · 贸易公司"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Geschäftsreise",
     "trans": [
-      "商务出差"
+      "die（阴性） · 商务出差"
     ],
     "usphone": "",
     "ukphone": "",
@@ -379,7 +379,7 @@
   {
     "name": "Rückkehr",
     "trans": [
-      "归来，返回"
+      "die（阴性） · 归来，返回"
     ],
     "usphone": "",
     "ukphone": "",
@@ -418,7 +418,7 @@
   {
     "name": "Abschnitt",
     "trans": [
-      "段落，章节"
+      "der（阳性） · 段落，章节"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Zufriedenheit",
     "trans": [
-      "满意度"
+      "die（阴性） · 满意度"
     ],
     "usphone": "",
     "ukphone": "",
@@ -444,7 +444,7 @@
   {
     "name": "Berufswahl",
     "trans": [
-      "职业选择"
+      "die（阴性） · 职业选择"
     ],
     "usphone": "",
     "ukphone": "",
@@ -457,7 +457,7 @@
   {
     "name": "Dienstreise",
     "trans": [
-      "公务出差"
+      "die（阴性） · 公务出差"
     ],
     "usphone": "",
     "ukphone": "",
@@ -470,7 +470,7 @@
   {
     "name": "Überstunde",
     "trans": [
-      "加班，加点"
+      "die（阴性） · 加班，加点"
     ],
     "usphone": "",
     "ukphone": "",
@@ -496,7 +496,7 @@
   {
     "name": "Arbeitsklima",
     "trans": [
-      "工作环境，工作氛围"
+      "das（中性） · 工作环境，工作氛围"
     ],
     "usphone": "",
     "ukphone": "",
@@ -548,7 +548,7 @@
   {
     "name": "Strom",
     "trans": [
-      "电（流）；大河"
+      "der（阳性） · 电（流）；大河"
     ],
     "usphone": "",
     "ukphone": "",
@@ -574,7 +574,7 @@
   {
     "name": "Handschuh",
     "trans": [
-      "手套"
+      "der（阳性） · 手套"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Werkzeug",
     "trans": [
-      "工具"
+      "das（中性） · 工具"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Interesse",
     "trans": [
-      "兴趣"
+      "das（中性） · 兴趣"
     ],
     "usphone": "",
     "ukphone": "",
@@ -691,7 +691,7 @@
   {
     "name": "Widerspruch",
     "trans": [
-      "矛盾，异议"
+      "der（阳性） · 矛盾，异议"
     ],
     "usphone": "",
     "ukphone": "",
@@ -717,7 +717,7 @@
   {
     "name": "Berufswunsch",
     "trans": [
-      "从业愿望"
+      "der（阳性） · 从业愿望"
     ],
     "usphone": "",
     "ukphone": "",
@@ -730,7 +730,7 @@
   {
     "name": "Rundfunk",
     "trans": [
-      "广播电台"
+      "der（阳性） · 广播电台"
     ],
     "usphone": "",
     "ukphone": "",
@@ -743,7 +743,7 @@
   {
     "name": "Hörer",
     "trans": [
-      "听众，听者"
+      "der（阳性） · 听众，听者"
     ],
     "usphone": "",
     "ukphone": "",
@@ -756,7 +756,7 @@
   {
     "name": "Moderatorin",
     "trans": [
-      "女主持人"
+      "die（阴性） · 女主持人"
     ],
     "usphone": "",
     "ukphone": "",
@@ -769,7 +769,7 @@
   {
     "name": "Sendung",
     "trans": [
-      "播送，广播"
+      "die（阴性） · 播送，广播"
     ],
     "usphone": "",
     "ukphone": "",
@@ -795,7 +795,7 @@
   {
     "name": "Studio",
     "trans": [
-      "播音室，演播室"
+      "das（中性） · 播音室，演播室"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Gymnasium",
     "trans": [
-      "德国高级文理中学"
+      "das（中性） · 德国高级文理中学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -821,7 +821,7 @@
   {
     "name": "Medizin",
     "trans": [
-      "医学；药"
+      "die（阴性） · 医学；药"
     ],
     "usphone": "",
     "ukphone": "",
@@ -834,7 +834,7 @@
   {
     "name": "Aufgabe",
     "trans": [
-      "作业，任务"
+      "die（阴性） · 作业，任务"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Abschluss",
     "trans": [
-      "结束"
+      "der（阳性） · 结束"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Lehre",
     "trans": [
-      "学徒的学习期"
+      "die（阴性） · 学徒的学习期"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Industriekaufmann",
     "trans": [
-      "企业营销人员"
+      "der（阳性） · 企业营销人员"
     ],
     "usphone": "",
     "ukphone": "",
@@ -899,7 +899,7 @@
   {
     "name": "Aussicht",
     "trans": [
-      "希望，前途"
+      "die（阴性） · 希望，前途"
     ],
     "usphone": "",
     "ukphone": "",
@@ -912,7 +912,7 @@
   {
     "name": "Wirtschaftszweig",
     "trans": [
-      "经济部门"
+      "der（阳性） · 经济部门"
     ],
     "usphone": "",
     "ukphone": "",
@@ -938,7 +938,7 @@
   {
     "name": "Vorstellung",
     "trans": [
-      "设想，介绍"
+      "die（阴性） · 设想，介绍"
     ],
     "usphone": "",
     "ukphone": "",
@@ -977,7 +977,7 @@
   {
     "name": "Ausbildungsvertrag",
     "trans": [
-      "培训合同/协议"
+      "der（阳性） · 培训合同/协议"
     ],
     "usphone": "",
     "ukphone": "",
@@ -990,7 +990,7 @@
   {
     "name": "Betrieb",
     "trans": [
-      "企业"
+      "der（阳性） · 企业"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1003,7 +1003,7 @@
   {
     "name": "Auszubildende",
     "trans": [
-      "d.w. Adj. 接受培训的人，学徒"
+      "die（阴性） · d.w. Adj. 接受培训的人，学徒"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1016,7 +1016,7 @@
   {
     "name": "Theorie",
     "trans": [
-      "理论；原理"
+      "die（阴性） · 理论；原理"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1042,7 +1042,7 @@
   {
     "name": "Blockunterricht",
     "trans": [
-      "集中上课"
+      "der（阳性） · 集中上课"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1068,7 +1068,7 @@
   {
     "name": "Sozialkunde",
     "trans": [
-      "社会学"
+      "die（阴性） · 社会学"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1081,7 +1081,7 @@
   {
     "name": "Köchin",
     "trans": [
-      "厨师（女）"
+      "die（阴性） · 厨师（女）"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1094,7 +1094,7 @@
   {
     "name": "Abschlussprüfung",
     "trans": [
-      "毕业考试"
+      "die（阴性） · 毕业考试"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1107,7 +1107,7 @@
   {
     "name": "Zeugnis",
     "trans": [
-      "成绩单，证书，证明"
+      "das（中性） · 成绩单，证书，证明"
     ],
     "usphone": "",
     "ukphone": "",
@@ -1133,7 +1133,7 @@
   {
     "name": "Kosten",
     "trans": [
-      "费用"
+      "die（复数） · 费用"
     ],
     "usphone": "",
     "ukphone": "",

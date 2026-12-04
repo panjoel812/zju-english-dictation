@@ -15,7 +15,7 @@
   {
     "name": "Lektüre",
     "trans": [
-      "读物"
+      "die（阴性） · 读物"
     ],
     "usphone": "",
     "ukphone": "",
@@ -28,7 +28,7 @@
   {
     "name": "Stiftung",
     "trans": [
-      "基金会"
+      "die（阴性） · 基金会"
     ],
     "usphone": "",
     "ukphone": "",
@@ -41,7 +41,7 @@
   {
     "name": "Gegensatz",
     "trans": [
-      "对立，矛盾"
+      "der（阳性） · 对立，矛盾"
     ],
     "usphone": "",
     "ukphone": "",
@@ -106,7 +106,7 @@
   {
     "name": "Masse",
     "trans": [
-      "质量；群众；大量，块，团，堆"
+      "die（阴性） · 质量；群众；大量，块，团，堆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -132,7 +132,7 @@
   {
     "name": "Schuld",
     "trans": [
-      "责任，罪责；债"
+      "die（阴性） · 责任，罪责；债"
     ],
     "usphone": "",
     "ukphone": "",
@@ -197,7 +197,7 @@
   {
     "name": "Kompetenz",
     "trans": [
-      "才能，才识"
+      "die（阴性） · 才能，才识"
     ],
     "usphone": "",
     "ukphone": "",
@@ -223,7 +223,7 @@
   {
     "name": "Prozess",
     "trans": [
-      "过程，诉讼"
+      "der（阳性） · 过程，诉讼"
     ],
     "usphone": "",
     "ukphone": "",
@@ -249,7 +249,7 @@
   {
     "name": "Zugang",
     "trans": [
-      "入口，通道"
+      "der（阳性） · 入口，通道"
     ],
     "usphone": "",
     "ukphone": "",
@@ -262,7 +262,7 @@
   {
     "name": "Erzählung",
     "trans": [
-      "短篇小说"
+      "die（阴性） · 短篇小说"
     ],
     "usphone": "",
     "ukphone": "",
@@ -340,7 +340,7 @@
   {
     "name": "Hintergrund",
     "trans": [
-      "背景；次要地位"
+      "der（阳性） · 背景；次要地位"
     ],
     "usphone": "",
     "ukphone": "",
@@ -366,7 +366,7 @@
   {
     "name": "Bereich",
     "trans": [
-      "领域，范围"
+      "der（阳性） · 领域，范围"
     ],
     "usphone": "",
     "ukphone": "",
@@ -405,7 +405,7 @@
   {
     "name": "Horizont",
     "trans": [
-      "地平线；视野"
+      "der（阳性） · 地平线；视野"
     ],
     "usphone": "",
     "ukphone": "",
@@ -431,7 +431,7 @@
   {
     "name": "Pädagoge",
     "trans": [
-      "教育家"
+      "der（阳性） · 教育家"
     ],
     "usphone": "",
     "ukphone": "",
@@ -483,7 +483,7 @@
   {
     "name": "Vorbild",
     "trans": [
-      "榜样，模范"
+      "das（中性） · 榜样，模范"
     ],
     "usphone": "",
     "ukphone": "",
@@ -535,7 +535,7 @@
   {
     "name": "Last",
     "trans": [
-      "重量，负担，债务"
+      "die（阴性） · 重量，负担，债务"
     ],
     "usphone": "",
     "ukphone": "",
@@ -561,7 +561,7 @@
   {
     "name": "Umfeld",
     "trans": [
-      "周围的环境"
+      "das（中性） · 周围的环境"
     ],
     "usphone": "",
     "ukphone": "",
@@ -587,7 +587,7 @@
   {
     "name": "Ausgabe",
     "trans": [
-      "版（本）；Pl. 支出，费用；o. Pl. 递交，支付"
+      "die（阴性） · 版（本）；Pl. 支出，费用；o. Pl. 递交，支付"
     ],
     "usphone": "",
     "ukphone": "",
@@ -613,7 +613,7 @@
   {
     "name": "Wanne",
     "trans": [
-      "（浴）盆"
+      "die（阴性） · （浴）盆"
     ],
     "usphone": "",
     "ukphone": "",
@@ -665,7 +665,7 @@
   {
     "name": "Folie",
     "trans": [
-      "薄膜，箔"
+      "die（阴性） · 薄膜，箔"
     ],
     "usphone": "",
     "ukphone": "",
@@ -704,7 +704,7 @@
   {
     "name": "Kugel",
     "trans": [
-      "球，球体；子弹"
+      "die（阴性） · 球，球体；子弹"
     ],
     "usphone": "",
     "ukphone": "",
@@ -782,7 +782,7 @@
   {
     "name": "Prinzip",
     "trans": [
-      "原则"
+      "das（中性） · 原则"
     ],
     "usphone": "",
     "ukphone": "",
@@ -808,7 +808,7 @@
   {
     "name": "Technologie",
     "trans": [
-      "技术，工艺"
+      "die（阴性） · 技术，工艺"
     ],
     "usphone": "",
     "ukphone": "",
@@ -847,7 +847,7 @@
   {
     "name": "Leihbücherei",
     "trans": [
-      "图书出租公司"
+      "die（阴性） · 图书出租公司"
     ],
     "usphone": "",
     "ukphone": "",
@@ -860,7 +860,7 @@
   {
     "name": "Videothek",
     "trans": [
-      "录像片出租公司"
+      "die（阴性） · 录像片出租公司"
     ],
     "usphone": "",
     "ukphone": "",
@@ -873,7 +873,7 @@
   {
     "name": "Besitz",
     "trans": [
-      "财产，产业"
+      "der（阳性） · 财产，产业"
     ],
     "usphone": "",
     "ukphone": "",

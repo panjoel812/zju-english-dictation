@@ -724,6 +724,31 @@ try {
   })
 
   await check(
+    'chapter results keep skipped words separate and keyboard playback does not leave the dialog',
+    async (page) => {
+      const input = page.getByRole('textbox', { name: '英文默写输入' })
+      await input.fill('incorrect')
+      await input.press('Enter')
+      await expect(input).toHaveAttribute('aria-invalid', 'true')
+      await input.fill('entrepreneur')
+      await input.press('Enter')
+      await expect(input).toHaveValue('')
+      await page.getByRole('button', { name: '跳过该词' }).click()
+      const results = page.getByRole('dialog', { name: /Unit 1 Reading 1/ })
+      await expect(results).toContainText('已练 1 / 2 词')
+      await expect(results.getByRole('listitem')).toHaveCount(1)
+      const replay = results.getByRole('button', { name: '朗读 entrepreneur' })
+      await expect(replay).toContainText('n. 企业家')
+      await replay.press('Enter')
+      await expect(results).toBeVisible()
+      await results.getByRole('button', { name: '重复本章节' }).click()
+      await expect(results).toHaveCount(0)
+      await expect(input).toHaveValue('')
+    },
+    { mobile: true, dictionary: words.slice(0, 2) },
+  )
+
+  await check(
     'Chinese visibility stays enabled after loading the next chapter',
     async (page) => {
       await page.getByRole('button', { name: /开关释义显示/ }).click()

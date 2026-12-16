@@ -105,7 +105,7 @@ const App: React.FC = () => {
   }, [state.chapterData.words])
 
   useEffect(() => {
-    if (!state.isTyping) {
+    if (!state.isTyping && !state.isFinished) {
       const onKeyDown = (e: KeyboardEvent) => {
         if (e.defaultPrevented || (e.target instanceof Element && e.target.closest('[role="combobox"], [role="listbox"]'))) return
         if (wholeWordMode && e.target instanceof HTMLElement && e.target.closest('input, textarea, select, [contenteditable="true"]'))
@@ -120,7 +120,7 @@ const App: React.FC = () => {
 
       return () => window.removeEventListener('keydown', onKeyDown)
     }
-  }, [state.isTyping, isLoading, dispatch, wholeWordMode])
+  }, [state.isTyping, state.isFinished, isLoading, dispatch, wholeWordMode])
 
   useEffect(() => {
     if (words !== undefined) {
@@ -199,7 +199,7 @@ const App: React.FC = () => {
             ) : (
               !state.isFinished && <WordPanel />
             )}
-            <Speed />
+            {!state.isFinished && <Speed />}
           </div>
         </div>
         <PracticeGuide ready={!isLoading && !state.isFinished} />

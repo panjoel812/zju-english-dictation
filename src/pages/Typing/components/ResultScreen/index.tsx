@@ -1,33 +1,26 @@
 import { TypingContext, TypingStateActionType } from '../../store'
-import ShareButton from '../ShareButton'
-import { AuthorButton } from './AuthorButton'
+import InfoBox from '../Speed/InfoBox'
 import ConclusionBar from './ConclusionBar'
-import RemarkRing from './RemarkRing'
 import WordChip from './WordChip'
-import styles from './index.module.css'
-import Tooltip from '@/components/Tooltip'
-import { GlassCard, overlayGlass } from '@/components/liquid-glass'
+import {
+  GlassDialog,
+  GlassDialogClose,
+  GlassDialogContent,
+  GlassDialogFooter,
+  GlassDialogTitle,
+} from '@/components/liquid-glass/glass-dialog'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
-  infoPanelStateAtom,
   isReviewModeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
   wordDictationConfigAtom,
 } from '@/store'
-import type { InfoPanelType } from '@/typings'
-import { recordOpenInfoPanelAction } from '@/utils'
-import { Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo } from 'react'
-import { useHotkeys } from 'react-hotkeys-hook'
 import { useNavigate } from 'react-router-dom'
-import IexportWords from '~icons/icon-park-outline/excel'
-import IconCoffee from '~icons/mdi/coffee'
-import IconXiaoHongShu from '~icons/my-icons/xiaohongshu'
-import IconGithub from '~icons/simple-icons/github'
-import IconWechat from '~icons/simple-icons/wechat'
+import IconCircleCheck from '~icons/tabler/circle-check'
 import IconX from '~icons/tabler/x'
 
 const ResultScreen = () => {
@@ -37,7 +30,6 @@ const ResultScreen = () => {
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const setInfoPanelState = useSetAtom(infoPanelStateAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const navigate = useNavigate()
 
@@ -48,34 +40,6 @@ const ResultScreen = () => {
     // tick a zero timer to calc the stats
     dispatch({ type: TypingStateActionType.TICK_TIMER, addTime: 0 })
   }, [dispatch])
-
-  const exportWords = useCallback(() => {
-    const { words, userInputLogs } = state.chapterData
-    const exportData = userInputLogs.map((log) => {
-      const word = words[log.index]
-      const wordName = word.name
-      return {
-        ...word,
-        trans: word.trans.join(';'),
-        correctCount: log.correctCount,
-        wrongCount: log.wrongCount,
-        wrongLetters: Object.entries(log.LetterMistakes)
-          .map(([key, mistakes]) => `${wordName[Number(key)]}:${mistakes.length}`)
-          .join(';'),
-      }
-    })
-
-    import('xlsx')
-      .then(({ utils, writeFileXLSX }) => {
-        const ws = utils.json_to_sheet(exportData)
-        const wb = utils.book_new()
-        utils.book_append_sheet(wb, ws, 'Data')
-        writeFileXLSX(wb, `${currentDictInfo.name}第${currentChapter + 1}章.xlsx`)
-      })
-      .catch(() => {
-        console.log('写入 xlsx 模块导入失败')
-      })
-  }, [currentChapter, currentDictInfo.name, state.chapterData])
 
   const wrongWords = useMemo(() => {
     return state.chapterData.userInputLogs
@@ -88,22 +52,6 @@ const ResultScreen = () => {
     return currentChapter >= currentDictInfo.chapterCount - 1
   }, [currentChapter, currentDictInfo])
 
-  const correctRate = useMemo(() => {
-    const chapterLength = state.chapterData.words.length
-    const correctCount = chapterLength - wrongWords.length
-    return Math.floor((correctCount / chapterLength) * 100)
-  }, [state.chapterData.words.length, wrongWords.length])
-
-  const mistakeLevel = useMemo(() => {
-    if (correctRate >= 85) {
-      return 0
-    } else if (correctRate >= 70) {
-      return 1
-    } else {
-      return 2
-    }
-  }, [correctRate])
-
   const timeString = useMemo(() => {
     const seconds = state.timerData.time
     const minutes = Math.floor(seconds / 60)
@@ -113,7 +61,7 @@ const ResultScreen = () => {
     return `${minuteString}:${secondString}`
   }, [state.timerData.time])
 
-  const repeatButtonHandler = useCallback(async () => {
+  const repeatButtonHandler = useCallback(() => {
     if (isReviewMode) {
       return
     }
@@ -129,7 +77,7 @@ const ResultScreen = () => {
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
   }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
-  const dictationButtonHandler = useCallback(async () => {
+  const dictationButtonHandler = useCallback(() => {
     if (isReviewMode) {
       return
     }
@@ -172,179 +120,99 @@ const ResultScreen = () => {
     navigate('/gallery')
   }, [navigate, setCurrentChapter, setReviewModeInfo])
 
-  useHotkeys(
-    'enter',
-    () => {
-      nextButtonHandler()
-    },
-    { preventDefault: true },
-  )
-
-  useHotkeys(
-    'space',
-    (e) => {
-      // 火狐浏览器的阻止事件无效，会导致按空格键后 再次输入正确的第一个字母会报错
-      e.stopPropagation()
-      repeatButtonHandler()
-    },
-    { preventDefault: true },
-  )
-
-  useHotkeys(
-    'shift+enter',
-    () => {
-      dictationButtonHandler()
-    },
-    { preventDefault: true },
-  )
-
-  const handleOpenInfoPanel = useCallback(
-    (modalType: InfoPanelType) => {
-      recordOpenInfoPanelAction(modalType, 'resultScreen')
-      setInfoPanelState((state) => ({ ...state, [modalType]: true }))
-    },
-    [setInfoPanelState],
-  )
+  const { accuracy, wpm } = state.timerData
+  const attempted = state.chapterData.userInputLogs.filter((log) => log.correctCount || log.wrongCount).length
+  const hasNext = !isLastChapter && !isReviewMode
 
   return (
-    <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="fixed inset-0 bg-black/20 backdrop-blur-sm"></div>
-      <Transition
-        show={true}
-        enter="ease-in duration-300"
-        enterFrom="opacity-0"
-        enterTo="opacity-100"
-        leave="ease-out duration-100"
-        leaveFrom="opacity-100"
-        leaveTo="opacity-0"
+    <GlassDialog
+      open
+      closeOnOutsidePress={false}
+      onOpenChange={(open, { returnValue }) => {
+        if (open) return
+        switch (returnValue) {
+          case 'dictate':
+            return dictationButtonHandler()
+          case 'repeat':
+            return repeatButtonHandler()
+          case 'next':
+            return nextButtonHandler()
+          case 'gallery':
+            return onNavigateToGallery()
+          default:
+            return exitButtonHandler()
+        }
+      }}
+    >
+      <GlassDialogContent
+        className="study-card study-overlay study-result"
+        initialFocus="content"
+        dim={0.2}
+        tint={0.56}
+        blur={15}
+        optics={{ frostMix: 1, refraction: 0.38, mirror: 0, light: 0.2, rimWidth: 0.65 }}
+        onKeyDown={(event) => {
+          if (event.key !== 'Escape') event.stopPropagation()
+          // When tabbing, Enter and Space belong to the focused control.
+          if (event.target !== event.currentTarget || event.altKey || event.ctrlKey || event.metaKey) return
+          if (event.key !== 'Enter' && event.key !== ' ') return
+          event.preventDefault()
+          if (event.repeat || isReviewMode) return
+          if (event.key === ' ') repeatButtonHandler()
+          else if (event.shiftKey) dictationButtonHandler()
+          else if (hasNext) nextButtonHandler()
+        }}
       >
-        <div className="flex min-h-screen items-center justify-center py-6">
-          <GlassCard
-            {...overlayGlass}
-            live
-            className="study-card study-overlay flex w-[90vw] max-w-6xl flex-col pb-14 pl-10 pr-5 pt-10 md:w-4/5 lg:w-3/5"
-          >
-            <div className="text-center font-sans text-xl font-normal text-gray-900 dark:text-gray-400 md:text-2xl">
-              {`${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
-            </div>
-            <button className="absolute right-7 top-5" onClick={exitButtonHandler}>
-              <IconX className="text-gray-400" />
-            </button>
-            <div className="mt-10 flex flex-row gap-2 overflow-hidden">
-              <div className="flex flex-shrink-0 flex-grow-0 flex-col gap-3 px-4 sm:px-1 md:px-2 lg:px-4">
-                <RemarkRing remark={`${state.timerData.accuracy}%`} caption="正确率" percentage={state.timerData.accuracy} />
-                <RemarkRing remark={timeString} caption="章节耗时" />
-                <RemarkRing remark={state.timerData.wpm + ''} caption="WPM" />
-              </div>
-              <GlassCard live className="study-card z-10 ml-6 flex-1">
-                <div className="customized-scrollbar z-20 ml-8 mr-1 flex h-80 flex-row flex-wrap content-start gap-4 overflow-y-auto overflow-x-hidden pr-7 pt-9">
-                  {wrongWords.map((word, index) => (
-                    <WordChip key={`${index}-${word.name}`} word={word} />
-                  ))}
-                </div>
-                <div className="align-center flex w-full flex-row justify-start px-4">
-                  <ConclusionBar mistakeLevel={mistakeLevel} mistakeCount={wrongWords.length} />
-                </div>
-              </GlassCard>
-              <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
-                <AuthorButton />
-                {!isReviewMode && (
-                  <>
-                    <ShareButton />
-                    <IexportWords fontSize={18} className="cursor-pointer text-gray-500" onClick={exportWords}></IexportWords>
-                  </>
-                )}
-                <IconXiaoHongShu
-                  fontSize={15}
-                  className="cursor-pointer text-gray-500 hover:text-red-500 focus:outline-none"
-                  onClick={(e) => {
-                    handleOpenInfoPanel('redBook')
-                    e.currentTarget.blur()
-                  }}
-                />
-
-                <button
-                  onClick={(e) => {
-                    handleOpenInfoPanel('donate')
-                    e.currentTarget.blur()
-                  }}
-                  className="cursor-pointer"
-                  type="button"
-                  title="捐赠我们的项目"
-                >
-                  <IconCoffee fontSize={17} className={`text-gray-500 hover:text-amber-500  focus:outline-none ${styles.imgShake}`} />
-                </button>
-
-                <button
-                  onClick={(e) => {
-                    handleOpenInfoPanel('community')
-                    e.currentTarget.blur()
-                  }}
-                  className="cursor-pointer text-gray-500 dark:text-gray-400"
-                  type="button"
-                  title="加入我们的社区"
-                >
-                  <IconWechat fontSize={16} className="text-gray-500 hover:text-green-500 focus:outline-none" />
-                </button>
-
-                <a href="https://github.com/RealKai42/qwerty-learner" target="_blank" rel="noreferrer" className="leading-[0px]">
-                  <IconGithub fontSize={16} className="text-gray-500 hover:text-green-800 focus:outline-none" />
-                </a>
-              </div>
-            </div>
-            <div className="mt-10 flex w-full justify-center gap-5 px-5 text-xl">
-              {!isReviewMode && (
-                <>
-                  <Tooltip content="快捷键：shift + enter">
-                    <button
-                      className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
-                      type="button"
-                      onClick={dictationButtonHandler}
-                      title="默写本章节"
-                    >
-                      默写本章节
-                    </button>
-                  </Tooltip>
-                  <Tooltip content="快捷键：space">
-                    <button
-                      className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
-                      type="button"
-                      onClick={repeatButtonHandler}
-                      title="重复本章节"
-                    >
-                      重复本章节
-                    </button>
-                  </Tooltip>
-                </>
-              )}
-              {!isLastChapter && !isReviewMode && (
-                <Tooltip content="快捷键：enter">
-                  <button
-                    className={`{ isLastChapter ? 'cursor-not-allowed opacity-50' : ''} my-btn-primary h-12 text-base font-bold `}
-                    type="button"
-                    onClick={nextButtonHandler}
-                    title="下一章节"
-                  >
-                    下一章节
-                  </button>
-                </Tooltip>
-              )}
-
-              {isReviewMode && (
-                <button
-                  className="my-btn-primary h-12 text-base font-bold"
-                  type="button"
-                  onClick={onNavigateToGallery}
-                  title="练习其他章节"
-                >
-                  练习其他章节
-                </button>
-              )}
-            </div>
-          </GlassCard>
+        <div className="flex shrink-0 items-start justify-between gap-2">
+          <div className="min-w-0">
+            <p className="study-accent mb-1 flex items-center gap-1.5 text-[15px] font-semibold">
+              <IconCircleCheck className="h-5 w-5" aria-hidden="true" />
+              {isReviewMode ? '错题复习完成' : `第 ${currentChapter + 1} 章 · 练习完成`}
+            </p>
+            <GlassDialogTitle className="result-title">{currentDictInfo.name}</GlassDialogTitle>
+          </div>
+          <GlassDialogClose aria-label="关闭练习结果" className="result-close">
+            <IconX className="h-5 w-5" />
+          </GlassDialogClose>
         </div>
-      </Transition>
-    </div>
+        <div className="min-h-0 overflow-y-auto overscroll-contain [scrollbar-width:thin]">
+          <div className="study-stats result-stats" role="group" aria-label="本章练习统计">
+            <InfoBox info={accuracy} description="正确率" />
+            <InfoBox info={timeString} description="章节耗时" />
+            <InfoBox info={Number.isFinite(wpm) ? wpm : '—'} description="WPM" />
+          </div>
+          <ConclusionBar mistakeCount={wrongWords.length} attempted={attempted} total={state.chapterData.words.length} />
+          {wrongWords.length > 0 && (
+            <ul aria-label="错词回顾" className="result-words">
+              {wrongWords.map((word) => (
+                <WordChip key={word.index} word={word} />
+              ))}
+            </ul>
+          )}
+        </div>
+        <GlassDialogFooter stack={false} className="result-actions">
+          {isReviewMode ? (
+            <GlassDialogClose value="gallery" variant="solid">
+              练习其他章节
+            </GlassDialogClose>
+          ) : (
+            <>
+              <GlassDialogClose value="dictate" title="默写本章节（Shift + Enter）" aria-keyshortcuts="Shift+Enter">
+                默写本章节
+              </GlassDialogClose>
+              <GlassDialogClose value="repeat" title="重复本章节（空格）" aria-keyshortcuts="Space" variant={hasNext ? 'quiet' : 'solid'}>
+                重复本章节
+              </GlassDialogClose>
+              {hasNext && (
+                <GlassDialogClose value="next" variant="solid" title="下一章节（Enter）" aria-keyshortcuts="Enter">
+                  下一章节
+                </GlassDialogClose>
+              )}
+            </>
+          )}
+        </GlassDialogFooter>
+      </GlassDialogContent>
+    </GlassDialog>
   )
 }
 

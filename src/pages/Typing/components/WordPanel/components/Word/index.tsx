@@ -9,6 +9,7 @@ import { initialWordState } from './type'
 import type { WordState } from './type'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import { EXPLICIT_SPACE } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -380,16 +381,22 @@ export default function WordComponent({
     Math.max(16, Math.floor((hiddenLineWidth - hiddenWordLength * 3.2 - 8) / (hiddenWordLength * 0.6))),
   )
   const isAnswerRevealed = wordState.isFinished || (isShowAnswerOnHover && isHoveringWord)
-  const pronunciation = pronunciationIsOpen ? (
+  const pronunciation = (
     <div
       title={`快捷键${CTRL} + J`}
       onPointerDown={(event) => {
         if (event.button === 0) event.preventDefault()
       }}
     >
-      <WordPronunciationIcon word={word} lang={currentLanguage} ref={wordPronunciationIconRef} className="h-9 w-9" />
+      <WordPronunciationIcon
+        word={word}
+        lang={currentLanguage}
+        ref={wordPronunciationIconRef}
+        className="study-replay h-9 w-9"
+        iconClassName="h-7 w-7"
+      />
     </div>
-  ) : undefined
+  )
 
   return (
     <>
@@ -419,6 +426,7 @@ export default function WordComponent({
           >
             {wholeWordMode ? (
               <WholeWordInput
+                displayWord={wordState.displayWord}
                 prompt={
                   isLengthHidden
                     ? undefined
@@ -472,20 +480,16 @@ export default function WordComponent({
               if (event.button === 0) event.preventDefault()
             }}
             onClick={() => setIsAnswerPeekOpen((open) => !open)}
-            className="flex min-h-[40px] items-center gap-2 rounded-lg px-4 py-2 text-sm text-gray-500 transition-colors hover:bg-indigo-50 hover:text-indigo-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-indigo-300"
+            className="study-button study-peek"
           >
             {isAnswerPeekOpen ? <IconEyeOff aria-hidden="true" /> : <IconEye aria-hidden="true" />}
             {isAnswerPeekOpen ? '收起答案' : '查看答案'}
           </button>
           {isAnswerPeekOpen && (
-            <div
-              id={answerPeekId}
-              role="status"
-              className="w-full max-w-lg rounded-xl border border-indigo-100 bg-indigo-50/60 px-4 py-3 text-center dark:border-gray-700 dark:bg-gray-800"
-            >
+            <GlassCard {...overlayGlass} live id={answerPeekId} role="status" className="study-card w-full max-w-lg px-4 py-3 text-center">
               <p className="break-words font-mono text-xl text-indigo-600 dark:text-indigo-300">{word.name}</p>
               <p className="mt-1 break-words text-sm leading-relaxed text-gray-600 dark:text-gray-300">{word.trans.join('；')}</p>
-            </div>
+            </GlassCard>
           )}
         </div>
       )}

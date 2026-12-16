@@ -2,36 +2,33 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import WordCard from './WordCard'
 import Drawer from '@/components/Drawer'
 import Tooltip from '@/components/Tooltip'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
+import { GlassInput } from '@/components/liquid-glass/glass-input'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import { Dialog } from '@headlessui/react'
-import * as ScrollArea from '@radix-ui/react-scroll-area'
-import { atom, useAtomValue } from 'jotai'
+import { useAtomValue } from 'jotai'
 import { useContext, useState } from 'react'
 import ListIcon from '~icons/tabler/list'
+import IconSearch from '~icons/tabler/search'
 import IconX from '~icons/tabler/x'
-
-const currentDictTitle = atom((get) => {
-  const isReviewMode = get(isReviewModeAtom)
-
-  if (isReviewMode) {
-    return `${get(currentDictInfoAtom).name} 错题复习`
-  } else {
-    return `${get(currentDictInfoAtom).name} 第 ${get(currentChapterAtom) + 1} 章`
-  }
-})
 
 export default function WordList() {
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
 
   const [isOpen, setIsOpen] = useState(false)
-  const currentDictTitleValue = useAtomValue(currentDictTitle)
+  const [query, setQuery] = useState('')
+  const term = query.trim().toLowerCase()
+  const dictionary = useAtomValue(currentDictInfoAtom)
+  const chapter = useAtomValue(currentChapterAtom)
+  const reviewing = useAtomValue(isReviewModeAtom)
 
   function closeModal() {
     setIsOpen(false)
   }
 
   function openModal() {
+    setQuery('')
     setIsOpen(true)
     dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
   }
@@ -49,32 +46,55 @@ export default function WordList() {
         </button>
       </Tooltip>
 
-      <Drawer open={isOpen} onClose={closeModal} classNames="bg-stone-50 dark:bg-gray-900">
-        <Dialog.Title as="h3" className="flex items-center justify-between p-4 text-lg font-medium leading-6 dark:text-gray-50">
-          {currentDictTitleValue}
-          <IconX onClick={closeModal} className="cursor-pointer" />
-        </Dialog.Title>
-        <Dialog.Description className="px-4 pb-2 text-xs text-gray-500 dark:text-gray-400">
-          点击词条即可从该词开始练习；右侧喇叭用于朗读。
-        </Dialog.Description>
-        <ScrollArea.Root className="flex-1 select-none overflow-y-auto ">
-          <ScrollArea.Viewport className="h-full w-full px-3">
-            <div className="flex h-full w-full flex-col gap-1">
-              {state.chapterData.words?.map((word, index) => {
-                return (
-                  <WordCard
-                    word={word}
-                    key={`${word.name}_${index}`}
-                    index={index}
-                    isActive={state.chapterData.index === index}
-                    onSelect={() => selectWord(index)}
-                  />
-                )
-              })}
+      <Drawer open={isOpen} onClose={closeModal}>
+        <GlassCard {...overlayGlass} live className="study-card flex min-h-0 flex-1 flex-col">
+          <div className="shrink-0 px-5 pb-4 pt-5 sm:px-6 sm:pt-6">
+            <div className="flex items-start justify-between gap-3">
+              <Dialog.Title as="h3" className="min-w-0 break-words text-xl font-semibold leading-snug [text-wrap:balance] sm:text-[22px]">
+                {dictionary.name.replace(/(Unit|Reading) (\d+)/g, '$1\u00a0$2')}{' '}
+                <span className="study-accent inline-block whitespace-nowrap text-lg">
+                  {reviewing ? '错题复习' : '第 ' + (chapter + 1) + ' 章'}
+                </span>
+              </Dialog.Title>
+              <button
+                type="button"
+                aria-label="关闭单词列表"
+                onClick={closeModal}
+                className="study-quiet -mr-2 -mt-2 grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-blue-100 dark:hover:bg-slate-700"
+              >
+                <IconX aria-hidden="true" className="h-6 w-6" />
+              </button>
             </div>
-          </ScrollArea.Viewport>
-          <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent " orientation="vertical"></ScrollArea.Scrollbar>
-        </ScrollArea.Root>
+            <Dialog.Description className="study-quiet mt-2 text-[15px] leading-6 sm:text-base">
+              点词条从该词开始，点右侧喇叭听发音。
+            </Dialog.Description>
+            <GlassInput
+              value={query}
+              onValueChange={setQuery}
+              placeholder="查找单词或中文释义"
+              aria-label="查找本章单词"
+              clearLabel="清空搜索"
+              start={<IconSearch />}
+              className="mt-3 w-full"
+              inputClassName="border-0 p-0 focus:ring-0"
+            />
+          </div>
+          <ul data-glass-skip="" className="study-rows min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-b-[inherit] p-3 sm:p-5">
+            {state.chapterData.words?.map((word, index) => {
+              if (term && ![word.name, word.notation, ...word.trans].some((text) => text?.toLowerCase().includes(term))) return null
+              return (
+                <WordCard
+                  word={word}
+                  key={`${word.name}_${index}`}
+                  index={index}
+                  isActive={state.chapterData.index === index}
+                  onSelect={() => selectWord(index)}
+                />
+              )
+            })}
+            {term && <li className="study-quiet hidden py-8 text-center only:block">本章没有匹配的词条</li>}
+          </ul>
+        </GlassCard>
       </Drawer>
     </>
   )

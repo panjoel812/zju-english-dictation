@@ -2,7 +2,10 @@ import DictionaryGroup from './CategoryDicts'
 import DictTagSwitcher from './DictTagSwitcher'
 import { LanguageTabSwitcher } from './LanguageTabSwitcher'
 import UploadDictionaryPlaceholder from './UploadDictionaryPlaceholder'
+import Header from '@/components/Header'
 import Layout from '@/components/Layout'
+import ThemeToggle from '@/components/ThemeToggle'
+import { GlassButton } from '@/components/liquid-glass'
 import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { dictionaries } from '@/resources/dictionary'
 import minorLanguages from '@/resources/minorLanguages.json'
@@ -14,7 +17,6 @@ import { useHotkeys } from 'react-hotkeys-hook'
 import { useNavigate } from 'react-router-dom'
 import type { Updater } from 'use-immer'
 import { useImmer } from 'use-immer'
-import IconX from '~icons/tabler/x'
 
 export type GalleryState = {
   currentLanguageTab: LanguageCategoryType
@@ -63,7 +65,9 @@ export default function GalleryPage() {
     navigate('/')
   }, [navigate])
 
-  useHotkeys('esc', onBack, { preventDefault: true })
+  useHotkeys('esc', () => {
+    if (!document.querySelector('[role="dialog"]')) onBack()
+  })
 
   useEffect(() => {
     if (currentDictInfo) {
@@ -75,28 +79,29 @@ export default function GalleryPage() {
   }, [currentDictInfo, setGalleryState])
 
   return (
-    <Layout>
+    <Layout study>
       <GalleryContext.Provider value={{ state: galleryState, setState: setGalleryState }}>
-        <div className="mx-auto flex w-full min-w-0 max-w-6xl flex-1 flex-col px-4 py-8 sm:px-8 sm:py-12">
-          <div className="mb-6 flex items-center justify-between gap-4">
+        <Header
+          actions={
+            <GlassButton material="tinted" type="button" className="study-button study-primary" onClick={onBack}>
+              返回练习
+            </GlassButton>
+          }
+        >
+          <h2 className="study-gallery-title mr-auto whitespace-nowrap px-1 text-lg font-semibold max-[359px]:sr-only sm:px-3 sm:text-xl">
+            词库
+          </h2>
+          <UploadDictionaryPlaceholder />
+          <ThemeToggle />
+        </Header>
+        <div className="study-gallery mx-auto w-full min-w-0 max-w-6xl px-3 pb-10 pt-3 sm:px-8 sm:pt-8">
+          <div className="mb-5">
             <LanguageTabSwitcher />
-            <div className="flex shrink-0 items-center gap-2">
-              <UploadDictionaryPlaceholder />
-              <button
-                type="button"
-                aria-label="返回练习"
-                title="返回练习"
-                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-gray-400 hover:text-gray-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:hover:text-gray-200"
-                onClick={onBack}
-              >
-                <IconX className="h-6 w-6" />
-              </button>
-            </div>
           </div>
           <Tabs value={activeCategory} onValueChange={setCurrentCategory} className="w-full min-w-0">
             <DictTagSwitcher label="词库分类" tagList={dictionaryGroups.map((group) => group.name)} currentTag={activeCategory} />
             {dictionaryGroups.map((group) => (
-              <TabsContent key={group.name} value={group.name} className="mt-6 min-w-0">
+              <TabsContent key={group.name} value={group.name} className="mt-4 min-w-0">
                 <DictionaryGroup dictionaries={group.dictionaries} />
               </TabsContent>
             ))}

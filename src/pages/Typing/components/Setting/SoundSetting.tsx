@@ -1,4 +1,4 @@
-import { SettingRange, SettingRow, SettingSwitch } from './SettingRow'
+import { SettingRange, SettingRow, SettingSelect, SettingSwitch } from './SettingRow'
 import styles from './index.module.css'
 import { LANG_PRON_MAP, keySoundResources } from '@/resources/soundResource'
 import { currentDictInfoAtom, hintSoundsConfigAtom, keySoundsConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
@@ -28,24 +28,18 @@ export default function SoundSetting() {
         onChange={(isOpen) => setPronunciation((old) => ({ ...old, isOpen }))}
       />
       <SettingRow title="发音口音">
-        <select
-          aria-label="发音口音"
-          className={styles.select}
+        <SettingSelect
+          label="发音口音"
           value={pronunciation.type}
-          onChange={(event) => {
-            const voice = voices.find((voice) => voice.pron === event.target.value)
+          options={voices.map((voice) => ({ value: voice.pron, label: voice.name }))}
+          onValueChange={(value) => {
+            const voice = voices.find((voice) => voice.pron === value)
             if (!voice) return
             setPronunciation((old) => ({ ...old, type: voice.pron, name: voice.name }))
             const type = PRONUNCIATION_PHONETIC_MAP[voice.pron]
             if (type) setPhonetic((old) => ({ ...old, type }))
           }}
-        >
-          {voices.map((voice) => (
-            <option value={voice.pron} key={voice.pron}>
-              {voice.name}
-            </option>
-          ))}
-        </select>
+        />
       </SettingRow>
       <SettingSwitch
         title="循环朗读"
@@ -92,21 +86,15 @@ export default function SoundSetting() {
       )}
       <SettingSwitch title="按键音" checked={keys.isOpen} onChange={(isOpen) => setKeys((old) => ({ ...old, isOpen }))} />
       <SettingRow title="按键音效">
-        <select
-          aria-label="按键音效"
-          className={styles.select}
+        <SettingSelect
+          label="按键音效"
           value={keys.resource.key}
-          onChange={(event) => {
-            const resource = keySoundResources.find((resource) => resource.key === event.target.value)
+          options={keySoundResources.map((resource) => ({ value: resource.key, label: resource.name }))}
+          onValueChange={(value) => {
+            const resource = keySoundResources.find((resource) => resource.key === value)
             if (resource) setKeys((old) => ({ ...old, resource }))
           }}
-        >
-          {keySoundResources.map((resource) => (
-            <option key={resource.key} value={resource.key}>
-              {resource.name}
-            </option>
-          ))}
-        </select>
+        />
         <button
           type="button"
           className="shrink-0 rounded-lg p-2 text-indigo-500 hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-gray-700"

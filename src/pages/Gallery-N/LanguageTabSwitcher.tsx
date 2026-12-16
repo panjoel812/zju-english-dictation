@@ -33,23 +33,21 @@ export function LanguageTabSwitcher() {
   )
 
   return (
-    <RadioGroup value={state.currentLanguageTab} onChange={onChangeTab} aria-label="语言" className="min-w-0 flex-1 overflow-x-auto">
-      <div className="flex w-max items-center gap-2 sm:gap-4">
+    <RadioGroup value={state.currentLanguageTab} onChange={onChangeTab} aria-label="语言" className="min-w-0">
+      <div className="flex flex-wrap items-center gap-1 sm:gap-2">
         {options.map((option) => (
           <RadioGroup.Option
             key={option.id}
             value={option.id}
             aria-label={option.name}
-            className="cursor-pointer rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500"
+            className="study-language cursor-pointer rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
           >
-            {({ checked }) => (
-              <div className={`flex items-center border-b-2 px-2 pb-1 ${checked ? 'border-indigo-500' : 'border-transparent'}`}>
-                <span aria-hidden="true" className="mr-1.5 text-xl">
-                  {option.flag}
-                </span>
-                <p className="whitespace-nowrap text-base font-medium text-gray-700 dark:text-gray-200 sm:text-lg">{option.name}</p>
-              </div>
-            )}
+            <div className="flex h-10 items-center gap-1 px-2 sm:h-11 sm:gap-2 sm:px-4">
+              <span aria-hidden="true" className="text-lg sm:text-xl">
+                {option.flag}
+              </span>
+              <span className="whitespace-nowrap text-[15px] font-semibold sm:text-lg">{option.name}</span>
+            </div>
           </RadioGroup.Option>
         ))}
       </div>

@@ -1,5 +1,6 @@
 import { TypingContext, TypingStateActionType } from '../../store'
 import { focusMobileTypingInput } from '../WordPanel/components/TextAreaHandler'
+import { GlassButton } from '@/components/liquid-glass'
 import { effectiveWholeWordModeAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext } from 'react'
@@ -22,25 +23,24 @@ export default function StartButton({ isLoading }: { isLoading: boolean }) {
     {
       enableOnFormTags: !wholeWordMode,
       enabled: !wholeWordMode || !state.isTyping,
+      ignoreEventWhen: (event) =>
+        event.target instanceof Element && !!event.target.closest('header a, header button, [role="combobox"], [role="listbox"]'),
       preventDefault: true,
     },
     [onToggleIsTyping],
   )
 
   return (
-    <button
+    <GlassButton
+      material="tinted"
       type="button"
       data-guide="start"
       onClick={onToggleIsTyping}
       aria-label={state.isTyping ? '暂停' : '开始'}
       disabled={isLoading}
-      className={`flex h-8 min-w-[56px] items-center justify-center rounded-lg px-4 text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:opacity-50 sm:h-9 sm:min-w-[64px] ${
-        state.isTyping
-          ? 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-          : 'bg-indigo-500 text-white hover:bg-indigo-600'
-      }`}
+      className={`study-button ${state.isTyping ? 'study-secondary' : 'study-primary'}`}
     >
       {state.isTyping ? '暂停' : '开始'}
-    </button>
+    </GlassButton>
   )
 }

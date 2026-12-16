@@ -115,6 +115,7 @@ export default function WordDictationSwitcher() {
                 </div>
 
                 <Transition
+                  as="div"
                   show={wordDictationConfig.isOpen}
                   className="flex w-full flex-col items-center justify-center gap-4"
                   enter="transition-all duration-300 ease-in"

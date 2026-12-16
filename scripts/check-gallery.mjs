@@ -22,7 +22,8 @@ async function check(name, run, { dictionary, width = 1440 } = {}) {
   try {
     await page.addInitScript((dictionary) => {
       localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-      localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+      localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+      localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
       if (dictionary) localStorage.setItem('currentDict-zju-english3', JSON.stringify(dictionary))
       localStorage.setItem('currentChapter', '1')
     }, dictionary)

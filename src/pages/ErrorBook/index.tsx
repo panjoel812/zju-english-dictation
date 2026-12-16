@@ -6,7 +6,8 @@ import Pagination, { ITEM_PER_PAGE } from './Pagination'
 import RowDetail from './RowDetail'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
-import ProjectFooter from '@/components/ProjectFooter'
+import Layout from '@/components/Layout'
+import { GlassCard } from '@/components/liquid-glass'
 import { db, useDeleteWordRecord } from '@/utils/db'
 import type { WordRecord } from '@/utils/db/record'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
@@ -96,25 +97,33 @@ export function ErrorBook() {
   }
 
   return (
-    <>
-      <div className={`relative flex h-screen w-full flex-col items-center pb-4 ease-in ${currentRowDetail && 'blur-sm'}`}>
-        <div className="mr-8 mt-4 flex w-auto items-center justify-center self-end">
-          <h1 className="font-lighter mr-4 w-auto self-end text-gray-500 opacity-70">Tip: 点击错误单词查看详细信息 </h1>
-          <IconX className="h-7 w-7 cursor-pointer text-gray-400" onClick={onBack} />
+    <Layout study>
+      <div data-glass-skip={currentRowDetail ? '' : undefined} className="relative flex min-h-0 w-full flex-1 flex-col items-center pb-4">
+        <div className="flex h-16 w-full max-w-6xl items-center gap-3 px-5 sm:px-8 xl:px-2">
+          <h1 className="text-xl font-semibold">错题本</h1>
+          <span className="study-quiet text-sm">点击单词查看详情</span>
+          <button
+            type="button"
+            className="ml-auto grid h-10 w-10 place-items-center rounded-full hover:bg-blue-400/10"
+            onClick={onBack}
+            aria-label="返回默写"
+          >
+            <IconX className="h-6 w-6" />
+          </button>
         </div>
 
         <div className="flex w-full flex-1 select-text items-start justify-center overflow-hidden">
-          <div className="flex h-full w-5/6 flex-col pt-10">
-            <div className="flex w-full justify-between rounded-lg bg-white px-6 py-5 text-lg text-black shadow-lg dark:bg-gray-800 dark:text-white">
-              <span className="basis-2/12">单词</span>
-              <span className="basis-6/12">释义</span>
-              <HeadWrongNumber className="basis-1/12" sortType={sortType} setSortType={setSort} />
-              <span className="basis-1/12">词典</span>
+          <GlassCard live className="study-card absolute inset-x-3 bottom-16 top-16 mx-auto flex max-w-6xl flex-col sm:inset-x-8">
+            <div className="study-error-grid relative z-10 border-b border-gray-400/20 py-3 font-semibold">
+              <span>单词</span>
+              <span className="hidden md:block">释义</span>
+              <HeadWrongNumber className="justify-self-start whitespace-nowrap" sortType={sortType} setSortType={setSort} />
+              <span className="hidden md:block">词典</span>
               <DropdownExport renderRecords={sortedRecords} />
             </div>
-            <ScrollArea.Root className="flex-1 overflow-y-auto pt-5">
-              <ScrollArea.Viewport className="h-full  ">
-                <div className="flex flex-col gap-3">
+            <ScrollArea.Root className="min-h-0 flex-1 overflow-y-auto rounded-b-[inherit]">
+              <ScrollArea.Viewport className="h-full">
+                <ul className="divide-y divide-gray-400/20">
                   {renderRecords.map((record) => (
                     <ErrorRow
                       key={`${record.dict}-${record.word}`}
@@ -122,16 +131,15 @@ export function ErrorBook() {
                       onDelete={() => handleDelete(record.word, record.dict)}
                     />
                   ))}
-                </div>
+                </ul>
               </ScrollArea.Viewport>
               <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent" orientation="vertical"></ScrollArea.Scrollbar>
             </ScrollArea.Root>
-          </div>
+          </GlassCard>
         </div>
         <Pagination className="pt-3" page={currentPage} setPage={setPage} totalPages={totalPages} />
-        <ProjectFooter />
       </div>
       {currentRowDetail && <RowDetail currentRowDetail={currentRowDetail} allRecords={sortedRecords} />}
-    </>
+    </Layout>
   )
 }

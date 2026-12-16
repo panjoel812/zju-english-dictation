@@ -9,6 +9,7 @@ import shareImage7 from '@/assets/sharePic/image-7.png'
 import shareImage8 from '@/assets/sharePic/image-8.png'
 import shareImage9 from '@/assets/sharePic/image-9.png'
 import keyboardSvg from '@/assets/sharePic/keyBackground.svg'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import { currentChapterAtom, currentDictInfoAtom } from '@/store'
 import { recordShareAction } from '@/utils'
 import { Dialog, Transition } from '@headlessui/react'
@@ -117,42 +118,44 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
                 leaveFrom="opacity-100 translate-y-0 sm:scale-100"
                 leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
               >
-                <Dialog.Panel className="relative transform overflow-hidden rounded-xl bg-white text-left shadow-xl transition-all  dark:bg-gray-700">
-                  <div className="flex flex-col items-center justify-center pb-10 pl-20 pr-14 pt-20">
-                    <button className="absolute right-7 top-5" type="button" onClick={handleClose} title="关闭对话框">
-                      <IconXMark className="h-6 w-6 text-gray-400" />
-                    </button>
-                    <div className="h-152 w-116">
-                      {imageURL ? (
-                        <img src={imageURL} className="h-auto w-full" />
-                      ) : (
-                        <div className="flex h-full w-full items-center justify-center rounded-lg border-2 border-solid border-white">
-                          <svg
-                            className="-ml-1 mr-3 h-5 w-5 animate-spin text-white"
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="none"
-                            viewBox="0 0 24 24"
-                          >
-                            <circle className="opacity-50" cx="12" cy="12" r="10" stroke="rgb(129 140 248)" strokeWidth="4"></circle>
-                            <path
-                              className="opacity-75"
-                              fill="currentColor"
-                              d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-                            ></path>
-                          </svg>
-                        </div>
-                      )}
+                <Dialog.Panel className="study-overlay relative transform text-left transition-all">
+                  <GlassCard {...overlayGlass} live className="study-card">
+                    <div className="flex flex-col items-center justify-center pb-10 pl-20 pr-14 pt-20">
+                      <button className="absolute right-7 top-5" type="button" onClick={handleClose} title="关闭对话框">
+                        <IconXMark className="h-6 w-6 text-gray-400" />
+                      </button>
+                      <div className="h-152 w-116">
+                        {imageURL ? (
+                          <img src={imageURL} className="h-auto w-full" />
+                        ) : (
+                          <div className="flex h-full w-full items-center justify-center rounded-lg border-2 border-solid border-white">
+                            <svg
+                              className="-ml-1 mr-3 h-5 w-5 animate-spin text-white"
+                              xmlns="http://www.w3.org/2000/svg"
+                              fill="none"
+                              viewBox="0 0 24 24"
+                            >
+                              <circle className="opacity-50" cx="12" cy="12" r="10" stroke="rgb(129 140 248)" strokeWidth="4"></circle>
+                              <path
+                                className="opacity-75"
+                                fill="currentColor"
+                                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                              ></path>
+                            </svg>
+                          </div>
+                        )}
+                      </div>
+                      <button
+                        ref={dialogFocusRef}
+                        className="my-btn-primary mr-9 mt-10 h-10"
+                        type="button"
+                        onClick={handleDownload}
+                        title="保存"
+                      >
+                        保存
+                      </button>
                     </div>
-                    <button
-                      ref={dialogFocusRef}
-                      className="my-btn-primary mr-9 mt-10 h-10"
-                      type="button"
-                      onClick={handleDownload}
-                      title="保存"
-                    >
-                      保存
-                    </button>
-                  </div>
+                  </GlassCard>
                 </Dialog.Panel>
               </Transition.Child>
             </div>

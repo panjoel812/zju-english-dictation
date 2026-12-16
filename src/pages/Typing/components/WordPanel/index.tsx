@@ -6,6 +6,8 @@ import Phonetic from './components/Phonetic'
 import { focusMobileTypingInput } from './components/TextAreaHandler'
 import Translation from './components/Translation'
 import WordComponent from './components/Word'
+import { useWordCardSpring } from './useWordCardSpring'
+import { GlassCard } from '@/components/liquid-glass'
 import { usePrefetchPronunciationSound } from '@/hooks/usePronunciation'
 import {
   isReviewModeAtom,
@@ -30,6 +32,7 @@ export default function WordPanel() {
   const [isAnswerTranslationVisible, setIsAnswerTranslationVisible] = useState(false)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
+  const cardContent = useWordCardSpring(state.chapterData.index)
   const currentWord = state.chapterData.words[state.chapterData.index]
   const nextWord = state.chapterData.words[state.chapterData.index + 1] as Word | undefined
 
@@ -163,53 +166,57 @@ export default function WordPanel() {
   }, [isAnswerTranslationVisible, isShowTranslation, state.isTransVisible])
 
   return (
-    <div className="container isolate flex h-full w-full flex-col items-center justify-center">
-      <div className="container flex min-h-[4rem] w-full shrink-0 grow-0 justify-between gap-3 px-3 pt-4 sm:min-h-[6rem] sm:px-12 sm:pt-10">
-        {isShowPrevAndNextWord && state.isTyping && (
-          <>
-            <PrevAndNextWord type="prev" />
-            <PrevAndNextWord type="next" />
-          </>
-        )}
-      </div>
-      <div className="container flex min-h-[260px] flex-grow flex-col items-center justify-center py-4">
-        {currentWord && (
-          <div className="relative flex w-full max-w-full flex-col items-center px-2">
-            {!state.isTyping && (
-              <button
-                type="button"
-                aria-label="开始默写"
-                onClick={() => {
-                  focusMobileTypingInput()
-                  dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
-                }}
-                className="relative z-10 flex h-14 w-full max-w-4xl shrink-0 items-center justify-center text-gray-600 dark:text-gray-50"
-              >
-                <span className="w-full select-none text-center text-base text-gray-600 dark:text-gray-50 sm:text-xl">
-                  {state.timerData.time ? '继续默写' : '开始默写'}
-                </span>
-              </button>
-            )}
-            <div className="relative w-full max-w-4xl px-3">
-              <WordComponent
-                word={currentWord}
-                onFinish={onFinish}
-                onAnswerComplete={() => setIsAnswerTranslationVisible(true)}
-                resetKey={wordComponentKey}
-              >
-                {phoneticConfig.isOpen && !dictationConfig.isOpen && <Phonetic word={currentWord} />}
-                <Translation
-                  trans={currentWord.trans.join('；')}
-                  showTrans={shouldShowTranslation}
-                  onMouseEnter={() => handleShowTranslation(true)}
-                  onMouseLeave={() => handleShowTranslation(false)}
-                />
-              </WordComponent>
+    <GlassCard live className="study-card flex w-full flex-col justify-center">
+      <div ref={cardContent} className="flex w-full shrink-0 flex-col items-center">
+        <div
+          data-glass-skip=""
+          className="container flex min-h-[4rem] w-full shrink-0 justify-between gap-3 px-3 pt-4 max-sm:empty:min-h-[2rem] sm:min-h-[6rem] sm:px-12 sm:pt-10"
+        >
+          {isShowPrevAndNextWord && state.isTyping && (
+            <>
+              <PrevAndNextWord type="prev" />
+              <PrevAndNextWord type="next" />
+            </>
+          )}
+        </div>
+        {/* Keep the answer and prompt out of other glass controls' backdrop snapshots. */}
+        <div data-glass-skip="" className="container flex min-h-[260px] flex-grow flex-col items-center justify-center py-4">
+          {currentWord && (
+            <div className="relative flex w-full max-w-full flex-col items-center px-2">
+              {!state.isTyping && (
+                <button
+                  type="button"
+                  aria-label="开始默写"
+                  onClick={() => {
+                    focusMobileTypingInput()
+                    dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+                  }}
+                  className="relative z-10 flex h-14 w-full max-w-4xl shrink-0 items-center justify-center"
+                >
+                  <span className="select-none text-center">{state.timerData.time ? '继续默写' : '开始默写'}</span>
+                </button>
+              )}
+              <div className="relative w-full max-w-4xl sm:px-3">
+                <WordComponent
+                  word={currentWord}
+                  onFinish={onFinish}
+                  onAnswerComplete={() => setIsAnswerTranslationVisible(true)}
+                  resetKey={wordComponentKey}
+                >
+                  {phoneticConfig.isOpen && !dictationConfig.isOpen && <Phonetic word={currentWord} />}
+                  <Translation
+                    trans={currentWord.trans.join('；')}
+                    showTrans={shouldShowTranslation}
+                    onMouseEnter={() => handleShowTranslation(true)}
+                    onMouseLeave={() => handleShowTranslation(false)}
+                  />
+                </WordComponent>
+              </div>
             </div>
-          </div>
-        )}
+          )}
+        </div>
+        <Progress className={`mb-10 mt-auto ${state.isTyping ? 'opacity-100' : 'opacity-0'}`} />
       </div>
-      <Progress className={`mb-10 mt-auto ${state.isTyping ? 'opacity-100' : 'opacity-0'}`} />
-    </div>
+    </GlassCard>
   )
 }

@@ -28,7 +28,7 @@ export default function Drawer(props: DrawerProps) {
 
   return (
     <Transition show={open} appear as={Fragment}>
-      <Dialog as="div" className="fixed inset-0 z-50" onClose={onCloseDrawer}>
+      <Dialog as="div" className="study-overlay fixed inset-0 z-50" onClose={onCloseDrawer}>
         <Transition.Child
           as={Fragment}
           enter="ease-out duration-300"
@@ -38,7 +38,7 @@ export default function Drawer(props: DrawerProps) {
           leaveFrom="opacity-100"
           leaveTo="opacity-0"
         >
-          <div className="fixed inset-0 bg-black bg-opacity-25" />
+          <div className="fixed inset-0 bg-slate-900/20 backdrop-blur-sm dark:bg-slate-950/40" aria-hidden="true" />
         </Transition.Child>
 
         <div className="fixed inset-0 h-full w-full">
@@ -55,7 +55,7 @@ export default function Drawer(props: DrawerProps) {
               className={classNames(
                 `${placement}-0`,
                 props.classNames || '',
-                'absolute flex h-full w-full max-w-[35rem] flex-col drop-shadow-2xl transition-all duration-300 ease-out',
+                'absolute flex h-full w-full max-w-[35rem] flex-col p-2 transition-transform sm:p-4',
               )}
             >
               {children}

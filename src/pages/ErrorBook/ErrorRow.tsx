@@ -26,34 +26,36 @@ const ErrorRow: FC<IErrorRowProps> = ({ record, onDelete }) => {
   }, [record, setCurrentRowDetail])
 
   return (
-    <li
-      className="opacity-85 flex w-full cursor-pointer items-center justify-between rounded-lg bg-white px-6 py-3 text-black shadow-md dark:bg-gray-800 dark:text-white"
-      onClick={onClick}
-    >
-      <span className="basis-2/12 break-normal">{record.word}</span>
-      <span className="basis-6/12 break-normal">
+    <li className="study-error-grid relative cursor-pointer py-3 [overflow-wrap:anywhere] hover:bg-blue-400/10" onClick={onClick}>
+      <button type="button" className="min-w-0 text-left text-lg font-semibold after:absolute after:inset-0">
+        {record.word}
+      </button>
+      <div className="min-w-0 max-md:col-span-3 max-md:row-start-2">
         {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
+      </div>
+      <span className="tabular-nums max-md:col-start-2 max-md:row-start-1 max-md:text-right md:pl-6">
+        {record.wrongCount}
+        <span className="md:hidden"> 次</span>
       </span>
-      <span className="basis-1/12 break-normal pl-8">{record.wrongCount}</span>
-      <span className="basis-1/12 break-normal">{dictInfo?.name}</span>
-      <span
-        className="basis-1/12 break-normal"
-        onClick={(e) => {
-          e.stopPropagation()
-          onDelete()
-        }}
-      >
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
+      <span className="study-quiet text-sm max-md:col-span-3 max-md:row-start-3">{dictInfo?.name}</span>
+      <TooltipProvider>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <button
+              type="button"
+              aria-label={'删除记录：' + record.word}
+              className="study-quiet relative grid h-10 w-10 place-items-center justify-self-end rounded-full hover:bg-red-400/10 max-md:col-start-3 max-md:row-start-1"
+              onClick={(event) => {
+                event.stopPropagation()
+                onDelete()
+              }}
+            >
               <DeleteIcon />
-            </TooltipTrigger>
-            <TooltipContent>
-              <p>Delete Records</p>
-            </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
-      </span>
+            </button>
+          </TooltipTrigger>
+          <TooltipContent>删除记录</TooltipContent>
+        </Tooltip>
+      </TooltipProvider>
     </li>
   )
 }

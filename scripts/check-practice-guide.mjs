@@ -38,8 +38,9 @@ async function check(name, fn, { width = 1440, height = 1000, fresh = false, sto
       ({ fresh, storage, guideKey }) => {
         if (sessionStorage.getItem('guide-test-seeded')) return
         if (!fresh) {
+          localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
           localStorage.setItem(guideKey, 'true')
-          localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+          localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
         }
         document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
         localStorage.setItem('hideWordLength', 'false')
@@ -144,6 +145,12 @@ try {
         const dialog = guide(page)
         await expect(page.getByRole('dialog')).toHaveCount(1)
         await expect(dialog).toBeVisible()
+        await expect(dialog.getByRole('heading')).toHaveText('来做一组小测吧')
+        const quiz = await dialog.locator('[data-guide-highlight="quiz"]').boundingBox()
+        const panel = await dialog.locator('[data-guide-card]').boundingBox()
+        assert.ok(quiz.y + quiz.height < panel.y, 'The quiz entry should be fully visible')
+        assert.ok(panel.x >= 0 && panel.x + panel.width <= width, 'Quiz announcement overflows')
+        await dialog.getByRole('button', { name: '功能介绍', exact: true }).click()
         for (const [index, target] of targets.entries()) {
           await expect(dialog.locator('[data-guide-highlight]')).toHaveAttribute('data-guide-highlight', target)
           await expect(dialog.getByText(`功能介绍 · ${index + 1} / ${targets.length}`, { exact: true })).toBeVisible()
@@ -190,9 +197,39 @@ try {
     )
   }
 
+  for (const action of ['dismiss', 'quiz', 'highlight', 'escape']) {
+    await check(
+      'quiz introduction for returning visitor: ' + action,
+      async (page) => {
+        const popup = page.getByRole('dialog', { name: '来做一组小测吧' })
+        await expect(popup).toBeVisible()
+        await expect(page.getByRole('dialog')).toHaveCount(1)
+        await page.keyboard.type('a')
+        await expect(page.locator('[data-guide="start"]')).toHaveText('开始')
+        if (action === 'dismiss') await popup.getByRole('button', { name: '先默写' }).click()
+        else if (action === 'escape') await page.keyboard.press('Escape')
+        else {
+          if (action === 'quiz') await popup.getByRole('link', { name: '去小测' }).click()
+          else {
+            const rect = await page.locator('[data-guide="quiz"]').boundingBox()
+            await page.mouse.click(rect.x + rect.width / 2, rect.y + rect.height / 2)
+          }
+          await expect(page.getByRole('link', { name: /Vocabulary/ })).toBeVisible()
+          await page.getByRole('link', { name: '返回默写' }).click()
+        }
+        await expect(page.getByRole('dialog')).toHaveCount(0)
+        await page.reload()
+        await expect(page.getByRole('link', { name: '小测专题' })).toBeVisible()
+        await expect(page.getByRole('dialog')).toHaveCount(0)
+      },
+      { storage: { 'zju-quiz-intro-seen-v1': false, lastSeenRelease: action === 'escape' ? '0.4.0' : '0.5.0' } },
+    )
+  }
+
   await check(
     'skip persists; manual help pauses practice and preserves input',
     async (page, context) => {
+      await guide(page).getByRole('button', { name: '功能介绍', exact: true }).click()
       await guide(page).getByRole('button', { name: '跳过介绍', exact: true }).click()
       await page.reload()
       await expect(page.getByRole('dialog')).toHaveCount(0)

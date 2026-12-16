@@ -21,13 +21,17 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-          cache: npm
+          cache: yarn
+          cache-dependency-path: yarn.lock
 
       - name: Install dependencies
-        run: npm install
+        run: yarn install --frozen-lockfile --non-interactive
 
-      - name: Validate engineering vocabulary
+      - name: Validate course vocabulary
         run: npm run test:engineering
+
+      - name: Validate both quiz question banks
+        run: npm run test:quiz-data
 
       - name: Build application
         run: npm run build

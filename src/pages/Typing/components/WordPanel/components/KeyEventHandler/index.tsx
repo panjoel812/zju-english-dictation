@@ -9,6 +9,7 @@ export default function KeyEventHandler({ updateInput }: { updateInput: (updateO
 
   const onKeydown = useCallback(
     (e: KeyboardEvent) => {
+      if (e.defaultPrevented || (e.target instanceof Element && e.target.closest('[role="combobox"], [role="listbox"]'))) return
       const char = e.key
 
       if (isChineseSymbol(char)) {

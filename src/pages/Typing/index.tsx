@@ -13,6 +13,7 @@ import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import Header from '@/components/Header'
 import Tooltip from '@/components/Tooltip'
+import { GlassLayer } from '@/components/liquid-glass'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import {
@@ -106,6 +107,7 @@ const App: React.FC = () => {
   useEffect(() => {
     if (!state.isTyping) {
       const onKeyDown = (e: KeyboardEvent) => {
+        if (e.defaultPrevented || (e.target instanceof Element && e.target.closest('[role="combobox"], [role="listbox"]'))) return
         if (wholeWordMode && e.target instanceof HTMLElement && e.target.closest('input, textarea, select, [contenteditable="true"]'))
           return
         if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
@@ -158,55 +160,50 @@ const App: React.FC = () => {
   return (
     <TypingContext.Provider value={{ state: state, dispatch }}>
       {state.isFinished && <ResultScreen />}
-      <Layout>
+      <Layout study>
         <Header
           actions={
             <>
+              {!isLoading && !state.isFinished && state.chapterData.words.length > 0 && (
+                <Tooltip content={state.isShowSkip ? '多次错误，可以跳过该词' : '跳过当前词'}>
+                  <button
+                    type="button"
+                    aria-label="跳过该词"
+                    data-glass-host=""
+                    className={`study-button ${state.isShowSkip ? 'bg-orange-700 text-white' : 'study-secondary'}`}
+                    onClick={skipWord}
+                  >
+                    <GlassLayer material="tinted" />
+                    跳过
+                  </button>
+                </Tooltip>
+              )}
               <StartButton isLoading={isLoading} />
               <Setting />
             </>
           }
         >
-          <div data-guide="course" className="flex min-w-0 max-w-full flex-wrap items-center justify-center gap-1 sm:mr-auto">
+          <div data-guide="course" className="study-course">
             <DictChapterButton />
           </div>
           <Switcher />
-          {!isLoading && !state.isFinished && state.chapterData.words.length > 0 && (
-            <Tooltip content={state.isShowSkip ? '多次错误，可以跳过该词' : '跳过当前词'}>
-              <button
-                type="button"
-                aria-label="跳过该词"
-                className={`my-btn-primary transition-colors duration-300 ${
-                  state.isShowSkip
-                    ? 'bg-orange-400 text-white hover:bg-orange-500'
-                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                }`}
-                onClick={skipWord}
-              >
-                跳过
-              </button>
-            </Tooltip>
-          )}
         </Header>
-        <div className="container mx-auto flex h-full flex-1 flex-col items-center justify-center pb-5">
-          <div className="container relative mx-auto flex h-full flex-col items-center">
-            <div className="container flex flex-grow items-center justify-center">
-              {isLoading ? (
-                <div className="flex flex-col items-center justify-center ">
-                  <div
-                    className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid  border-indigo-400 border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"
-                    role="status"
-                  ></div>
-                </div>
-              ) : (
-                !state.isFinished && <WordPanel />
-              )}
-            </div>
+        <div className="study-desk">
+          <div className="relative mx-auto flex w-full flex-col items-center gap-5">
+            {isLoading ? (
+              <div
+                className="h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-400 border-r-transparent motion-reduce:animate-[spin_1.5s_linear_infinite]"
+                role="status"
+                aria-label="正在加载词表"
+              />
+            ) : (
+              !state.isFinished && <WordPanel />
+            )}
             <Speed />
           </div>
         </div>
+        <PracticeGuide ready={!isLoading && !state.isFinished} />
       </Layout>
-      <PracticeGuide ready={!isLoading && !state.isFinished} />
     </TypingContext.Provider>
   )
 }

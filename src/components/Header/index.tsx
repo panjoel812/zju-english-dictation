@@ -1,25 +1,31 @@
+import { GlassCard } from '@/components/liquid-glass'
 import type { PropsWithChildren, ReactNode } from 'react'
 import type React from 'react'
 import { NavLink } from 'react-router-dom'
 
 const Header: React.FC<PropsWithChildren<{ actions?: ReactNode }>> = ({ children, actions }) => (
-  <header className="container relative z-30 mx-auto w-full px-3 py-3 sm:px-6 sm:py-5 lg:px-10 lg:py-6">
-    <div className="flex w-full flex-col items-stretch justify-between gap-3 xl:flex-row xl:items-center xl:gap-6">
-      <NavLink className="shrink-0 text-xl font-bold text-indigo-500 no-underline hover:no-underline sm:text-2xl xl:text-3xl" to="/">
+  <header className="study-header relative z-30 mx-auto w-full max-w-[1440px] px-3 py-3 sm:px-6 sm:py-5 lg:px-10 lg:py-6">
+    <GlassCard live className="study-card study-bar">
+      <NavLink className="study-brand" to="/">
+        <svg
+          aria-hidden="true"
+          width="34"
+          height="34"
+          viewBox="0 0 36 36"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="3.4"
+          strokeLinecap="round"
+        >
+          <path d="M4 16v4m7-11v18m7-23v28m7-21v14m7-10v6" />
+        </svg>
         <h1>ZED</h1>
       </NavLink>
-      <nav
-        aria-label="练习导航"
-        className="my-card relative flex min-w-0 flex-wrap items-center justify-center gap-2 rounded-xl bg-white p-2 dark:bg-gray-800 sm:justify-end sm:p-3 xl:flex-1"
-      >
+      <nav aria-label="练习导航" className="study-nav">
         {children}
-        {actions && (
-          <div className="ml-auto flex shrink-0 items-center gap-1 border-l border-gray-200 pl-2 dark:border-gray-700 sm:ml-0">
-            {actions}
-          </div>
-        )}
+        {actions && <div className="study-actions">{actions}</div>}
       </nav>
-    </div>
+    </GlassCard>
   </header>
 )
 

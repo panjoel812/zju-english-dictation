@@ -1,5 +1,7 @@
+import StudySegment from '@/components/StudySegment'
+import { GlassLens } from '@/components/liquid-glass'
 import { TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 type Props = {
   label: string
@@ -9,24 +11,28 @@ type Props = {
 
 export default function DictTagSwitcher({ label, tagList, currentTag }: Props) {
   const listRef = useRef<HTMLDivElement>(null)
+  const [scrollable, setScrollable] = useState(false)
+
+  useEffect(() => {
+    const list = listRef.current
+    if (!list) return
+    // Preserve native horizontal panning when not all options fit on screen.
+    const resize = new ResizeObserver(() => setScrollable(list.scrollWidth > list.clientWidth + 1))
+    resize.observe(list)
+    list.querySelectorAll('[role="tab"]').forEach((tab) => resize.observe(tab))
+    return () => resize.disconnect()
+  }, [tagList])
 
   useEffect(() => {
     listRef.current?.querySelector('[data-state="active"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
   }, [currentTag])
 
   return (
-    <TabsList
-      ref={listRef}
-      aria-label={label}
-      className="flex h-auto w-full justify-start gap-2 overflow-x-auto rounded-none border-b border-gray-200 bg-transparent p-1 dark:border-gray-700 dark:bg-transparent"
-    >
+    <TabsList ref={listRef} aria-label={label} className="study-tabs w-full justify-start overflow-x-auto">
+      <GlassLens value={currentTag} disabled={scrollable} />
       {tagList.map((option) => (
-        <TabsTrigger
-          key={option}
-          value={option}
-          className="min-h-11 shrink-0 rounded-none border-b-2 border-transparent px-3 text-gray-600 hover:text-indigo-600 focus-visible:ring-inset focus-visible:ring-indigo-500 data-[state=active]:border-indigo-500 data-[state=active]:bg-transparent data-[state=active]:text-indigo-600 data-[state=active]:shadow-none dark:text-gray-400 dark:hover:text-indigo-300 dark:data-[state=active]:bg-transparent dark:data-[state=active]:text-indigo-300"
-        >
-          {option}
+        <TabsTrigger key={option} value={option} className="study-segment">
+          <StudySegment active={option === currentTag}>{option}</StudySegment>
         </TabsTrigger>
       ))}
     </TabsList>

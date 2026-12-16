@@ -1,3 +1,5 @@
+import type { groupedWordRecords } from './type'
+import { GlassCard, GlassLayer, overlayGlass } from '@/components/liquid-glass'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -7,13 +9,13 @@ import { useState } from 'react'
 import * as XLSX from 'xlsx'
 
 type DropdownProps = {
-  renderRecords: any
+  renderRecords: groupedWordRecords[]
 }
 
 const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   const [isExporting, setIsExporting] = useState(false)
 
-  const formatTimestamp = (date: any) => {
+  const formatTimestamp = (date: Date) => {
     const year = date.getFullYear()
     const month = String(date.getMonth() + 1).padStart(2, '0') // 月份从0开始
     const day = String(date.getDate()).padStart(2, '0')
@@ -30,7 +32,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
     try {
       // 获取所有需要的词典数据
       const dictUrls: string[] = []
-      renderRecords.forEach((item: any) => {
+      renderRecords.forEach((item) => {
         const dictInfo = idDictionaryMap[item.dict]
         if (dictInfo?.url && !dictUrls.includes(dictInfo.url)) {
           dictUrls.push(dictInfo.url)
@@ -53,13 +55,13 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
 
       const ExportData: Array<{ 单词: string; 释义: string; 错误次数: number; 词典: string }> = []
 
-      renderRecords.forEach((item: any) => {
+      renderRecords.forEach((item) => {
         const dictInfo = idDictionaryMap[item.dict]
         let translation = ''
 
         if (dictInfo?.url && dictDataMap.has(dictInfo.url)) {
           const wordList = dictDataMap.get(dictInfo.url) || []
-          const word = wordList.find((w: any) => w.name === item.word)
+          const word = wordList.find((w) => w.name === item.word)
           translation = word ? word.trans.join('；') : ''
         }
 
@@ -74,7 +76,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       let blob: Blob
 
       if (bookType === 'txt') {
-        const content = ExportData.map((item: any) => `${item.单词}: ${item.释义}`).join('\n')
+        const content = ExportData.map((item) => `${item.单词}: ${item.释义}`).join('\n')
         blob = new Blob([content], { type: 'text/plain' })
       } else {
         const worksheet = XLSX.utils.json_to_sheet(ExportData)
@@ -99,28 +101,31 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   }
 
   return (
-    <div className="z-10">
+    <div className="z-10 justify-self-end">
       <DropdownMenu.Root>
         <DropdownMenu.Trigger asChild>
-          <button className="my-btn-primary h-8 shadow transition hover:bg-indigo-600 disabled:opacity-50" disabled={isExporting}>
+          <button type="button" data-glass-host="" className="study-button study-primary" disabled={isExporting}>
+            <GlassLayer material="tinted" />
             {isExporting ? '导出中...' : '导出'}
           </button>
         </DropdownMenu.Trigger>
-        <DropdownMenu.Content className="mt-1 rounded bg-indigo-500 text-white shadow-lg">
-          <DropdownMenu.Item
-            className="cursor-pointer rounded px-4 py-2 hover:bg-indigo-400 focus:bg-indigo-600 focus:outline-none"
-            onClick={() => handleExport('xlsx')}
-            disabled={isExporting}
-          >
-            .xlsx
-          </DropdownMenu.Item>
-          <DropdownMenu.Item
-            className="cursor-pointer rounded px-4 py-2 hover:bg-indigo-600 focus:bg-indigo-600 focus:outline-none"
-            onClick={() => handleExport('csv')}
-            disabled={isExporting}
-          >
-            .csv
-          </DropdownMenu.Item>
+        <DropdownMenu.Content className="mt-1 outline-none">
+          <GlassCard {...overlayGlass} live className="study-card p-2">
+            <DropdownMenu.Item
+              className="cursor-pointer rounded-full px-4 py-2 hover:bg-blue-400/10 focus:bg-blue-400/20 focus:outline-none"
+              onClick={() => handleExport('xlsx')}
+              disabled={isExporting}
+            >
+              .xlsx
+            </DropdownMenu.Item>
+            <DropdownMenu.Item
+              className="cursor-pointer rounded-full px-4 py-2 hover:bg-blue-400/10 focus:bg-blue-400/20 focus:outline-none"
+              onClick={() => handleExport('csv')}
+              disabled={isExporting}
+            >
+              .csv
+            </DropdownMenu.Item>
+          </GlassCard>
         </DropdownMenu.Content>
       </DropdownMenu.Root>
     </div>

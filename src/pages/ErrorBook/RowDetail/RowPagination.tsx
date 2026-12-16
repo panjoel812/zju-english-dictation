@@ -9,13 +9,12 @@ import NextIcon from '~icons/ooui/next-ltr'
 import PrevIcon from '~icons/ooui/next-rtl'
 
 type IRowPaginationProps = {
-  className?: string
   allRecords: groupedWordRecords[]
 }
 
 export const ITEM_PER_PAGE = 20
 
-const RowPagination: FC<IRowPaginationProps> = ({ className, allRecords }) => {
+const RowPagination: FC<IRowPaginationProps> = ({ allRecords }) => {
   const [currentRowDetail, setCurrentRowDetail] = useAtom(currentRowDetailAtom)
   const currentIndex = useMemo(() => {
     if (!currentRowDetail) return -1
@@ -64,16 +63,22 @@ const RowPagination: FC<IRowPaginationProps> = ({ className, allRecords }) => {
     },
   )
 
+  const buttonClass = 'study-accent grid h-10 w-10 place-items-center rounded-full enabled:hover:bg-blue-400/10 disabled:opacity-40'
   return (
-    <div className={`-gap-1 flex select-none items-center ${className}`}>
-      <button
-        className="d cursor-pointer rounded-full  p-1  text-indigo-500 focus:outline-none dark:text-indigo-300"
-        onClick={prevRowDetail}
-      >
+    <div className="flex select-none items-center gap-3">
+      <button type="button" aria-label="上一个错词" className={buttonClass} disabled={currentIndex <= 0} onClick={prevRowDetail}>
         <PrevIcon />
       </button>
-      <span className="text-sm text-black dark:text-white">{`${currentIndex + 1} / ${allRecords.length}`}</span>
-      <button className="cursor-pointer rounded-full p-1 text-indigo-500  focus:outline-none dark:text-indigo-300" onClick={nextRowDetail}>
+      <span aria-live="polite" className="text-base font-medium tabular-nums">
+        {currentIndex + 1} / {allRecords.length}
+      </span>
+      <button
+        type="button"
+        aria-label="下一个错词"
+        className={buttonClass}
+        disabled={currentIndex >= allRecords.length - 1}
+        onClick={nextRowDetail}
+      >
         <NextIcon />
       </button>
     </div>

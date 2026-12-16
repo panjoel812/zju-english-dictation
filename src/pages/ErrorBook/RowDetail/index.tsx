@@ -7,9 +7,10 @@ import DataTag from './DataTag'
 import RowPagination from './RowPagination'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
-import Letter from '@/pages/Typing/components/WordPanel/components/Word/Letter'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { Dialog } from '@headlessui/react'
 import { useSetAtom } from 'jotai'
 import { useCallback, useMemo, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
@@ -48,64 +49,64 @@ const RowDetail: React.FC<RowDetailProps> = ({ currentRowDetail, allRecords }) =
   }, [setCurrentRowDetail])
 
   useHotkeys(
-    'esc',
-    (e) => {
-      onClose()
-      e.stopPropagation()
-    },
-    { preventDefault: true },
-  )
-
-  useHotkeys(
     'ctrl+j',
     () => {
       wordPronunciationIconRef.current?.play()
     },
-    [],
     { enableOnFormTags: true, preventDefault: true },
+    [],
   )
 
   return (
-    <div className="absolute inset-0 flex  flex-col items-center  justify-center ">
-      <div className="my-card relative z-10 flex h-[32rem] min-w-[26rem] select-text flex-col items-center justify-around rounded-2xl bg-white px-3 py-10 dark:bg-gray-900">
-        <IconX className="absolute right-3 top-3  h-6 w-6 cursor-pointer text-gray-400" onClick={onClose} />
-        <div className="flex flex-col items-center justify-start">
-          <div>
-            {currentRowDetail.word.split('').map((t, index) => (
-              <Letter key={`${index}-${t}`} letter={t} visible state="normal" />
-            ))}
-          </div>
-          <div className="relative flex h-8 items-center">
-            {word ? <Phonetic word={word} /> : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
-            {word && (
-              <WordPronunciationIcon
-                lang={dictInfo.language}
-                word={word}
-                className="absolute -right-7 top-1/2 h-5 w-5 -translate-y-1/2 transform "
-                ref={wordPronunciationIconRef}
-              />
-            )}
-          </div>
-          <div className="flex max-w-[24rem] items-center">
-            <span className={`max-w-4xl text-center font-sans transition-colors duration-300 dark:text-white dark:text-opacity-80`}>
-              {word ? word.trans.join('；') : <LoadingWordUI isLoading={isLoading} hasError={hasError} />}
-            </span>
-          </div>
+    <Dialog open onClose={onClose} className="study-overlay fixed inset-0 z-50">
+      {/* Keep the dimmer outside the card's ancestors so the glass reads the page theme. */}
+      <div aria-hidden="true" className="fixed inset-0 bg-slate-900/20 backdrop-blur-sm dark:bg-black/40" />
+      <div className="fixed inset-0 overflow-y-auto">
+        <div className="flex min-h-full items-center justify-center p-3">
+          <Dialog.Panel className="w-full min-w-0 max-w-md">
+            <GlassCard {...overlayGlass} className="study-card relative flex select-text flex-col items-center px-4 pb-4 pt-14 sm:px-7">
+              <button
+                type="button"
+                className="study-quiet absolute right-3 top-3 grid h-10 w-10 place-items-center rounded-full hover:bg-blue-400/10"
+                aria-label="关闭错题详情"
+                onClick={onClose}
+              >
+                <IconX className="h-6 w-6" />
+              </button>
+              <Dialog.Title className="w-full text-center text-[clamp(28px,8vw,42px)] font-semibold leading-tight tracking-tight [overflow-wrap:anywhere]">
+                {currentRowDetail.word}
+              </Dialog.Title>
+              {word ? (
+                <>
+                  <div className="mt-3 flex max-w-full items-center gap-2 [overflow-wrap:anywhere] [&>div:empty]:hidden">
+                    <Phonetic word={word} />
+                    <WordPronunciationIcon
+                      lang={dictInfo.language}
+                      word={word}
+                      className="study-replay h-10 w-10"
+                      iconClassName="h-6 w-6"
+                      ref={wordPronunciationIconRef}
+                    />
+                  </div>
+                  <Dialog.Description className="mt-3 w-full text-center text-lg leading-relaxed [overflow-wrap:anywhere]">
+                    {word.trans.join('；')}
+                  </Dialog.Description>
+                </>
+              ) : (
+                <LoadingWordUI isLoading={isLoading} hasError={hasError} />
+              )}
+              <div className="my-6 grid w-full grid-cols-2 gap-3">
+                <DataTag icon={ClockIcon} name="平均用时" data={rowDetailData.time + ' 秒'} />
+                <DataTag icon={HashtagIcon} name="练习次数" data={rowDetailData.sumCount} />
+                <DataTag icon={CheckCircle} name="正确次数" data={rowDetailData.correctCount} />
+                <DataTag icon={XCircle} name="错误次数" data={rowDetailData.wrongCount} />
+              </div>
+              <RowPagination allRecords={allRecords} />
+            </GlassCard>
+          </Dialog.Panel>
         </div>
-        <div className="item flex flex-col gap-4">
-          <div className="flex gap-6">
-            <DataTag icon={ClockIcon} name="平均用时" data={rowDetailData.time} />
-            <DataTag icon={HashtagIcon} name="练习次数" data={rowDetailData.sumCount} />
-          </div>
-          <div className="flex gap-6">
-            <DataTag icon={CheckCircle} name="正确次数" data={rowDetailData.correctCount} />
-            <DataTag icon={XCircle} name="错误次数" data={rowDetailData.wrongCount} />
-          </div>
-        </div>
-        <RowPagination className="absolute bottom-6 mt-10" allRecords={allRecords} />
       </div>
-      <div className="absolute inset-0 z-0  cursor-pointer bg-transparent" onClick={onClose}></div>
-    </div>
+    </Dialog>
   )
 }
 

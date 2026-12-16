@@ -34,7 +34,8 @@ async function check(name, test, { mobile = false, delayed = false, storage = {}
     await page.route('**/dicts/zju-english-3-unit-1-reading-1.json', (route) => route.fulfill({ json: words }))
     await page.addInitScript((settings) => {
       localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-      localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+      localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+      localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
       document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
       localStorage.setItem('hideWordLength', 'false')
       localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: false }))

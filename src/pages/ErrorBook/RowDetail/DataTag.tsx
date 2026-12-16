@@ -1,3 +1,4 @@
+import { GlassCard } from '@/components/liquid-glass'
 import type React from 'react'
 
 interface DataTagProps {
@@ -10,15 +11,13 @@ const DataTag: React.FC<DataTagProps> = ({ icon, name, data }) => {
   const IconComponent = icon
 
   return (
-    <div className="g flex h-10 w-40 flex-1 select-none items-center justify-between rounded-md border-gray-400 bg-gray-100 px-3 py-5 shadow dark:border-gray-600 dark:bg-gray-800">
-      <div className="flex items-center space-x-1 ">
-        <IconComponent className="h-4 w-4 text-gray-700 dark:text-gray-300" />
-        <span className="break-keep text-base font-normal text-gray-500 dark:text-gray-300">{name}</span>
-      </div>
-      <div className="flex items-center space-x-2">
-        <span className="text-base font-normal text-gray-800 dark:text-gray-200">{data}</span>
-      </div>
-    </div>
+    <GlassCard className="study-card flex min-w-0 select-none flex-col items-center gap-1 p-3">
+      <span className="study-quiet flex items-center gap-1 text-sm font-medium">
+        <IconComponent className="study-accent h-4 w-4" aria-hidden="true" />
+        {name}
+      </span>
+      <strong className="text-xl font-semibold tabular-nums [overflow-wrap:anywhere]">{data}</strong>
+    </GlassCard>
   )
 }
 

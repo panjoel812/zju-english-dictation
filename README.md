@@ -2,7 +2,7 @@
 
 **ZED** 是 ZJU English Dictation（浙江大学英语默写）的缩写。
 
-当前版本：**v0.4.0** · 英语与六种小语种课程默写，支持中文提示、首字母、查看答案和数据备份。
+**v0.5.0** · [大学英语 Ⅲ 小测](https://zju-english-dictation.panjoel.top/quiz) 已上线。语境选词和补全句子各 580 题，覆盖 Unit 1–8。
 
 **听到发音，对照中文，默写英文，再核对答案。**
 
@@ -14,13 +14,20 @@
 
 [🎧 怎么听写](#dictation) · [📸 看看页面](#preview) · [📚 找找词库](#dictionaries) · [💻 本地运行](#local-run) · [⭐ 给我一颗 Star](#star)
 
-本轮更名为 **ZED**，新增德语、西班牙语、法语、日语、韩语、俄语共 **7,914 条词条、125 个单元**，在词库页先选语言，再选原资料中的 B 编号和 Unit。「查看答案」移到中文释义下方。日语明确标注的假名和汉字写法均可提交；重音字符、组合输入和小语种朗读说明见 [小语种词库说明](docs/minor-languages.md)。
+除英语外，ZED 还支持德语、西班牙语、法语、日语、韩语、俄语共 **7,914 条词条、125 个单元**，在词库页先选语言，再选原资料中的 B 编号和 Unit。「查看答案」移到中文释义下方。日语明确标注的假名和汉字写法均可提交；重音字符、组合输入和小语种朗读说明见 [小语种词库说明](docs/minor-languages.md)。
 
 此前更新：课程词表补充 **1,165 处词性**；释义开关通过 cookie 保存一年；单词下方可点击「查看答案」。顶部恢复紧凑图标，发音、循环和默写参数统一收进设置，指法图不再被字母和下划线遮挡。顶部下载图标可导出练习数据，备份可在「设置 → 数据管理」中导入。
 
-首次使用默认显示中文、隐藏字母数，并逐项介绍主要功能，完成或跳过后不再自动弹出；练习页左下角的问号可重新打开。需要拼写提示时，在「设置 → 默写设置」中开启「显示首字母」，字母格和隐藏字母数模式都支持，也会记住你的选择。
+首次打开首页会提示小测入口，可以直接开始小测，也可以查看功能介绍。默写默认显示中文、隐藏字母数。左下角的问号可以重新打开功能介绍。需要拼写提示时，在「设置 → 默写设置」中开启「显示首字母」，字母格和隐藏字母数模式都支持，也会记住你的选择。
 
-## ✨ v0.4.0 更新了什么？
+## 📝 v0.5.0 大英 Ⅲ 小测
+
+- [语境选词](https://zju-english-dictation.panjoel.top/meaning-in-context) 根据句意四选一。用 ↑ ↓ 切换选项，按 Enter 提交或进入下一题。
+- [补全句子](https://zju-english-dictation.panjoel.top/sentence-completion) 根据首字母和中文提示写出完整单词，也可以按单元范围随机练习。
+- 每组最多 10 题，进度保存在当前浏览器中。做完后可以回看错题和重新测试，重测中途退出保留原成绩。
+- 在「设置 → 显示设置」中可以切换默认灰或云霞背景。两种背景都支持深色模式。
+
+### v0.4.0 更新记录
 
 - 🌐 **六种小语种课程**：保留来源词条、释义、词性和单元顺序，德、西、法语可展开特殊字符键盘，日、韩、俄语支持系统输入法。小语种固定使用整词提交，朗读使用设备的对应语言语音包。
 - 👁️ **中文下方查看答案**：先根据中文回忆拼写，需要提示时再展开答案。
@@ -122,10 +129,10 @@
 
 ## 💻 在自己的电脑上跑起来
 
-需要 Node.js 和 npm。建议使用 Node.js 22 或 24；进入项目目录后执行：
+建议使用 Node.js 24 和 Yarn Classic。进入项目目录后执行以下命令。
 
 ```bash
-npm install
+npx --yes yarn@1.22.22 install --frozen-lockfile
 npm run dev -- --host 127.0.0.1 --port 5174
 ```
 
@@ -160,8 +167,12 @@ npm run test:answer-settings
 npm run test:release-settings
 npm run test:gallery
 npm run test:engineering
+npm run test:quiz-data
+npm run test:quiz
 npm run screenshots:readme
 ```
+
+提交前会校验课程词表与两套题库。若调整了拼写，请核对相应例句以及 [词表基准](scripts/restore-zju-pos.test.mjs)，再运行上述两项数据检查。
 
 回归检查覆盖手机点击开始、焦点保持、批量与组合输入、英文短语、中文揭示、记录持久化、设置操作、横竖屏宽度及桌面键盘输入。截图脚本使用真实词库，输出到 [`assets/readme`](assets/readme)。可用 `TEST_URL` 指定其他测试地址。
 
@@ -182,6 +193,8 @@ npm run screenshots:readme
 ## 💙 来源与致谢
 
 本项目由 **[RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner)** 改编而来，专门为**浙江大学大学英语 III、IV 的单词默写**整理。感谢原项目提供的打字练习、词库和学习记录基础；本仓库重点调整课程词库、答后中文核对流程与移动端适配。
+
+界面使用 [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass)，背景照片由 Eberhard Grossgasteiger 拍摄。[第三方许可](public/third-party-notices.txt)
 
 这是个人课程学习项目，并非浙江大学官方产品。代码沿用上游 **GPL-3.0** 许可证，见 [`LICENSE`](LICENSE)；课程词表、释义与第三方发音资源的权利归各自权利人所有。
 

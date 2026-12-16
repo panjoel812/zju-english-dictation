@@ -2,3 +2,5 @@ build
 node_modules
 public/dicts
 stats.html
+src/components/liquid-glass
+.agents/skills/liquid-glass

@@ -13,7 +13,7 @@ function unitLabel(dictionary: Dictionary) {
 
 function DictionaryGrid({ dictionaries }: { dictionaries: Dictionary[] }) {
   return (
-    <div className="grid min-w-0 grid-cols-1 gap-5 px-1 pb-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className={`grid min-w-0 grid-cols-1 gap-4 pb-4 sm:grid-cols-2 sm:gap-5 ${dictionaries.length > 2 ? 'lg:grid-cols-3' : ''}`}>
       {dictionaries.map((dict) => (
         <DictionaryComponent key={dict.id} dictionary={dict} />
       ))}
@@ -48,7 +48,7 @@ export default function DictionaryGroup({ dictionaries }: { dictionaries: Dictio
     <Tabs value={currentUnit} onValueChange={setCurrentUnit} className="min-w-0">
       <DictTagSwitcher label="单元" tagList={unitList} currentTag={currentUnit} />
       {unitList.map((unit) => (
-        <TabsContent key={unit} value={unit} className="mt-5">
+        <TabsContent key={unit} value={unit} className="mt-6 sm:mt-8">
           <DictionaryGrid dictionaries={units[unit]} />
         </TabsContent>
       ))}

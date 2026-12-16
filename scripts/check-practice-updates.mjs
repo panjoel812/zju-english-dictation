@@ -22,7 +22,8 @@ async function check(name, fn, { width = 1440, height = 1000, storage = {} } = {
     await page.addInitScript((settings) => {
       if (sessionStorage.getItem('practice-updates-seeded')) return
       localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-      localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+      localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+      localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
       document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
       localStorage.setItem('hideWordLength', 'false')
       localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: false }))
@@ -79,8 +80,17 @@ try {
         await page.getByRole('button', { name: '指法图示', exact: true }).click()
         const dialog = page.getByRole('dialog', { name: '推荐打字指法图示' })
         await expect(dialog).toBeVisible()
-        await expect(page.getByRole('button', { name: '开始', exact: true })).toBeHidden() // background is inert
-        const panel = dialog.locator('img').locator('..').locator('..')
+        // The button stays visible through the glass, but must be outside the focus order.
+        await expect
+          .poll(() =>
+            page.locator('[data-guide=start]').evaluate((button) => {
+              button.focus()
+              return Boolean(button.closest('[inert]')) && button !== document.activeElement
+            }),
+          )
+          .toBe(true)
+        await dialog.evaluate((element) => Promise.allSettled(element.getAnimations().map((animation) => animation.finished)))
+        const panel = dialog
         const bounds = await panel.boundingBox()
         assert.ok(
           bounds && bounds.x >= 0 && bounds.y >= 0 && bounds.x + bounds.width <= width + 1 && bounds.y + bounds.height <= height + 1,
@@ -89,11 +99,14 @@ try {
           await dialog.evaluate((el) => {
             const input = document.querySelector('[aria-label="英文默写输入"]')
             const rect = input.getBoundingClientRect()
-            return el.contains(
-              document.elementFromPoint(
-                Math.min(innerWidth - 1, Math.max(0, rect.x + rect.width / 2)),
-                Math.min(innerHeight - 1, Math.max(0, rect.y + rect.height / 2)),
-              ),
+            const surface = document.elementFromPoint(
+              Math.min(innerWidth - 1, Math.max(0, rect.x + rect.width / 2)),
+              Math.min(innerHeight - 1, Math.max(0, rect.y + rect.height / 2)),
+            )
+            // A narrow landscape viewport can place the input under the backdrop beside the pane.
+            return (
+              Boolean(input.closest('[inert]')) &&
+              (el.contains(surface) || (surface?.hasAttribute('data-slot') && surface.dataset.slot === 'dialog-backdrop'))
             )
           }),
           'Input renders above the dialog',
@@ -134,9 +147,11 @@ try {
     await gear().click()
     await settings().getByRole('switch', { name: '隐藏字母数', exact: true }).check()
     await settings().getByRole('switch', { name: '整词提交后判定', exact: true }).uncheck()
-    await settings().getByRole('combobox', { name: '单词练习次数' }).selectOption('3')
+    await settings().getByRole('combobox', { name: '单词练习次数' }).click()
+    await page.getByRole('option', { name: '3 次', exact: true }).click()
     await settings().getByRole('tab', { name: '发音音效', exact: true }).click()
-    await settings().getByRole('combobox', { name: '发音口音' }).selectOption('uk')
+    await settings().getByRole('combobox', { name: '发音口音' }).click()
+    await page.getByRole('option', { name: '英音', exact: true }).click()
     await settings().getByRole('switch', { name: '循环朗读', exact: true }).check()
     await settings().getByRole('tab', { name: '显示设置', exact: true }).click()
     await settings().getByRole('switch', { name: '显示音标', exact: true }).check()
@@ -144,9 +159,9 @@ try {
     await gear().click()
     await expect(settings().getByRole('switch', { name: '隐藏字母数', exact: true })).toBeChecked()
     await expect(settings().getByRole('switch', { name: '整词提交后判定', exact: true })).not.toBeChecked()
-    await expect(settings().getByRole('combobox', { name: '单词练习次数' })).toHaveValue('3')
+    await expect(settings().getByRole('combobox', { name: '单词练习次数' })).toHaveText('3 次')
     await settings().getByRole('tab', { name: '发音音效', exact: true }).click()
-    await expect(settings().getByRole('combobox', { name: '发音口音' })).toHaveValue('uk')
+    await expect(settings().getByRole('combobox', { name: '发音口音' })).toHaveText('英音')
     await expect(settings().getByRole('switch', { name: '循环朗读', exact: true })).toBeChecked()
     await settings().getByRole('tab', { name: '显示设置', exact: true }).click()
     await expect(settings().getByRole('switch', { name: '显示音标', exact: true })).toBeChecked()
@@ -186,7 +201,8 @@ try {
     await drawer.getByRole('button', { name: '从第 2 个词开始练习', exact: true }).click()
     await expect(page.getByRole('dialog')).toHaveCount(0)
     await page.getByRole('button', { name: '查看答案', exact: true }).click()
-    await expect(page.getByRole('status')).toContainText('mistaken')
+    const answerId = await page.getByRole('button', { name: '收起答案', exact: true }).getAttribute('aria-controls')
+    await expect(page.locator(`[id="${answerId}"][role="status"]`)).toContainText('mistaken')
     await page.getByRole('button', { name: '收起答案', exact: true }).click()
     await page.getByRole('button', { name: '跳过该词', exact: true }).click()
     await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()

@@ -13,10 +13,10 @@ export default function UploadDictionaryPlaceholder() {
         data-coming-soon="true"
         title="敬请期待"
         onClick={() => setShowPanel(true)}
-        className="inline-flex h-11 shrink-0 cursor-not-allowed items-center gap-2 rounded-md border border-gray-300 bg-gray-100 px-3 text-sm font-medium text-gray-500 shadow-sm transition-colors hover:bg-gray-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-400 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700"
+        className="study-quiet inline-flex h-10 shrink-0 items-center gap-2 rounded-full px-2 text-base font-medium hover:bg-white/50 dark:hover:bg-white/10"
       >
-        <IconUpload className="h-4 w-4" aria-hidden="true" />
-        <span>上传词库</span>
+        <IconUpload className="h-5 w-5" aria-hidden="true" />
+        <span className="hidden sm:inline">上传词库</span>
       </button>
       <InfoPanel
         openState={showPanel}

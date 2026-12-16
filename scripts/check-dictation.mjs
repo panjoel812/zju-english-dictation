@@ -30,7 +30,8 @@ async function openPage(viewport = { width: 390, height: 844 }, mobile = true, s
   await page.route('**/dicts/zju-english-3-unit-1-reading-1.json', (route) => route.fulfill({ json: words }))
   await page.addInitScript((storage) => {
     localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-    localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+    localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+    localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
     localStorage.setItem('wholeWordMode', 'false')
     document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
     localStorage.setItem('hideWordLength', 'false')
@@ -223,7 +224,8 @@ try {
     const { context, page } = await openPage()
     await page.locator('#typing-mobile-input').tap()
     await toggleSettings(page)
-    await page.getByRole('combobox', { name: '隐藏方式', exact: true }).selectOption('hideVowel')
+    await page.getByRole('combobox', { name: '隐藏方式', exact: true }).click()
+    await page.getByRole('option', { name: '隐藏元音', exact: true }).click()
     assert.equal(JSON.parse(await page.evaluate(() => localStorage.getItem('wordDictationConfig-v2'))).type, 'hideVowel')
     assert.notEqual(await page.evaluate(() => document.activeElement?.id), 'typing-mobile-input')
     await context.close()

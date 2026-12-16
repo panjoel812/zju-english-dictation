@@ -6,8 +6,8 @@ import React from 'react'
 
 export const WordPronunciationIcon = React.forwardRef<
   WordPronunciationIconRef,
-  { word: Word; lang: string; className?: string; iconClassName?: string }
->(({ word, lang, className, iconClassName }, ref) => {
+  { word: Word; lang: string; className?: string; iconClassName?: string; label?: string }
+>(({ word, lang, className, iconClassName, label = '朗读单词' }, ref) => {
   const currentWord = () => {
     if (lang === 'hapin') {
       if (/[\u0400-\u04FF]/.test(word.notation || '')) {
@@ -39,6 +39,7 @@ export const WordPronunciationIcon = React.forwardRef<
 
   return (
     <SoundIcon
+      label={label}
       animated={isPlaying}
       onClick={playSound}
       className={`cursor-pointer text-gray-600 ${className}`}

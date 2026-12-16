@@ -34,7 +34,8 @@ async function check(name, fn, { width = 1440, system = 'light', savedTheme } = 
       ({ savedTheme }) => {
         if (sessionStorage.getItem('theme-defaults-seeded')) return
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-        localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+        localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
         if (typeof savedTheme === 'boolean') {
           localStorage.setItem('isOpenDarkModeAtom', JSON.stringify(savedTheme))
           localStorage.setItem('state', JSON.stringify({ darkMode: !savedTheme }))

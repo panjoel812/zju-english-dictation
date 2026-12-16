@@ -6,6 +6,7 @@ import RemarkRing from './RemarkRing'
 import WordChip from './WordChip'
 import styles from './index.module.css'
 import Tooltip from '@/components/Tooltip'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
@@ -207,7 +208,7 @@ const ResultScreen = () => {
 
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
-      <div className="absolute inset-0 bg-gray-300 opacity-80 dark:bg-gray-600"></div>
+      <div className="fixed inset-0 bg-black/20 backdrop-blur-sm"></div>
       <Transition
         show={true}
         enter="ease-in duration-300"
@@ -217,8 +218,12 @@ const ResultScreen = () => {
         leaveFrom="opacity-100"
         leaveTo="opacity-0"
       >
-        <div className="flex h-screen items-center justify-center">
-          <div className="my-card fixed flex w-[90vw] max-w-6xl flex-col overflow-hidden rounded-3xl bg-white pb-14 pl-10 pr-5 pt-10 shadow-lg dark:bg-gray-800 md:w-4/5 lg:w-3/5">
+        <div className="flex min-h-screen items-center justify-center py-6">
+          <GlassCard
+            {...overlayGlass}
+            live
+            className="study-card study-overlay flex w-[90vw] max-w-6xl flex-col pb-14 pl-10 pr-5 pt-10 md:w-4/5 lg:w-3/5"
+          >
             <div className="text-center font-sans text-xl font-normal text-gray-900 dark:text-gray-400 md:text-2xl">
               {`${currentDictInfo.name} ${isReviewMode ? '错题复习' : '第' + (currentChapter + 1) + '章'}`}
             </div>
@@ -231,16 +236,16 @@ const ResultScreen = () => {
                 <RemarkRing remark={timeString} caption="章节耗时" />
                 <RemarkRing remark={state.timerData.wpm + ''} caption="WPM" />
               </div>
-              <div className="z-10 ml-6 flex-1 overflow-visible rounded-xl bg-indigo-50 dark:bg-gray-700">
+              <GlassCard live className="study-card z-10 ml-6 flex-1">
                 <div className="customized-scrollbar z-20 ml-8 mr-1 flex h-80 flex-row flex-wrap content-start gap-4 overflow-y-auto overflow-x-hidden pr-7 pt-9">
                   {wrongWords.map((word, index) => (
                     <WordChip key={`${index}-${word.name}`} word={word} />
                   ))}
                 </div>
-                <div className="align-center flex w-full flex-row justify-start rounded-b-xl bg-indigo-200 px-4 dark:bg-indigo-400">
+                <div className="align-center flex w-full flex-row justify-start px-4">
                   <ConclusionBar mistakeLevel={mistakeLevel} mistakeCount={wrongWords.length} />
                 </div>
-              </div>
+              </GlassCard>
               <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
                 <AuthorButton />
                 {!isReviewMode && (
@@ -336,7 +341,7 @@ const ResultScreen = () => {
                 </button>
               )}
             </div>
-          </div>
+          </GlassCard>
         </div>
       </Transition>
     </div>

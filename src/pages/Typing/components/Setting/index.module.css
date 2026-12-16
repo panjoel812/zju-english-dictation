@@ -32,9 +32,6 @@
 .row-description {
   @apply mt-1 block text-xs leading-5 text-gray-600;
 }
-.select {
-  @apply max-w-full rounded-lg border border-gray-200 bg-gray-50 py-2 pl-3 pr-8 text-sm text-gray-700 focus:border-indigo-400 focus:outline-none focus:ring-1 focus:ring-indigo-400;
-}
 .settings-content {
   @apply w-full min-w-0 overflow-y-auto px-4 py-1 text-left sm:px-6;
 }
@@ -53,10 +50,4 @@
 }
 :global(.dark) .row {
   @apply border-gray-700;
-}
-:global(.dark) .select {
-  @apply border-gray-600 bg-gray-700 text-gray-200;
-}
-:global(.dark) .select:focus {
-  @apply border-indigo-400;
 }

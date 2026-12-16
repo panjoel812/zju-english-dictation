@@ -2,6 +2,7 @@ import Loading from './components/Loading'
 import './index.css'
 import { ErrorBook } from './pages/ErrorBook'
 import { FriendLinks } from './pages/FriendLinks'
+import QuizPage from './pages/Quiz/QuizRoute'
 import TypingPage from './pages/Typing'
 import { isOpenDarkModeAtom } from '@/store'
 import { Analytics } from '@vercel/analytics/react'
@@ -16,8 +17,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
 const AnalysisPage = lazy(() => import('./pages/Analysis'))
 const GalleryPage = lazy(() => import('./pages/Gallery-N'))
-const QuizPage = lazy(() => import('./pages/Quiz'))
-const isQuizAvailable = import.meta.env.DEV
+const PracticePage = lazy(() => import('./pages/Quiz/MeaningInContext'))
 
 if (process.env.NODE_ENV === 'production') {
   // for prod
@@ -40,7 +40,9 @@ function Root() {
           <Routes>
             <Route index element={<TypingPage />} />
             <Route path="/gallery" element={<GalleryPage />} />
-            {isQuizAvailable && <Route path="/quiz" element={<QuizPage />} />}
+            <Route path="/quiz" element={<QuizPage />} />
+            <Route path="/meaning-in-context" element={<PracticePage key="vocabulary" mode="vocabulary" />} />
+            <Route path="/sentence-completion" element={<PracticePage key="completion" mode="completion" />} />
             <Route path="/analysis" element={<AnalysisPage />} />
             <Route path="/error-book" element={<ErrorBook />} />
             <Route path="/friend-links" element={<FriendLinks />} />

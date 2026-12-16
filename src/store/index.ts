@@ -91,6 +91,8 @@ export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
   type: 'us' as PhoneticType,
 })
 
+export const studyBackgroundAtom = atomWithStorage<'gray' | 'clouds'>('zed-study-background', 'gray')
+
 export const isOpenDarkModeAtom = atomWithStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
 
 export const isShowSkipAtom = atom(false)

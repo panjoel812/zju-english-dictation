@@ -36,9 +36,12 @@ async function check(name, fn, { mobile = false, storage = {}, dictionary = word
     await page.route('https://dict.youdao.com/**', (route) => route.abort())
     await page.route('**/dicts/zju-english-3-unit-1-reading-1.json', (route) => route.fulfill({ json: dictionary }))
     await page.addInitScript((settings) => {
+      // Vite can load more than Chrome's default 250 resources before the key sound.
+      performance.setResourceTimingBufferSize(2000)
       if (!sessionStorage.getItem('seeded')) {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-        localStorage.setItem('lastSeenRelease', JSON.stringify('0.4.0'))
+        localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
         document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
         localStorage.setItem('hideWordLength', 'false')
         localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: false }))

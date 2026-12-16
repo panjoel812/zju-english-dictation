@@ -21,7 +21,8 @@ async function check(name, run, { width = 1440, height = 900, theme = 'light', t
     await page.addInitScript(
       ({ type, theme }) => {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
-        localStorage.setItem('lastSeenRelease', '"0.4.0"')
+        localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('lastSeenRelease', '"0.5.0"')
         localStorage.setItem('currentDict-zju-english3', '"zju-english-3-unit-5-reading-1"')
         localStorage.setItem('currentChapter', '0')
         localStorage.setItem('hideWordLength', 'false')
@@ -122,17 +123,30 @@ try {
         await gear.click()
         for (let visit = 0; visit < 2; visit += 1) {
           await page.getByRole('button', { name: '本次更新', exact: true }).click()
-          const release = page.getByRole('dialog', { name: '0.4.0 更新说明', exact: true })
+          const release = page.getByRole('dialog', { name: '0.5.0 更新说明', exact: true })
           await expect(page.getByRole('dialog')).toHaveCount(1)
           const close = release.getByRole('button', { name: '关闭更新说明', exact: true })
           await expectOpaqueAndReachable(close)
-          const panel = release.locator('div.rounded-lg').first()
-          assert.notEqual(
-            await panel.evaluate((element) => getComputedStyle(element).borderTopWidth),
-            '0px',
-            'Release panel must have a visible border',
-          )
-          const heading = await release.getByRole('heading', { name: '0.4.0 更新说明' }).boundingBox()
+          const panel = release.locator('[data-glass-host]').filter({ has: page.getByRole('heading', { name: '0.5.0 更新说明' }) })
+          await expect(panel).toBeVisible()
+          // Light GlassCard has no painted border. Require a rendered surface, not just the dimmed overlay.
+          const webgl = await page.evaluate(() => !!document.createElement('canvas').getContext('webgl2'))
+          await expect
+            .poll(() =>
+              panel.evaluate((element, hasWebGL) => {
+                const style = getComputedStyle(element)
+                if (!hasWebGL) return style.backgroundColor !== 'rgba(0, 0, 0, 0)' && style.backdropFilter !== 'none'
+                const glass = element.querySelector(':scope > canvas')
+                return (
+                  element.hasAttribute('data-glass-ready') &&
+                  glass?.clientWidth > 0 &&
+                  glass?.clientHeight > 0 &&
+                  style.backgroundColor === 'rgba(0, 0, 0, 0)'
+                )
+              }, webgl),
+            )
+            .toBe(true)
+          const heading = await release.getByRole('heading', { name: '0.5.0 更新说明' }).boundingBox()
           assert.ok(heading.y >= 0 && heading.y + heading.height <= height, 'Title remains within the viewport')
           if (visit === 0) await page.screenshot({ path: `/private/tmp/zed-release-${width}-${theme}.png`, animations: 'disabled' })
           const back = release.getByRole('button', { name: '返回设置', exact: true })

@@ -1,4 +1,4 @@
-import { SettingRow, SettingSwitch } from './SettingRow'
+import { SettingRow, SettingSelect, SettingSwitch } from './SettingRow'
 import styles from './index.module.css'
 import {
   currentDictInfoAtom,
@@ -33,18 +33,20 @@ export default function DictationSetting() {
         onChange={(isOpen) => setDictation((old) => ({ ...old, isOpen, openBy: 'user' }))}
       />
       <SettingRow title="隐藏方式">
-        <select
-          aria-label="隐藏方式"
-          className={styles.select}
+        <SettingSelect
+          label="隐藏方式"
           value={dictation.type}
           disabled={!dictation.isOpen}
-          onChange={(event) => setDictation((old) => ({ ...old, type: event.target.value as WordDictationType }))}
-        >
-          <option value="hideAll">全部隐藏</option>
-          <option value="hideVowel">隐藏元音</option>
-          <option value="hideConsonant">隐藏辅音</option>
-          <option value="randomHide">随机隐藏</option>
-        </select>
+          onValueChange={(value) => {
+            if (value) setDictation((old) => ({ ...old, type: value as WordDictationType }))
+          }}
+          options={[
+            { value: 'hideAll', label: '全部隐藏' },
+            { value: 'hideVowel', label: '隐藏元音' },
+            { value: 'hideConsonant', label: '隐藏辅音' },
+            { value: 'randomHide', label: '随机隐藏' },
+          ]}
+        />
       </SettingRow>
       <SettingSwitch
         title="显示首字母"
@@ -68,19 +70,17 @@ export default function DictationSetting() {
         onChange={setWholeWordMode}
       />
       <SettingRow title="单词练习次数" description="答对后重复练习当前词。">
-        <select
-          aria-label="单词练习次数"
-          className={styles.select}
-          value={loop.times}
-          onChange={(event) => setLoop({ times: Number(event.target.value) as LoopWordTimesOption })}
-        >
-          {[1, 3, 5, 8].map((times) => (
-            <option value={times} key={times}>
-              {times} 次
-            </option>
-          ))}
-          <option value={Number.MAX_SAFE_INTEGER}>无限循环</option>
-        </select>
+        <SettingSelect
+          label="单词练习次数"
+          value={String(loop.times)}
+          onValueChange={(value) => {
+            if (value) setLoop({ times: Number(value) as LoopWordTimesOption })
+          }}
+          options={[
+            ...[1, 3, 5, 8].map((times) => ({ value: String(times), label: times + ' 次' })),
+            { value: String(Number.MAX_SAFE_INTEGER), label: '无限循环' },
+          ]}
+        />
       </SettingRow>
       <SettingSwitch
         title="章节乱序"

@@ -1,10 +1,8 @@
-import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { GlassCard } from '@/components/liquid-glass'
 import { currentDictInfoAtom } from '@/store'
 import type { Word } from '@/typings'
 import { useAtomValue } from 'jotai'
-import type { KeyboardEvent } from 'react'
-import { useCallback, useRef } from 'react'
 
 export default function WordCard({
   word,
@@ -17,40 +15,33 @@ export default function WordCard({
   isActive: boolean
   onSelect: () => void
 }) {
-  const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
-
-  const handleKeyDown = useCallback(
-    (event: KeyboardEvent<HTMLDivElement>) => {
-      if (event.target !== event.currentTarget) return
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault()
-        onSelect()
-      }
-    },
-    [onSelect],
-  )
+  const name = ['romaji', 'hapin'].includes(currentLanguage) ? word.notation ?? word.name : word.name
 
   return (
-    <div
-      role="button"
-      tabIndex={0}
-      aria-label={`从第 ${index + 1} 个词开始练习`}
-      className={`mb-2 flex cursor-pointer select-text items-center rounded-xl p-4 shadow focus:outline-none ${
-        isActive ? 'bg-indigo-50 dark:bg-indigo-800 dark:bg-opacity-20' : 'bg-white dark:bg-gray-700 dark:bg-opacity-20'
-      } hover:ring-2 hover:ring-indigo-200 focus-visible:ring-2 focus-visible:ring-indigo-400 dark:hover:ring-indigo-700`}
-      onClick={onSelect}
-      onKeyDown={handleKeyDown}
-    >
-      <div className="flex-1">
-        <p className="select-all font-mono text-xl font-normal leading-6 dark:text-gray-50">
-          {['romaji', 'hapin'].includes(currentLanguage) ? word.notation : word.name}
-        </p>
-        <div className="mt-2 max-w-sm font-sans text-sm text-gray-400">{word.trans.join('；')}</div>
-      </div>
-      <span onClick={(event) => event.stopPropagation()} onKeyDown={(event) => event.stopPropagation()}>
-        <WordPronunciationIcon word={word} lang={currentLanguage} className="h-8 w-8" ref={wordPronunciationIconRef} />
-      </span>
-    </div>
+    <li>
+      <GlassCard live className="study-card flex items-center gap-2 pr-2 sm:pr-3">
+        <button
+          type="button"
+          aria-current={isActive ? 'true' : undefined}
+          aria-label={`从第 ${index + 1} 个词开始练习`}
+          onClick={onSelect}
+          className="flex min-w-0 flex-1 items-baseline gap-3 rounded-[inherit] py-3 pl-3 text-left hover:text-blue-700 dark:hover:text-blue-200 sm:pl-4"
+        >
+          <span className="study-quiet w-5 shrink-0 text-sm tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+          <span className="min-w-0 [overflow-wrap:anywhere]">
+            <span className={`block text-xl font-semibold leading-7 ${isActive ? 'study-accent' : ''}`}>{name}</span>
+            <span className="study-quiet mt-1 block text-base leading-6">{word.trans.join('；')}</span>
+          </span>
+        </button>
+        <WordPronunciationIcon
+          label={`朗读 ${name}`}
+          word={word}
+          lang={currentLanguage}
+          className="study-replay h-11 w-11"
+          iconClassName="h-7 w-7"
+        />
+      </GlassCard>
+    </li>
   )
 }

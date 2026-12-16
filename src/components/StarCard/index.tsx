@@ -91,6 +91,7 @@ export default function StarCard() {
 
   return (
     <Transition
+      as="div"
       appear
       show={isShow}
       enter="transition ease-out duration-300 transform"

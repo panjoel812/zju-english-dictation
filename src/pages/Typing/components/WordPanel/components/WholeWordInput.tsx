@@ -29,6 +29,7 @@ export default function WholeWordInput({
   isFinished,
   hasWrong,
   prompt,
+  displayWord,
   pronunciation,
   revealedAnswer,
   hiddenLineFontSize,
@@ -39,6 +40,7 @@ export default function WholeWordInput({
   isFinished: boolean
   hasWrong: boolean
   prompt?: string
+  displayWord: string
   pronunciation?: ReactNode
   revealedAnswer?: string
   hiddenLineFontSize?: number
@@ -77,9 +79,9 @@ export default function WholeWordInput({
           isLengthHidden
             ? undefined
             : ({
-                // Full-width characters such as Japanese kana need up to 1em each.
+                // A masked underscore is narrower than the kana it replaces.
                 // Include the two 4px inline paddings plus one pixel for high font-size rounding.
-                width: `calc(${Math.max(promptWidthInEm(prompt), 0.6)}em + 10px)`,
+                width: `calc(${Math.max(promptWidthInEm(displayWord), 0.6)}em + 10px)`,
                 '--word-font-size': `${fontSizeConfig.foreignFont}px`,
               } as CSSProperties)
         }

@@ -1,8 +1,11 @@
 import { TypingContext, TypingStateActionType } from '../../store'
+import QuizIntro from './QuizIntro'
+import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import { acknowledgeCurrentRelease } from '@/resources/releases'
-import { acknowledgePracticeGuide, hasSeenPracticeGuide } from '@/utils/practiceGuide'
+import { acknowledgePracticeGuide, acknowledgeQuizIntro, hasSeenPracticeGuide, shouldShowQuizIntro } from '@/utils/practiceGuide'
 import { Dialog } from '@headlessui/react'
 import { useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import IconHelp from '~icons/tabler/help'
 import IconX from '~icons/tabler/x'
 
@@ -38,15 +41,23 @@ type Highlight = { top: number; left: number; width: number; height: number }
 
 export default function PracticeGuide({ ready }: { ready: boolean }) {
   const { state, dispatch } = useContext(TypingContext) ?? {}
+  const [showQuiz, setShowQuiz] = useState(shouldShowQuizIntro)
   const [step, setStep] = useState<number | null>(() => (hasSeenPracticeGuide() ? null : 0))
   const [highlight, setHighlight] = useState<Highlight | null>(null)
   const [position, setPosition] = useState({ top: 16, left: 16 })
   const panelRef = useRef<HTMLDivElement>(null)
   const titleRef = useRef<HTMLHeadingElement>(null)
-  const isOpen = ready && step !== null
+  const isOpen = ready && (showQuiz || step !== null)
   const current = steps[step ?? 0]
+  const targetName = showQuiz ? 'quiz' : current.target
+
+  function closeQuizIntro() {
+    acknowledgeQuizIntro()
+    setShowQuiz(false)
+  }
 
   function finish() {
+    if (showQuiz) closeQuizIntro()
     acknowledgePracticeGuide()
     acknowledgeCurrentRelease()
     setStep(null)
@@ -76,7 +87,7 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
 
   useLayoutEffect(() => {
     if (!isOpen) return
-    const target = document.querySelector<HTMLElement>(`[data-guide="${current.target}"]`)
+    const target = document.querySelector<HTMLElement>(`[data-guide="${targetName}"]`)
     target?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'auto' })
     const measure = () => {
       const viewportWidth = document.documentElement.clientWidth
@@ -85,9 +96,10 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
       const width = panelRef.current?.offsetWidth ?? Math.min(352, viewportWidth - 32)
       const height = panelRef.current?.offsetHeight ?? 240
       const left = Math.max(16, Math.min((rect ? rect.x + rect.width / 2 : viewportWidth / 2) - width / 2, viewportWidth - width - 16))
-      const below = (rect?.bottom ?? 0) + 14
+      const below = (rect?.bottom ?? 0) + (targetName === 'quiz' && viewportHeight > 460 ? 24 : 14)
       const above = (rect?.top ?? 0) - height - 14
-      const top = Math.max(16, Math.min(below + height <= viewportHeight - 16 ? below : above, viewportHeight - height - 16))
+      const preferBelow = below + height <= viewportHeight - 16 || (above < 16 && below < viewportHeight - (rect?.top ?? 0))
+      const top = Math.max(16, Math.min(preferBelow ? below : above, viewportHeight - height - 16))
       setPosition({ top, left })
       if (rect && rect.width > 0 && rect.height > 0) {
         const highlightLeft = Math.max(4, rect.left - 5)
@@ -129,7 +141,7 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
       window.removeEventListener('resize', measure)
       window.removeEventListener('scroll', measure, true)
     }
-  }, [isOpen, current])
+  }, [isOpen, targetName])
 
   return (
     <>
@@ -140,7 +152,7 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
         title="功能介绍"
         disabled={!ready}
         onClick={() => setStep(0)}
-        className="fixed bottom-5 left-4 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-indigo-100 bg-white text-indigo-500 shadow-md transition-colors hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 disabled:opacity-50 dark:border-gray-700 dark:bg-gray-800 dark:text-indigo-300 dark:hover:bg-gray-700"
+        className="study-help fixed bottom-4 left-3 z-40 flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:text-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:text-slate-300 dark:hover:text-blue-200 sm:left-5"
       >
         <IconHelp className="h-6 w-6" aria-hidden="true" />
       </button>
@@ -148,11 +160,11 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
         open={isOpen}
         onClose={finish}
         initialFocus={titleRef}
-        className="fixed inset-0 z-[60]"
+        className="study-overlay fixed inset-0 z-[60]"
         data-practice-guide="true"
         onKeyDown={(event) => {
           if (event.key !== 'Escape') event.stopPropagation()
-          if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+          if (showQuiz || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
           if (event.key === 'ArrowRight' && step !== null) {
             event.preventDefault()
             setStep(Math.min(step + 1, steps.length - 1))
@@ -167,60 +179,74 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
         {highlight && (
           <div
             aria-hidden="true"
-            data-guide-highlight={current.target}
-            className="pointer-events-none fixed rounded-lg border-2 border-indigo-300"
+            data-guide-highlight={targetName}
+            className={`pointer-events-none fixed border-2 ${showQuiz ? 'rounded-full border-white/90' : 'rounded-lg border-indigo-300'}`}
             style={{ ...highlight, boxShadow: '0 0 0 9999px rgba(17, 24, 39, 0.5)' }}
           />
         )}
         <Dialog.Panel
           ref={panelRef}
           data-guide-card="true"
+          data-quiz-intro={showQuiz || undefined}
           style={position}
-          className="fixed max-h-[calc(100dvh-2rem)] w-[22rem] max-w-[calc(100vw-2rem)] overflow-y-auto rounded-xl border border-gray-100 bg-white p-5 text-left shadow-xl dark:border-gray-700 dark:bg-gray-800"
+          className={`fixed max-w-[calc(100vw-2rem)] text-left ${showQuiz ? 'w-[24rem]' : 'w-[22rem]'}`}
         >
-          <div className="mb-3 flex items-center justify-between gap-3">
-            <p aria-live="polite" className="text-xs font-medium text-indigo-500 dark:text-indigo-300">
-              功能介绍 · {(step ?? 0) + 1} / {steps.length}
-            </p>
-            <button
-              type="button"
-              aria-label="关闭功能介绍"
-              onClick={finish}
-              className="-mr-2 -mt-2 flex h-9 w-9 items-center justify-center rounded-lg text-gray-400 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-gray-700"
-            >
-              <IconX className="h-5 w-5" />
-            </button>
-          </div>
-          <Dialog.Title ref={titleRef} tabIndex={-1} className="text-lg font-semibold text-gray-800 outline-none dark:text-gray-100">
-            {current.title}
-          </Dialog.Title>
-          <Dialog.Description className="mt-2 text-sm leading-6 text-gray-500 dark:text-gray-300">{current.description}</Dialog.Description>
-          <div className="mt-5 flex items-center justify-between gap-2">
-            <button
-              type="button"
-              onClick={finish}
-              className="rounded-lg px-1 py-2 text-xs text-gray-400 hover:text-gray-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:text-gray-200"
-            >
-              跳过介绍
-            </button>
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                disabled={step === 0}
-                onClick={() => setStep((old) => Math.max((old ?? 0) - 1, 0))}
-                className="rounded-lg px-3 py-2 text-sm text-gray-500 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 disabled:opacity-30 dark:text-gray-300 dark:hover:bg-gray-700"
-              >
-                上一步
-              </button>
-              <button
-                type="button"
-                onClick={() => (step === steps.length - 1 ? finish() : setStep((old) => (old ?? 0) + 1))}
-                className="rounded-lg bg-indigo-500 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
-              >
-                {step === steps.length - 1 ? '完成介绍' : '下一步'}
-              </button>
-            </div>
-          </div>
+          {showQuiz && highlight && (
+            <Link aria-hidden="true" tabIndex={-1} to="/quiz" onClick={finish} className="fixed rounded-full" style={highlight} />
+          )}
+          <GlassCard {...overlayGlass} live className="study-card">
+            {showQuiz ? (
+              <QuizIntro titleRef={titleRef} dismiss={finish} continueGuide={step === null ? undefined : closeQuizIntro} />
+            ) : (
+              <div className="study-guide-body max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-[inherit] p-5">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <p aria-live="polite" className="text-xs font-medium text-indigo-500 dark:text-indigo-300">
+                    功能介绍 · {(step ?? 0) + 1} / {steps.length}
+                  </p>
+                  <button
+                    type="button"
+                    aria-label="关闭功能介绍"
+                    onClick={finish}
+                    className="-mr-2 -mt-2 flex h-9 w-9 items-center justify-center rounded-lg text-gray-400 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:bg-gray-700"
+                  >
+                    <IconX className="h-5 w-5" />
+                  </button>
+                </div>
+                <Dialog.Title ref={titleRef} tabIndex={-1} className="text-lg font-semibold text-gray-800 outline-none dark:text-gray-100">
+                  {current.title}
+                </Dialog.Title>
+                <Dialog.Description className="mt-2 text-sm leading-6 text-gray-500 dark:text-gray-300">
+                  {current.description}
+                </Dialog.Description>
+                <div className="mt-5 flex items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={finish}
+                    className="rounded-lg px-1 py-2 text-xs text-gray-400 hover:text-gray-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:hover:text-gray-200"
+                  >
+                    跳过介绍
+                  </button>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      disabled={step === 0}
+                      onClick={() => setStep((old) => Math.max((old ?? 0) - 1, 0))}
+                      className="rounded-lg px-3 py-2 text-sm text-gray-500 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 disabled:opacity-30 dark:text-gray-300 dark:hover:bg-gray-700"
+                    >
+                      上一步
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => (step === steps.length - 1 ? finish() : setStep((old) => (old ?? 0) + 1))}
+                      className="rounded-lg bg-indigo-500 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+                    >
+                      {step === steps.length - 1 ? '完成介绍' : '下一步'}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
+          </GlassCard>
         </Dialog.Panel>
       </Dialog>
     </>

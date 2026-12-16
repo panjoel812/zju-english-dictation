@@ -5,9 +5,9 @@ import { chromium } from 'playwright'
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chrome', headless: true })
 const baseURL = process.env.TEST_URL || 'http://127.0.0.1:5174'
 const failures = []
-const releaseTitle = '0.4.0 更新说明'
+const releaseTitle = '0.5.0 更新说明'
 
-async function check(name, fn, { width = 1440, height = 1000, seen = '0.4.0', blockedStorage = false } = {}) {
+async function check(name, fn, { width = 1440, height = 1000, seen = '0.5.0', blockedStorage = false } = {}) {
   if (process.env.TEST_MATCH && !name.includes(process.env.TEST_MATCH)) return
   const context = await browser.newContext({ viewport: { width, height }, isMobile: width < 768, hasTouch: width < 768 })
   const page = await context.newPage()
@@ -26,6 +26,7 @@ async function check(name, fn, { width = 1440, height = 1000, seen = '0.4.0', bl
       ({ seen, blockedStorage }) => {
         if (!sessionStorage.getItem('release-test-seeded')) {
           localStorage.setItem('zju-practice-guide-seen-v1', 'true')
+          localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
           document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
           localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: false }))
           localStorage.setItem('hideWordLength', 'false')
@@ -78,7 +79,8 @@ try {
         await expect(page.locator('header').getByRole('button', { name: '打开设置对话框', exact: true })).toHaveCount(1)
         const bounds = await gear(page).boundingBox()
         const toolbar = page.locator('header nav')
-        const toolbarBounds = await toolbar.boundingBox()
+        // On compact layouts nav uses display: contents. Measure the visible bar instead.
+        const toolbarBounds = await page.locator('header .study-bar').boundingBox()
         assert.ok(
           await toolbar.evaluate((el) => el.contains(document.querySelector('[aria-label="打开设置对话框"]'))),
           'Gear belongs inside the toolbar',
@@ -100,6 +102,17 @@ try {
         )
         await gear(page).click()
         await expect(settings(page)).toBeVisible()
+        const tabs = settings(page).getByRole('tablist', { name: '设置分类' })
+        await expect(tabs.getByRole('tab')).toHaveCount(4)
+        assert.ok(
+          await tabs.evaluate((bar) =>
+            Array.from(bar.querySelectorAll('[role="tab"]')).every((tab) => {
+              const box = tab.getBoundingClientRect()
+              return box.left >= 0 && box.right <= innerWidth && tab.scrollWidth <= tab.clientWidth + 1
+            }),
+          ),
+          'Settings tabs must fit without clipping',
+        )
         for (const title of ['默写设置', '发音音效', '显示设置', '数据管理']) {
           await settings(page).getByRole('tab', { name: title, exact: true }).click()
           await expectFits(settings(page).getByRole('tabpanel', { name: title, exact: true }), width, height)
@@ -167,7 +180,7 @@ try {
             .getByRole('button', { name: dismissal === 'close' ? '关闭更新说明' : '知道了', exact: true })
             .click()
         await expect(release(page)).toHaveCount(0)
-        assert.equal(await page.evaluate(() => localStorage.getItem('lastSeenRelease')), '"0.4.0"')
+        assert.equal(await page.evaluate(() => localStorage.getItem('lastSeenRelease')), '"0.5.0"')
         await page.reload({ waitUntil: 'domcontentloaded' })
         await page.locator('.tooltip-info').waitFor()
         await expect(release(page)).toHaveCount(0)
@@ -231,7 +244,7 @@ try {
       await page.locator('.tooltip-info').waitFor()
       await expect(release(page)).toHaveCount(0)
     },
-    { seen: '0.3.1' },
+    { seen: '0.4.0' },
   )
 
   await check('manual reopen pauses typing and swaps a single dialog', async (page) => {

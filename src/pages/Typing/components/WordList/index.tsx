@@ -75,8 +75,10 @@ export default function WordList() {
               aria-label="查找本章单词"
               clearLabel="清空搜索"
               start={<IconSearch />}
-              className="mt-3 w-full"
-              inputClassName="border-0 p-0 focus:ring-0"
+              blur={overlayGlass.blur}
+              optics={{ ...overlayGlass.optics, shadow: 0, light: 0 }}
+              className="mt-3 w-full !shadow-none"
+              inputClassName="border-0 p-0 focus:ring-0 dark:placeholder:text-slate-300"
             />
           </div>
           <ul data-glass-skip="" className="study-rows min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-b-[inherit] p-3 sm:p-5">

@@ -47,7 +47,7 @@ test('does not add translations or duplicate prefixes on repeated restoration', 
   assert.deepEqual(restorePartsOfSpeech(once, source), once)
 })
 
-test('preserves the 49 reviewed dictionaries with POS prefixes stripped', () => {
+test('preserves the reviewed dictionaries with POS prefixes stripped', () => {
   const root = new URL('../public/dicts/', import.meta.url)
   const prefix = /^(?:(?:n|v|vt|vi|adj|adv|prep|pron|conj|interj|aux|num)\.(?:\/(?:adj|adv)\.)*|number|suffix) /u
   // Digests preserve file names, order and all fields apart from POS prefixes.
@@ -56,7 +56,8 @@ test('preserves the 49 reviewed dictionaries with POS prefixes stripped', () => 
     // These baselines include the reviewed spelling corrections.
     ['zju-english-3-', 16, 580, 580, 580, 580, '7efde9ee7e101dc3ed225dcaa21ca0085cc12000e2443196764e833808b12aa5'],
     ['zju-english-4-', 8, 720, 716, 716, 716, '39c45f05a3bbaf18849307f3369cc4828e8c09962a1c69d4d8d0e0cb9af7e33d'],
-    ['zju-english-book1-', 1, 245, 309, 93, 123, '46a32a8dfe9c9c076c010cf12b1197d20c7f960852350ade0c8678e40abe5cf8'],
+    ['zju-english-book1-u1-4', 1, 245, 309, 93, 123, '46a32a8dfe9c9c076c010cf12b1197d20c7f960852350ade0c8678e40abe5cf8'],
+    ['zju-english-book1-u5-8', 1, 295, 353, 295, 353, '97065ff200aecea0d8ee2750cf37cd3b4319f7957372c155fd82ff924b989748'],
   ]
   for (const [family, fileCount, wordCount, translationCount, taggedWords, taggedMeanings, digest] of families) {
     const files = readdirSync(root)

@@ -109,7 +109,8 @@ try {
   for (const [dictionary, category, unit, name, count] of [
     ['zju-english-3-unit-6-reading-2', '浙江大学英语III', 6, '浙江大学英语III - Unit 6 Reading 2', 2],
     ['zju-english-4-unit-8', '浙江大学英语IV', 8, '浙江大学英语IV - Unit 8', 1],
-    ['zju-english-book1-u1-4', 'Book1', null, '大学英语 Book 1 - Unit 1-4', 1],
+    ['zju-english-book1-u1-4', 'Book1', null, '大学英语 Book 1 - Unit 1-4', 2],
+    ['zju-english-book1-u5-8', 'Book1', null, '大学英语 Book 1 - Unit 5-8', 2],
     ['zju-english-engineering-unit-5-reading-2', '浙大新工科英语', 5, '新工科英语 - Unit 5 Reading 2', 3],
     ['cet6', '四六级', null, 'CET-6', 2],
     ['toefl', '雅思托福', null, 'TOEFL', 2],

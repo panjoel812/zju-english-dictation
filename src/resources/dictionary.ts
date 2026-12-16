@@ -845,6 +845,17 @@ const chinaExam: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'en',
   },
+  {
+    id: 'zju-english-book1-u5-8',
+    name: '大学英语 Book 1 - Unit 5-8',
+    description: '大学英语 Book 1 Unit 5-8词汇表',
+    category: '中国考试',
+    tags: ['浙江大学英语'],
+    url: '/dicts/zju-english-book1-u5-8.json',
+    length: 295,
+    language: 'en',
+    languageCategory: 'en',
+  },
 
   {
     id: 'roger',
@@ -4527,6 +4538,7 @@ const preferredDictionaryIds = [
   'zju-english-4-unit-7',
   'zju-english-4-unit-8',
   'zju-english-book1-u1-4',
+  'zju-english-book1-u5-8',
   ...engineeringDictionaries.map((resource) => resource.id),
   ...minorLanguages.map((resource) => resource.id),
   'cet4',

@@ -101,20 +101,21 @@
 
 ## 📚 你的单元词库，请查收
 
-| 课程 / 类别     | 整理方式                                                   |         词条数 |
-| --------------- | ---------------------------------------------------------- | -------------: |
-| 大学英语 III    | Unit 1–8，每单元 Reading 1 / 2，共 16 份                   |            580 |
-| 大学英语 IV     | Unit 1–8，共 8 份                                          |            720 |
-| 新工科英语      | Unit 1–8，每单元 Viewing / Reading 1 / Reading 2，共 24 份 |            745 |
-| Book 1 Unit 1–4 | 原始清单合并为 1 份                                        |            245 |
-| 四六级          | CET-4、CET-6                                               | 按独立词库练习 |
-| 雅思托福        | IELTS、TOEFL                                               | 按独立词库练习 |
+| 课程 / 类别    | 整理方式                                                   |         词条数 |
+| -------------- | ---------------------------------------------------------- | -------------: |
+| 大学英语 III   | Unit 1–8，每单元 Reading 1 / 2，共 16 份                   |            580 |
+| 大学英语 IV    | Unit 1–8，共 8 份                                          |            720 |
+| 新工科英语     | Unit 1–8，每单元 Viewing / Reading 1 / Reading 2，共 24 份 |            745 |
+| Book 1         | Unit 1–4（245 条）、Unit 5–8（295 条），共 2 份            |            540 |
+| 浙大新文科英语 | Unit 1–8，共 8 份                                          |            770 |
+| 四六级         | CET-4、CET-6                                               | 按独立词库练习 |
+| 雅思托福       | IELTS、TOEFL                                               | 按独立词库练习 |
 
-浙大课程资料共整理 **2,290 条词条**，按文件计数，未跨词库去重。默认进入英语 III Unit 1 Reading 1。词库页按英语 III、英语 IV、Book1、新工科英语、四六级、雅思托福横向分类；课程词库再按 Unit 分页，只显示当前单元。先把这周的单元拿下，再去别的词库逛逛～ 🗂️
+浙大课程资料共整理 **3,355 条词条**，按文件计数，未跨词库去重。默认进入英语 III Unit 1 Reading 1。词库页按英语 III、英语 IV、Book1、新文科英语、新工科英语、四六级、雅思托福横向分类；Book1 按上下半册选择，其他课程按 Unit 分页。先把这周的单元拿下，再去别的词库逛逛～ 🗂️
 
-🛠️ 新工科同学也可以来报到了！新词库保留原文中文释义，按 **Viewing through the lens → Exploring the frontier · Reading 1 → Reading 2** 分开练习。单元编号按同学确认的八份附件上传顺序整理；具体来源、数量与术语处理见 [新工科词库说明](docs/engineering-vocabulary.md)。目前只导入了新工科资料，没有混入新文科、新医科或新农科词表。
+🛠️ 新工科同学也可以来报到了！新词库保留原文中文释义，按 **Viewing through the lens → Exploring the frontier · Reading 1 → Reading 2** 分开练习。单元编号按同学确认的八份附件上传顺序整理；具体来源、数量与术语处理见 [新工科词库说明](docs/engineering-vocabulary.md)。
 
-词库位于 [`public/dicts`](public/dicts)，注册信息在 [`src/resources/dictionary.ts`](src/resources/dictionary.ts)。英语 IV 来自「大英四单词表」；Book 1 来自 `book1 u1-4.txt`。**Book 1 原文件仅有英文清单，词库已补充中文释义、音标和词性。** 不补写未经校对的翻译。
+词库位于 [`public/dicts`](public/dicts)，注册信息在 [`src/resources/dictionary.ts`](src/resources/dictionary.ts)。英语 IV 来自「大英四单词表」；Book 1 沿用原有 Unit 1–4 词库，Unit 5–8 按全书清单中 `alley` 到 `convinced` 的顺序收录，合并重复的 `insane`，保留 6 个短语。两份词库均有中文释义、词性和英美音标。
 
 ## 💾 练习记录放在哪里呀？
 

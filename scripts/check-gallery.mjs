@@ -13,7 +13,7 @@ const cards = (page) =>
 const categoryTabs = (page) => page.getByRole('tablist', { name: '词库分类', exact: true })
 const unitTabs = (page) => page.getByRole('tablist', { name: '单元', exact: true })
 
-async function check(name, run, { dictionary, width = 1440 } = {}) {
+async function check(name, run, { dictionary, width = 1440, startPath = '/gallery' } = {}) {
   const context = await browser.newContext({ viewport: { width, height: 900 }, isMobile: width < 600, hasTouch: width < 600 })
   const page = await context.newPage()
   const errors = []
@@ -27,7 +27,7 @@ async function check(name, run, { dictionary, width = 1440 } = {}) {
       if (dictionary) localStorage.setItem('currentDict-zju-english3', JSON.stringify(dictionary))
       localStorage.setItem('currentChapter', '1')
     }, dictionary)
-    await page.goto(`${baseURL}/gallery`, { waitUntil: 'domcontentloaded' })
+    await page.goto(`${baseURL}${startPath}`, { waitUntil: 'domcontentloaded' })
     await run(page)
     assert.deepEqual(errors, [], 'gallery must not cause runtime errors')
     console.log(`PASS ${name}`)
@@ -57,6 +57,26 @@ async function assertNoOverflow(page) {
 }
 
 try {
+  for (const width of [1440, 390]) {
+    await check(
+      `opening gallery from practice at ${width}px works even if the connection drops`,
+      async (page) => {
+        await expect(page.getByText('查看答案', { exact: true })).toBeVisible()
+        const galleryLink = page.getByRole('link', { name: '浙江大学英语III - Unit 6 Reading 1' })
+        await page.context().setOffline(true)
+        if (width < 600) await galleryLink.tap()
+        else await galleryLink.click()
+        await expect(page).toHaveURL(`${baseURL}/gallery`)
+        await expect(unitTabs(page).getByRole('tab', { selected: true })).toHaveText('Unit 6')
+        await expectCards(page, ['浙江大学英语III - Unit 6 Reading 1', '浙江大学英语III - Unit 6 Reading 2'])
+        await page.context().setOffline(false)
+        await page.getByRole('button', { name: '返回练习' }).click()
+        await expect(galleryLink).toBeVisible()
+      },
+      { dictionary: 'zju-english-3-unit-6-reading-1', width, startPath: '/' },
+    )
+  }
+
   await check('default gallery renders only the current category and unit', async (page) => {
     await expect(categoryTabs(page).getByRole('tab')).toHaveText(categories)
     await expect(categoryTabs(page).getByRole('tab', { selected: true })).toHaveText('浙江大学英语III')

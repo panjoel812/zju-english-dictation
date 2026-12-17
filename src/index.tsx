@@ -2,6 +2,7 @@ import Loading from './components/Loading'
 import './index.css'
 import { ErrorBook } from './pages/ErrorBook'
 import { FriendLinks } from './pages/FriendLinks'
+import GalleryPage from './pages/Gallery-N'
 import QuizPage from './pages/Quiz/QuizRoute'
 import TypingPage from './pages/Typing'
 import { isOpenDarkModeAtom } from '@/store'
@@ -16,7 +17,6 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 
 const AnalysisPage = lazy(() => import('./pages/Analysis'))
-const GalleryPage = lazy(() => import('./pages/Gallery-N'))
 const PracticePage = lazy(() => import('./pages/Quiz/MeaningInContext'))
 
 if (process.env.NODE_ENV === 'production') {

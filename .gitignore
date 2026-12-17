@@ -30,6 +30,9 @@ pnpm-lock.yaml
 stats.html
 
 .idea
+/.agents/
+/skills-lock.json
+/.claude/settings.local.json
 /test-results/
 /blob-report/
 /playwright/.cache/

@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
-const inputUrl = new URL('../data/新文科大英全书词表-Unit1-8.csv', import.meta.url)
+const inputUrl = new URL('./data/新文科大英全书词表-Unit1-8.csv', import.meta.url)
 const outputDirectory = new URL('../public/dicts/', import.meta.url)
 
 function parseCsvLine(line) {

@@ -1,202 +1,62 @@
-# 🎧 ZED
+<div align="center">
 
-**ZED** 是 ZJU English Dictation（浙江大学英语默写）的缩写。
+# ZED · ZJU English Dictation
 
-**v0.5.0** · [大学英语 Ⅲ 小测](https://zju-english-dictation.panjoel.top/quiz) 已上线。语境选词和补全句子各 580 题，覆盖 Unit 1–8。
+按浙大课程词表练习听写、语境选词和句子填空。打开网页即可使用，无需注册。
 
-**听到发音，对照中文，默写英文，再核对答案。**
+**[开始默写](https://zju-english-dictation.panjoel.top/)** · [词库](https://zju-english-dictation.panjoel.top/gallery) · [小测](https://zju-english-dictation.panjoel.top/quiz) · [本地运行](#本地运行) · [反馈](https://github.com/panjoel812/zju-english-dictation/issues)
 
-老师读单词的时候：「这个我背过！」😎 轮到自己写的时候：「等等，怎么拼来着……」🫠
+[![构建状态](https://github.com/panjoel812/zju-english-dictation/actions/workflows/e2e.yml/badge.svg?branch=master)](https://github.com/panjoel812/zju-english-dictation/actions/workflows/e2e.yml) [![Stars](https://img.shields.io/github/stars/panjoel812/zju-english-dictation?style=flat)](https://github.com/panjoel812/zju-english-dictation/stargazers) [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
-所以，我把浙江大学大学英语 III、IV 的单元词汇整理成了这个小工具，现在也加入了同学提供的**新工科英语**词表。选好正在学的单元，就能开始一场听写练习，不用注册，也不用找人帮忙报单词。打开就练，今天也争取少错一个！✍️
+</div>
 
-### [🚀 点这里开始听写 → zju-english-dictation.panjoel.top](https://zju-english-dictation.panjoel.top/)
+[![桌面默写界面，听发音并根据「企业家」写出 entrepreneur](docs/assets/dictation.png)](https://zju-english-dictation.panjoel.top/)
 
-[🎧 怎么听写](#dictation) · [📸 看看页面](#preview) · [📚 找找词库](#dictionaries) · [💻 本地运行](#local-run) · [⭐ 给我一颗 Star](#star)
+## 练习方式
 
-除英语外，ZED 还支持德语、西班牙语、法语、日语、韩语、俄语共 **7,914 条词条、125 个单元**，在词库页先选语言，再选原资料中的 B 编号和 Unit。「查看答案」移到中文释义下方。日语明确标注的假名和汉字写法均可提交；重音字符、组合输入和小语种朗读说明见 [小语种词库说明](docs/minor-languages.md)。
+**单词默写**　选择词库和章节，听发音或看中文释义，输入拼写后按 Enter 核对。也可以在单词列表中搜索中英文，点击词条从该词开始练习。
 
-此前更新：课程词表补充 **1,165 处词性**；释义开关通过 cookie 保存一年；单词下方可点击「查看答案」。顶部恢复紧凑图标，发音、循环和默写参数统一收进设置，指法图不再被字母和下划线遮挡。顶部下载图标可导出练习数据，备份可在「设置 → 数据管理」中导入。
+**大学英语 III 小测**　覆盖 Unit 1–8，两种题型各 580 题，分别保存进度。按单元分组练习，每组最多 10 题，完成后可回顾错题或重新测试。
 
-首次打开首页会提示小测入口，可以直接开始小测，也可以查看功能介绍。默写默认显示中文、隐藏字母数。左下角的问号可以重新打开功能介绍。需要拼写提示时，在「设置 → 默写设置」中开启「显示首字母」，字母格和隐藏字母数模式都支持，也会记住你的选择。
+- [语境选词](https://zju-english-dictation.panjoel.top/meaning-in-context)　根据句意四选一。用 ↑ ↓ 切换选项，按 Enter 提交。
+- [补全句子](https://zju-english-dictation.panjoel.top/sentence-completion)　根据首字母、中文释义和句意，输入完整单词。
 
-## 📝 v0.5.0 大英 Ⅲ 小测
+<p align="center">
+  <a href="docs/assets/word-list.png"><img src="docs/assets/word-list.png" width="31%" alt="手机端单词列表，可搜索词条或播放发音"></a>
+  <a href="docs/assets/vocabulary.png"><img src="docs/assets/vocabulary.png" width="31%" alt="语境选词，选择符合句意的单词"></a>
+  <a href="docs/assets/completion.png"><img src="docs/assets/completion.png" width="31%" alt="深色模式下的补全句子练习，提示首字母 c 和释义「电线」"></a>
+</p>
 
-- [语境选词](https://zju-english-dictation.panjoel.top/meaning-in-context) 根据句意四选一。用 ↑ ↓ 切换选项，按 Enter 提交或进入下一题。
-- [补全句子](https://zju-english-dictation.panjoel.top/sentence-completion) 根据首字母和中文提示写出完整单词，也可以按单元范围随机练习。
-- 每组最多 10 题，进度保存在当前浏览器中。做完后可以回看错题和重新测试，重测中途退出保留原成绩。
-- 在「设置 → 显示设置」中可以切换默认灰或云霞背景。两种背景都支持深色模式。
+练习记录和小测进度保存在当前浏览器，不会自动跨设备同步。顶部下载按钮可备份默写记录和错题，**不含小测进度**。在「设置 → 数据管理」中导入备份会覆盖现有默写记录。
 
-### v0.4.0 更新记录
+## 课程词库
 
-- 🌐 **六种小语种课程**：保留来源词条、释义、词性和单元顺序，德、西、法语可展开特殊字符键盘，日、韩、俄语支持系统输入法。小语种固定使用整词提交，朗读使用设备的对应语言语音包。
-- 👁️ **中文下方查看答案**：先根据中文回忆拼写，需要提示时再展开答案。
-- ✍️ **直接在单词位置写**：默认使用固定长横线，隐藏答案字母数；关闭「隐藏字母数」可改用字母格。两种模式都直接在单词位置输入，按 Enter 或点击勾选按钮提交。
-- 📏 **横线自己站中间**：长横线单独居中，发音按钮放在右侧，不再把输入区域挤偏。
-- ⚙️ **设置收进工具栏**：顶部工具栏右侧的小齿轮里，可以切换字母格 / 长横线、整词提交 / 逐字判定，电脑和手机都能找到。
-- 📣 **首次使用有功能介绍**：逐项介绍练习入口，完成或跳过后不再重复弹出；更新说明可从设置里的「本次更新」查看。
+| 课程                                             | 范围                                       | 词条数 |
+| ------------------------------------------------ | ------------------------------------------ | -----: |
+| 大学英语 III                                     | Unit 1–8，每单元含 Reading 1、2            |    580 |
+| 大学英语 IV                                      | Unit 1–8                                   |    720 |
+| Book 1                                           | Unit 1–4、Unit 5–8                         |    540 |
+| 浙大新文科英语                                   | Unit 1–8                                   |    770 |
+| [浙大新工科英语](docs/engineering-vocabulary.md) | Unit 1–8，每单元含 Viewing 和 Reading 1、2 |    745 |
+| [小语种](docs/minor-languages.md)                | 德语、西班牙语、法语、日语、韩语、俄语     |  7,914 |
 
-### v0.3.0 的更新也都保留啦
+按[词表文件](public/dicts)统计，未跨单元去重。词库页另提供四六级、雅思和托福词汇。
 
-- ✍️ **写完再判对错**：默认整词输入，按 Enter 或点「提交」后才判定，提交前可以自由修改；也能切回逐字判定。
-- 🙈 **默认隐藏字母数**：用固定长度的长横线代替字母格；需要格数提示时，可在「设置 → 默写设置」中关闭「隐藏字母数」。
-- 📖 **中文显示不再跨章或刷新重置**：手动开启中文释义后，进入下一章或重练当前章时继续保持开启。
-- 🏷️ **释义补充词性**：新工科词库保留原文词性，英语 III、IV 与 Book 1 补充缺失标注；已有词性不重复添加。
-- 🗂️ **词库按课程和单元切换**：横向标签先选课程，再选 Unit，只显示当前单元，不用在整页词库里往下翻。
+## 本地运行
 
-整词判定与隐藏字母数的选择会自动记住，电脑、手机都可以使用。默认用中文提示英文拼写，也可以关闭中文进行纯听音默写，不需要输入中文哦。🎧
-
-![桌面听音默写：在固定长横线上输入英文，整词提交后核对中文](assets/readme/desktop.png)
-
-<a id="dictation"></a>
-
-## 🎧 先听，再写，答案先藏好
-
-课堂上，老师读一个单词，我们既要写出英文，也要知道它的中文意思。这个项目最想保留的，就是这一步从声音到拼写、再到词义的回忆过程。**不只是「看着会」，还要试试「听到也能写」！** 🧠✨
-
-> 🎧 耳朵：「听到了！」 → ✍️ 手：「我来拼！」 → 🤔 脑袋：「中文意思呢？」 → ✅ 答案：「来核对一下～」
-
-| 环节    | 在这里怎么练                                                                |
-| ------- | --------------------------------------------------------------------------- |
-| 🎧 听音 | 播放单词发音，支持美音、英音与再次播放。没听清？再来一遍～                  |
-| ✍️ 默写 | 根据声音输入英文，默认按 Enter 或点「提交」后检查整词，提交前可以自由修改。 |
-| 🤔 回忆 | 默认显示中文释义，结合发音回忆英文；需要纯听音练习时，可关闭中文。          |
-| ✅ 核对 | 拼写完成后显示中文约 1.2 秒，再进入下一词；上一个单词及其中文仍可回看。     |
-| 📒 复习 | 每完成一个单词保存练习记录，结合错题本和统计继续复习。错过的，再认识一次。  |
-
-💡 **练习时输入英文，中文默认作为提示；没有中文输入框，也不会给中文答案判分。** 想练习中文回忆的话，可以先关闭释义，在手边放一张纸，边听边写下中文，再对照页面检查。📝
-
-### 🕹️ 四步，开始这一轮
-
-1. 点击顶部词库名称，选择英语 III / IV 或新工科英语对应的单元、模块及章节。
-2. 默写模式默认开启，并选择「全部隐藏」及「隐藏字母数」，中文释义默认显示，音标自动隐藏。需要时可在「设置 → 默写设置」中切换或关闭默写；关闭后，音标按「设置 → 显示设置」中的选择展示。
-3. 点击 **Start**，听发音后直接在字母格或长横线上输入英文，同时回忆中文意思，按 **Enter** 或点击勾选按钮核对。手机也使用同一流程，没有额外填写框。
-4. 答对后核对中文，继续下一词。没有听清时，点击单词旁的扬声器再次播放。
-
-🔎 小提醒：首次打开时，英文默认隐藏；已有的手动设置会保留，关闭默写后刷新也不会强制重新开启。发音需要网络，移动浏览器可能要求先点击页面才能播放声音。
-
-🙈 **隐藏字母数** 默认开启，直接在固定长度的长横线上输入；如需字母格，可在「设置 → 默写设置」中关闭。相关规则和循环次数都统一收在「默写设置」中。**整词提交后判定** 默认开启，关掉则恢复逐字判定；这两个选择都会记住。中文释义默认开启，手动切换后会记住选择，切到下一章也会保持一致。
-
-<a id="preview"></a>
-
-## 📸 先给你看看它的样子
-
-不是概念图，是可以直接用的真实页面哦。示例使用英语 III Unit 1 Reading 1，开启全部隐藏、隐藏字母数并关闭音标。👀
-
-### ✅ 拼完英文，中文出来对答案啦
-
-![英文 entrepreneur 拼写完成，页面显示中文“企业家”用于核对](assets/readme/answer.png)
-
-### 📱 手机也来，一起听写
-
-<img src="assets/readme/mobile.png" width="390" alt="手机竖屏听写：右上角设置齿轮，中间为固定横线输入与提交按钮，下方显示练习统计" />
-
-手机沿用网页版的词库、听写规则与记录方式，没有另做一套功能不同的手机版。输入框支持软键盘，切到下一词或循环同一个词时保留焦点。截图不包含操作系统软键盘。
-
-### 📚 学到哪个单元，就找到哪一份
-
-![词库页面：浙江大学英语优先，按英语 III 的 Unit 与 Reading 以及英语 IV 的 Unit 整理](assets/readme/dictionaries.png)
-
-<a id="dictionaries"></a>
-
-## 📚 你的单元词库，请查收
-
-| 课程 / 类别    | 整理方式                                                   |         词条数 |
-| -------------- | ---------------------------------------------------------- | -------------: |
-| 大学英语 III   | Unit 1–8，每单元 Reading 1 / 2，共 16 份                   |            580 |
-| 大学英语 IV    | Unit 1–8，共 8 份                                          |            720 |
-| 新工科英语     | Unit 1–8，每单元 Viewing / Reading 1 / Reading 2，共 24 份 |            745 |
-| Book 1         | Unit 1–4（245 条）、Unit 5–8（295 条），共 2 份            |            540 |
-| 浙大新文科英语 | Unit 1–8，共 8 份                                          |            770 |
-| 四六级         | CET-4、CET-6                                               | 按独立词库练习 |
-| 雅思托福       | IELTS、TOEFL                                               | 按独立词库练习 |
-
-浙大课程资料共整理 **3,355 条词条**，按文件计数，未跨词库去重。默认进入英语 III Unit 1 Reading 1。词库页按英语 III、英语 IV、Book1、新文科英语、新工科英语、四六级、雅思托福横向分类；Book1 按上下半册选择，其他课程按 Unit 分页。先把这周的单元拿下，再去别的词库逛逛～ 🗂️
-
-🛠️ 新工科同学也可以来报到了！新词库保留原文中文释义，按 **Viewing through the lens → Exploring the frontier · Reading 1 → Reading 2** 分开练习。单元编号按同学确认的八份附件上传顺序整理；具体来源、数量与术语处理见 [新工科词库说明](docs/engineering-vocabulary.md)。
-
-词库位于 [`public/dicts`](public/dicts)，注册信息在 [`src/resources/dictionary.ts`](src/resources/dictionary.ts)。英语 IV 来自「大英四单词表」；Book 1 沿用原有 Unit 1–4 词库，Unit 5–8 按全书清单中 `alley` 到 `convinced` 的顺序收录，合并重复的 `insane`，保留 6 个短语。两份词库均有中文释义、词性和英美音标。
-
-## 💾 练习记录放在哪里呀？
-
-- 已完成单词的练习记录、错题与统计保存在当前浏览器的 IndexedDB 中，刷新页面不会清除。
-- 词库、章节与部分设置使用浏览器本地存储；普通练习刷新后从所选章节开头开始，不承诺恢复未完成单词。
-- 不同设备、浏览器和网址之间不会自动同步。例如本地地址与在线域名的记录相互独立。
-- 清理站点数据或使用无痕模式可能丢失记录。可点击顶部下载图标导出备份，再到「设置 → 数据管理」中导入；导入会覆盖当前数据，请先备份。
-
-🔐 小声但认真地提醒：重要记录记得备份，别让清理浏览器把努力也一起清掉了。
-
-<a id="local-run"></a>
-
-## 💻 在自己的电脑上跑起来
-
-建议使用 Node.js 24 和 Yarn Classic。进入项目目录后执行以下命令。
+使用 Node.js 24，在项目根目录执行以下命令，然后打开 [本地页面](http://127.0.0.1:5174/)。
 
 ```bash
 npx --yes yarn@1.22.22 install --frozen-lockfile
 npm run dev -- --host 127.0.0.1 --port 5174
 ```
 
-浏览器打开 [http://127.0.0.1:5174/](http://127.0.0.1:5174/)。端口被占用时，以终端实际输出的地址为准。
+运行 `npm run build` 生成静态文件，输出目录为 `build/`。词表校验、截图和部署步骤见[贡献指南](docs/CONTRIBUTING.md)。
 
-macOS 也可以在安装依赖后，双击 [`start-qwerty-learner.command`](start-qwerty-learner.command) 启动并打开浏览器。
+## 来源与许可
 
-### 📦 构建与部署
+ZED 基于 [Qwerty Learner](https://github.com/RealKai42/qwerty-learner) 开发，是个人学习项目，与浙江大学无官方关联。小测为根据课程词表编写的练习题。
 
-```bash
-npm run build
-npx vite preview --host 127.0.0.1 --port 4173
-```
+感谢 `@HFanGDoDM` 提供新文科英语词表，感谢 `@SchurYoung` 提供新工科英语词表。六种小语种词表来自 [CC98 小语种课程单词默写器](https://www.cc98.org/topic/6549358)。
 
-构建结果在 **`build/`，不是 `dist/`**。使用 [http://127.0.0.1:4173/](http://127.0.0.1:4173/) 预览，不要直接双击 `build/index.html`，否则浏览器可能因 `file://` 限制无法加载脚本。
-
-Vercel 配置已写入 [`vercel.json`](vercel.json)：Vite、`npm run build`、输出目录 `build`，并将前端路由回退到 `index.html`。
-
-### 📊 看看有多少人来练习
-
-项目已接入 **Vercel Web Analytics**，用于查看访客数和页面浏览量。这里是 Vite + React 项目，根组件使用的是 `@vercel/analytics/react`，不是 Next.js 的 `/next` 入口，不需要重复安装或重复挂载组件。
-
-部署自己的副本时，在 Vercel 项目中启用 Web Analytics，再部署并访问页面。随后到 Analytics 面板查看数据；若没有显示，先检查广告拦截或内容拦截扩展。配置步骤见 [Vercel 官方文档](https://vercel.com/docs/analytics/quickstart?framework=react)。🛠️
-
-### 🧪 回归检查与截图
-
-先启动本地开发服务并安装 Google Chrome，再运行：
-
-```bash
-npm run test:dictation
-npm run test:answer-settings
-npm run test:release-settings
-npm run test:gallery
-npm run test:engineering
-npm run test:quiz-data
-npm run test:quiz
-npm run screenshots:readme
-```
-
-提交前会校验课程词表与两套题库。若调整了拼写，请核对相应例句以及 [词表基准](scripts/restore-zju-pos.test.mjs)，再运行上述两项数据检查。
-
-回归检查覆盖手机点击开始、焦点保持、批量与组合输入、英文短语、中文揭示、记录持久化、设置操作、横竖屏宽度及桌面键盘输入。截图脚本使用真实词库，输出到 [`assets/readme`](assets/readme)。可用 `TEST_URL` 指定其他测试地址。
-
-浏览器模拟可以检查焦点和布局，但不能替代 iOS / Android 真机对系统软键盘、输入法与自动播放限制的验证。
-
-<a id="star"></a>
-
-## ⭐ 可以送我一颗小星星吗？
-
-如果这个小工具帮你练熟了几个单词，或者让考前听写没那么手忙脚乱，**可以给我的仓库点一颗 Star 吗？** 🥹✨
-
-👉 [去 GitHub 给 ZED 点 Star](https://github.com/panjoel812/zju-english-dictation)
-
-登录 GitHub 后，点一下仓库右上角的 **Star** 就好，不用付费。你的这颗小星星，会让我知道：原来还有同学在用我做的小工具呀。谢谢你！(๑•̀ㅂ•́)و✧
-
-发现词条有误、页面哪里不好用，也欢迎 [提一个 Issue](https://github.com/panjoel812/zju-english-dictation/issues)。描述一下遇到的问题，我才更容易把它改好～ 💬
-
-## 💙 来源与致谢
-
-本项目由 **[RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner)** 改编而来，专门为**浙江大学大学英语 III、IV 的单词默写**整理。感谢原项目提供的打字练习、词库和学习记录基础；本仓库重点调整课程词库、答后中文核对流程与移动端适配。
-
-界面使用 [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass)，背景照片由 Eberhard Grossgasteiger 拍摄。[第三方许可](public/third-party-notices.txt)
-
-这是个人课程学习项目，并非浙江大学官方产品。代码沿用上游 **GPL-3.0** 许可证，见 [`LICENSE`](LICENSE)；课程词表、释义与第三方发音资源的权利归各自权利人所有。
-
-祝我们下次听到熟悉的单词时，都能从「我好像背过」变成「这个我会写！」🎧✍️🥳
+代码采用 [GPL-3.0](LICENSE) 许可。界面使用 [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass)，背景照片由 Eberhard Grossgasteiger 拍摄。课程资料及发音资源归各自权利人所有。详见[第三方许可](public/third-party-notices.txt)。

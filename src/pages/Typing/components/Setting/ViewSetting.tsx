@@ -1,6 +1,6 @@
-import clouds from '../../../../../pexels-eberhard-grossgasteiger-1287142.jpg'
 import { SettingRange, SettingSwitch } from './SettingRow'
 import styles from './index.module.css'
+import clouds from '@/assets/pexels-eberhard-grossgasteiger-1287142.jpg'
 import { GlassActionButton } from '@/components/liquid-glass'
 import { defaultFontSizeConfig } from '@/constants'
 import { fontSizeConfigAtom, isShowPrevAndNextWordAtom, isTextSelectableAtom, phoneticConfigAtom, studyBackgroundAtom } from '@/store'

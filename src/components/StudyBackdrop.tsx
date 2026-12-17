@@ -1,4 +1,4 @@
-import clouds from '../../pexels-eberhard-grossgasteiger-1287142.jpg'
+import clouds from '@/assets/pexels-eberhard-grossgasteiger-1287142.jpg'
 import { studyBackgroundAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 

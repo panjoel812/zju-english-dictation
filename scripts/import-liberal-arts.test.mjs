@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import test from 'node:test'
 
-const csvPath = new URL('../data/新文科大英全书词表-Unit1-8.csv', import.meta.url)
+const csvPath = new URL('./data/新文科大英全书词表-Unit1-8.csv', import.meta.url)
 
 test('parses the new liberal arts vocabulary into eight complete units', async () => {
   const rows = parseCsv(await readFile(csvPath, 'utf8'))

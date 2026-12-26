@@ -270,6 +270,7 @@ try {
     await page.addInitScript(() => {
       localStorage.setItem('zju-practice-guide-seen-v1', 'true')
       localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+      localStorage.setItem('zed-motion-hint-seen-v1', 'true')
       localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
       localStorage.setItem('currentDict-zju-english3', JSON.stringify('zju-ja-b1-unit-15'))
       localStorage.setItem('hideWordLength', 'false')

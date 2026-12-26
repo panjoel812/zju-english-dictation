@@ -1,9 +1,11 @@
 import styles from './index.module.css'
-import { GlassCounter } from '@/components/liquid-glass'
+import { GlassCounter, GlassSelect } from '@/components/liquid-glass'
 import { RangeSlider } from '@/components/liquid-glass/controls/RangeSlider'
 import { Switch } from '@/components/liquid-glass/controls/Switch'
 import { getGlassEngine } from '@/components/liquid-glass/engine'
-import { GlassSelect, type GlassSelectProps } from '@/components/liquid-glass/glass-select'
+import type { GlassSelectProps } from '@/components/liquid-glass/glass-select'
+import { motionOffAtom } from '@/store'
+import { useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
 
 export function SettingRow({ title, description, children }: { title: string; description?: string; children: ReactNode }) {
@@ -24,14 +26,17 @@ export function SettingSwitch({
   checked,
   onChange,
   disabled = false,
+  staticControl = false,
 }: {
   title: string
   description?: string
   checked: boolean
   onChange: (checked: boolean) => void
   disabled?: boolean
+  staticControl?: boolean
 }) {
-  if (!getGlassEngine()) {
+  const motionOff = useAtomValue(motionOffAtom)
+  if (staticControl || motionOff || !getGlassEngine()) {
     return (
       <SettingRow title={title} description={description}>
         <button
@@ -81,7 +86,8 @@ export function SettingRange({
   unit?: string
   disabled?: boolean
 }) {
-  if (!getGlassEngine()) {
+  const motionOff = useAtomValue(motionOffAtom)
+  if (motionOff || !getGlassEngine()) {
     return (
       <SettingRow title={title}>
         <input

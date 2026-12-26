@@ -8,7 +8,7 @@ import { GlassCard, GlassLens, overlayGlass } from '@/components/liquid-glass'
 import ViewSetting from '@/pages/Typing/components/Setting/ViewSetting'
 import { acknowledgeCurrentRelease, currentReleaseVersion, hasSeenCurrentRelease } from '@/resources/releases'
 import { randomConfigAtom } from '@/store'
-import { hasSeenPracticeGuide, shouldShowQuizIntro } from '@/utils/practiceGuide'
+import { hasSeenPracticeGuide, shouldShowMotionHint, shouldShowQuizIntro } from '@/utils/practiceGuide'
 import { Dialog, Tab, Transition } from '@headlessui/react'
 import classNames from 'classnames'
 import { useAtomValue } from 'jotai'
@@ -31,7 +31,9 @@ export default function Setting() {
   const random = useAtomValue(randomConfigAtom)
   const { state, dispatch } = useContext(TypingContext) ?? {}
   const [view, setView] = useState<'settings' | 'release' | null>(() =>
-    !state?.isTyping && !shouldShowQuizIntro() && hasSeenPracticeGuide() && !hasSeenCurrentRelease() ? 'release' : null,
+    !state?.isTyping && !shouldShowQuizIntro() && hasSeenPracticeGuide() && !shouldShowMotionHint() && !hasSeenCurrentRelease()
+      ? 'release'
+      : null,
   )
   const [fromSettings, setFromSettings] = useState(false)
   const [selectedTab, setSelectedTab] = useState(0)
@@ -71,6 +73,16 @@ export default function Setting() {
       dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
     }
   }
+
+  useEffect(() => {
+    const showDisplaySettings = () => {
+      setSelectedTab(tabs.findIndex((tab) => tab.Component === ViewSetting))
+      setFromSettings(false)
+      setView('settings')
+    }
+    window.addEventListener('zed-open-display-settings', showDisplaySettings)
+    return () => window.removeEventListener('zed-open-display-settings', showDisplaySettings)
+  }, [])
 
   useLayoutEffect(() => {
     if (!isOpen) return

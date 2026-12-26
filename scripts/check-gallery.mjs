@@ -23,6 +23,7 @@ async function check(name, run, { dictionary, width = 1440, startPath = '/galler
     await page.addInitScript((dictionary) => {
       localStorage.setItem('zju-practice-guide-seen-v1', 'true')
       localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+      localStorage.setItem('zed-motion-hint-seen-v1', 'true')
       localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
       if (dictionary) localStorage.setItem('currentDict-zju-english3', JSON.stringify(dictionary))
       localStorage.setItem('currentChapter', '1')

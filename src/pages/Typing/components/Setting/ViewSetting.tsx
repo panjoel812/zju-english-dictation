@@ -3,7 +3,14 @@ import styles from './index.module.css'
 import clouds from '@/assets/pexels-eberhard-grossgasteiger-1287142.jpg'
 import { GlassActionButton } from '@/components/liquid-glass'
 import { defaultFontSizeConfig } from '@/constants'
-import { fontSizeConfigAtom, isShowPrevAndNextWordAtom, isTextSelectableAtom, phoneticConfigAtom, studyBackgroundAtom } from '@/store'
+import {
+  fontSizeConfigAtom,
+  isShowPrevAndNextWordAtom,
+  isTextSelectableAtom,
+  phoneticConfigAtom,
+  reduceMotionAtom,
+  studyBackgroundAtom,
+} from '@/store'
 import { useAtom } from 'jotai'
 
 export default function ViewSetting() {
@@ -12,8 +19,16 @@ export default function ViewSetting() {
   const [phonetic, setPhonetic] = useAtom(phoneticConfigAtom)
   const [neighbors, setNeighbors] = useAtom(isShowPrevAndNextWordAtom)
   const [selectable, setSelectable] = useAtom(isTextSelectableAtom)
+  const [reduceMotion, setReduceMotion] = useAtom(reduceMotionAtom)
   return (
     <div className={styles.settingsContent}>
+      <SettingSwitch
+        title="关闭页面动效"
+        description="电脑或手机运行卡顿时可开启，减少卡片弹动和页面过渡。发音和练习记录不受影响。"
+        checked={reduceMotion}
+        onChange={setReduceMotion}
+        staticControl
+      />
       <fieldset className="border-b border-gray-100 pb-4 pt-3 dark:border-gray-700">
         <legend className="pt-3 text-[15px] font-medium">页面背景</legend>
         <div className="grid grid-cols-2 gap-3">

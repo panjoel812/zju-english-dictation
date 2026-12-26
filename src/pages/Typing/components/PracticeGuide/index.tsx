@@ -2,11 +2,21 @@ import { TypingContext, TypingStateActionType } from '../../store'
 import QuizIntro from './QuizIntro'
 import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import { acknowledgeCurrentRelease } from '@/resources/releases'
-import { acknowledgePracticeGuide, acknowledgeQuizIntro, hasSeenPracticeGuide, shouldShowQuizIntro } from '@/utils/practiceGuide'
+import { reduceMotionAtom } from '@/store'
+import {
+  acknowledgeMotionHint,
+  acknowledgePracticeGuide,
+  acknowledgeQuizIntro,
+  hasSeenPracticeGuide,
+  shouldShowMotionHint,
+  shouldShowQuizIntro,
+} from '@/utils/practiceGuide'
 import { Dialog } from '@headlessui/react'
+import { useSetAtom } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import IconHelp from '~icons/tabler/help'
+import IconSparkles from '~icons/tabler/sparkles'
 import IconX from '~icons/tabler/x'
 
 const steps = [
@@ -42,14 +52,17 @@ type Highlight = { top: number; left: number; width: number; height: number }
 export default function PracticeGuide({ ready }: { ready: boolean }) {
   const { state, dispatch } = useContext(TypingContext) ?? {}
   const [showQuiz, setShowQuiz] = useState(shouldShowQuizIntro)
+  const [motionPending, setMotionPending] = useState(shouldShowMotionHint)
+  const setReduceMotion = useSetAtom(reduceMotionAtom)
   const [step, setStep] = useState<number | null>(() => (hasSeenPracticeGuide() ? null : 0))
   const [highlight, setHighlight] = useState<Highlight | null>(null)
   const [position, setPosition] = useState({ top: 16, left: 16 })
   const panelRef = useRef<HTMLDivElement>(null)
   const titleRef = useRef<HTMLHeadingElement>(null)
-  const isOpen = ready && (showQuiz || step !== null)
+  const showMotionHint = motionPending && !showQuiz && step === null
+  const isOpen = ready && (showQuiz || step !== null || showMotionHint)
   const current = steps[step ?? 0]
-  const targetName = showQuiz ? 'quiz' : current.target
+  const targetName = showQuiz ? 'quiz' : showMotionHint ? 'settings' : current.target
 
   function closeQuizIntro() {
     acknowledgeQuizIntro()
@@ -57,10 +70,20 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
   }
 
   function finish() {
+    if (showMotionHint) {
+      acknowledgeMotionHint()
+      setMotionPending(false)
+      return
+    }
     if (showQuiz) closeQuizIntro()
     acknowledgePracticeGuide()
     acknowledgeCurrentRelease()
     setStep(null)
+  }
+
+  function openMotionSettings() {
+    finish()
+    window.dispatchEvent(new Event('zed-open-display-settings'))
   }
 
   useEffect(() => {
@@ -197,6 +220,52 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
           <GlassCard {...overlayGlass} live className="study-card">
             {showQuiz ? (
               <QuizIntro titleRef={titleRef} dismiss={finish} continueGuide={step === null ? undefined : closeQuizIntro} />
+            ) : showMotionHint ? (
+              <div className="study-guide-body max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-[inherit] p-5 sm:p-6">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <p className="study-accent flex items-center gap-2 text-sm font-semibold">
+                    <IconSparkles aria-hidden="true" className="h-4 w-4" />
+                    显示设置
+                  </p>
+                  <button
+                    type="button"
+                    aria-label="关闭动效提示"
+                    onClick={finish}
+                    className="study-quiet grid h-9 w-9 place-items-center rounded-lg hover:bg-black/5 dark:hover:bg-white/10"
+                  >
+                    <IconX className="h-5 w-5" aria-hidden="true" />
+                  </button>
+                </div>
+                <Dialog.Title ref={titleRef} tabIndex={-1} className="text-xl font-semibold outline-none">
+                  页面有点卡？
+                </Dialog.Title>
+                <Dialog.Description className="study-quiet mt-2 text-sm leading-6">
+                  如果电脑或手机在切换单词时卡顿，可以关闭页面动效。发音和练习记录不受影响。随时可在「设置 →{' '}
+                  <button type="button" className="study-accent font-medium underline underline-offset-2" onClick={openMotionSettings}>
+                    显示设置
+                  </button>
+                  」里改回来。
+                </Dialog.Description>
+                <div className="mt-5 flex justify-end gap-2">
+                  <button
+                    type="button"
+                    onClick={finish}
+                    className="rounded-full bg-black/5 px-4 py-2.5 text-sm font-medium hover:bg-black/10 dark:bg-white/10 dark:hover:bg-white/20"
+                  >
+                    保留动效
+                  </button>
+                  <button
+                    type="button"
+                    className="rounded-full bg-[#1353ce] px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"
+                    onClick={() => {
+                      setReduceMotion(true)
+                      finish()
+                    }}
+                  >
+                    关闭动效
+                  </button>
+                </div>
+              </div>
             ) : (
               <div className="study-guide-body max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-[inherit] p-5">
                 <div className="mb-3 flex items-center justify-between gap-3">

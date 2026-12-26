@@ -85,6 +85,27 @@ export const phoneticConfigAtom = atomForConfig('phoneticConfig', {
 
 export const studyBackgroundAtom = atomWithStorage<'gray' | 'clouds'>('zed-study-background', 'gray')
 
+// Read the saved choice before the first glass layer mounts. This version of
+// atomWithStorage otherwise waits until after the initial render.
+const motionKey = 'zed-reduce-motion'
+function initialMotionSetting() {
+  try {
+    return localStorage.getItem(motionKey) === 'true'
+  } catch {
+    return false
+  }
+}
+export const reduceMotionAtom = atomWithStorage(motionKey, initialMotionSetting())
+const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
+const systemReducedMotionAtom = atom(motionQuery.matches)
+systemReducedMotionAtom.onMount = (set) => {
+  const sync = () => set(motionQuery.matches)
+  sync()
+  motionQuery.addEventListener('change', sync)
+  return () => motionQuery.removeEventListener('change', sync)
+}
+export const motionOffAtom = atom((get) => get(reduceMotionAtom) || get(systemReducedMotionAtom))
+
 export const isOpenDarkModeAtom = atomWithStorage('isOpenDarkModeAtom', window.matchMedia('(prefers-color-scheme: dark)').matches)
 
 export const isShowSkipAtom = atom(false)

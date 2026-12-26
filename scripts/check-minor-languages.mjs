@@ -25,6 +25,7 @@ async function check(name, run, { width = 1440, dictionary, words } = {}) {
       if (!sessionStorage.getItem('minor-language-seeded')) {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
         localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('zed-motion-hint-seen-v1', 'true')
         localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
         // Small-language input must work even for returning users who chose per-letter English input.
         localStorage.setItem('wholeWordMode', dictionary?.startsWith('zju-english-') ? 'true' : 'false')

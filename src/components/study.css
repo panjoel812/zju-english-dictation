@@ -13,6 +13,17 @@
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 }
+html.zed-motion-off,
+html.zed-motion-off *,
+html.zed-motion-off *::before,
+html.zed-motion-off *::after {
+  animation-delay: 0s !important;
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-delay: 0s !important;
+  transition-duration: 0.01ms !important;
+}
 .study {
   position: relative;
   isolation: isolate;

@@ -39,6 +39,7 @@ async function check(name, fn, { width = 1440, height = 1000, fresh = false, sto
         if (sessionStorage.getItem('guide-test-seeded')) return
         if (!fresh) {
           localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+          localStorage.setItem('zed-motion-hint-seen-v1', 'true')
           localStorage.setItem(guideKey, 'true')
           localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
         }
@@ -183,6 +184,9 @@ try {
           }
           await dialog.getByRole('button', { name: index === targets.length - 1 ? '完成介绍' : '下一步', exact: true }).click()
         }
+        await expect(dialog.getByRole('heading')).toHaveText('页面有点卡？')
+        await expect(page.getByRole('dialog')).toHaveCount(1)
+        await dialog.getByRole('button', { name: '保留动效' }).click()
         await expect(dialog).toHaveCount(0)
         assert.equal(await page.evaluate((key) => localStorage.getItem(key), guideKey), 'true')
         await page.reload()
@@ -227,10 +231,58 @@ try {
   }
 
   await check(
+    'motion tip lets a returning visitor switch off effects once and restore them without losing input',
+    async (page) => {
+      const dialog = page.getByRole('dialog', { name: '页面有点卡？' })
+      await expect(dialog).toBeVisible()
+      await dialog.getByRole('button', { name: '关闭动效', exact: true }).click()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await page.reload()
+      const input = page.getByRole('textbox', { name: '英文默写输入' })
+      await input.fill('entr')
+      await page.getByRole('button', { name: '打开设置对话框' }).click()
+      await page.getByRole('tab', { name: '显示设置' }).click()
+      const toggle = page.getByRole('switch', { name: '关闭页面动效' })
+      await expect(toggle).toBeChecked()
+      await toggle.click()
+      await expect(toggle).not.toBeChecked()
+      await page.keyboard.press('Escape')
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await expect(input).toHaveValue('entr')
+      await page.reload()
+      await page.getByRole('button', { name: '打开设置对话框' }).click()
+      await page.getByRole('tab', { name: '显示设置' }).click()
+      await expect(toggle).not.toBeChecked()
+    },
+    { storage: { 'zed-motion-hint-seen-v1': false } },
+  )
+
+  await check(
+    'motion tip on mobile opens display settings without stacking release notes',
+    async (page) => {
+      await expect(page.getByRole('dialog', { name: '页面有点卡？' })).toBeVisible()
+      await expect(page.getByRole('dialog')).toHaveCount(1)
+      await guide(page).getByRole('button', { name: '显示设置' }).click()
+      const toggle = page.getByRole('switch', { name: '关闭页面动效' })
+      await expect(toggle).toBeVisible()
+      await expect(toggle).not.toBeChecked()
+      await toggle.click()
+      await expect(toggle).toBeChecked()
+      await page.reload()
+      await expect(page.getByRole('dialog', { name: /更新说明/ })).toBeVisible()
+      await expect(page.getByRole('dialog')).toHaveCount(1)
+    },
+    { width: 320, height: 640, storage: { 'zed-motion-hint-seen-v1': false, lastSeenRelease: '0.4.0' } },
+  )
+
+  await check(
     'skip persists; manual help pauses practice and preserves input',
     async (page, context) => {
       await guide(page).getByRole('button', { name: '功能介绍', exact: true }).click()
       await guide(page).getByRole('button', { name: '跳过介绍', exact: true }).click()
+      await expect(guide(page).getByRole('heading')).toHaveText('页面有点卡？')
+      await page.keyboard.press('Escape')
+      await expect(guide(page)).toHaveCount(0)
       await page.reload()
       await expect(page.getByRole('dialog')).toHaveCount(0)
       const input = page.getByRole('textbox', { name: '英文默写输入' })

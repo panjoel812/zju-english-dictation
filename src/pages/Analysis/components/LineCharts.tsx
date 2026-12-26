@@ -1,11 +1,11 @@
 import purple from './purple.json'
 import useWindowSize from '@/hooks/useWindowSize'
-import { isOpenDarkModeAtom } from '@/store'
+import { isOpenDarkModeAtom, motionOffAtom } from '@/store'
 import { LineChart } from 'echarts/charts'
 import { GridComponent, TitleComponent, TooltipComponent } from 'echarts/components'
 import * as echarts from 'echarts/core'
 import { CanvasRenderer } from 'echarts/renderers'
-import { useAtom } from 'jotai'
+import { useAtomValue } from 'jotai'
 import type { FC } from 'react'
 import { useEffect, useRef } from 'react'
 
@@ -20,7 +20,8 @@ interface LineChartsProps {
 }
 
 const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
-  const [isOpenDarkMode] = useAtom(isOpenDarkModeAtom)
+  const isOpenDarkMode = useAtomValue(isOpenDarkModeAtom)
+  const motionOff = useAtomValue(motionOffAtom)
 
   const chartRef = useRef<HTMLDivElement>(null)
 
@@ -35,6 +36,7 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
     chart = echarts.init(chartRef.current, isOpenDarkMode ? 'purple' : 'light')
 
     const option = {
+      animation: !motionOff,
       tooltip: { trigger: 'axis' },
       grid: {
         left: '10%',
@@ -68,7 +70,7 @@ const LineCharts: FC<LineChartsProps> = ({ data, title, suffix, name }) => {
     }
 
     chart.setOption(option)
-  }, [data, title, suffix, name, isOpenDarkMode])
+  }, [data, title, suffix, name, isOpenDarkMode, motionOff])
 
   useEffect(() => {
     if (!chartRef.current) return

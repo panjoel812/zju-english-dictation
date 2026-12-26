@@ -1,12 +1,15 @@
 import { CONFETTI_DEFAULTS } from '@/constants'
+import { motionOffAtom } from '@/store'
 import confetti from 'canvas-confetti'
+import { useAtomValue } from 'jotai'
 import { useEffect } from 'react'
 
 export function useConfetti(state: boolean) {
+  const reduceMotion = useAtomValue(motionOffAtom)
   useEffect(() => {
     let leftConfettiTimer: number | undefined
     let rightConfettiTimer: number | undefined
-    if (state) {
+    if (state && !reduceMotion) {
       leftConfettiTimer = window.setTimeout(() => {
         confetti({
           ...CONFETTI_DEFAULTS,
@@ -30,5 +33,5 @@ export function useConfetti(state: boolean) {
       window.clearTimeout(leftConfettiTimer)
       window.clearTimeout(rightConfettiTimer)
     }
-  }, [state])
+  }, [state, reduceMotion])
 }

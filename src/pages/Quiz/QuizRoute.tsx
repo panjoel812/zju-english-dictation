@@ -1,6 +1,8 @@
 import type QuizPage from './index'
 import { GlassButton } from '@/components/liquid-glass'
 import { sweepFrom, sweepPage } from '@/components/liquid-glass/glass-sweep'
+import { motionOffAtom } from '@/store'
+import { useAtomValue } from 'jotai'
 import type { MouseEvent } from 'react'
 import { lazy } from 'react'
 import { flushSync } from 'react-dom'
@@ -26,9 +28,11 @@ export default function QuizRoute() {
 
 export function QuizLink({ onEnter }: { onEnter?: () => void }) {
   const navigate = useNavigate()
+  const motionOff = useAtomValue(motionOffAtom)
   function openQuiz(event: MouseEvent<HTMLAnchorElement>) {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
     onEnter?.()
+    if (motionOff) return
     // Capture the destination inside the wave, before the browser takes its snapshot.
     const started = sweepPage({
       ...sweepFrom(event.currentTarget, 'center'),

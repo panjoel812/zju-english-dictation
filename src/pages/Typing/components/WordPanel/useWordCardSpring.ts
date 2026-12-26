@@ -1,17 +1,19 @@
 import { stepSpring } from '@/components/liquid-glass/engine'
+import { motionOffAtom } from '@/store'
+import { useAtomValue } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 
 // Measure the unscaled content, and let only the glass and the layout around it flex.
 export function useWordCardSpring(index: number) {
+  const reduceMotion = useAtomValue(motionOffAtom)
   const content = useRef<HTMLDivElement>(null)
   const nudge = useRef<() => void>(undefined)
 
   useLayoutEffect(() => {
     const inner = content.current
     const card = inner?.parentElement
-    if (!inner || !card) return
+    if (reduceMotion || !inner || !card) return
 
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
     const height = () => inner.offsetHeight + card.offsetHeight - card.clientHeight
     const spring = { x: height(), v: 0 }
     let target = spring.x
@@ -29,7 +31,7 @@ export function useWordCardSpring(index: number) {
 
     const resize = (newWord: boolean) => {
       const next = height()
-      if (reduced.matches || width !== inner.offsetWidth) {
+      if (width !== inner.offsetWidth) {
         cancelAnimationFrame(frame)
         frame = 0
         width = inner.offsetWidth
@@ -58,7 +60,7 @@ export function useWordCardSpring(index: number) {
       card.style.height = ''
       nudge.current = undefined
     }
-  }, [])
+  }, [reduceMotion])
 
   const previousIndex = useRef(index)
   useLayoutEffect(() => {

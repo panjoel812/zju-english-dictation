@@ -1,5 +1,6 @@
 export const practiceGuideStorageKey = 'zju-practice-guide-seen-v1'
 const quizIntroKey = 'zju-quiz-intro-seen-v1'
+const motionHintKey = 'zed-motion-hint-seen-v1'
 const seenInThisPage = new Set<string>()
 
 function hasSeen(key: string) {
@@ -29,3 +30,5 @@ export const hasSeenPracticeGuide = () => hasSeen(practiceGuideStorageKey)
 export const acknowledgePracticeGuide = () => acknowledge(practiceGuideStorageKey)
 export const shouldShowQuizIntro = () => !hasSeen(quizIntroKey)
 export const acknowledgeQuizIntro = () => acknowledge(quizIntroKey)
+export const shouldShowMotionHint = () => !hasSeen(motionHintKey)
+export const acknowledgeMotionHint = () => acknowledge(motionHintKey)

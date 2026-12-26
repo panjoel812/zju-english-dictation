@@ -23,6 +23,7 @@ async function capture(name, path, { mobile = false, dark = false, clouds = fals
       ({ version, clouds }) => {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
         localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('zed-motion-hint-seen-v1', 'true')
         localStorage.setItem('lastSeenRelease', JSON.stringify(version))
         localStorage.setItem('zed-study-background', JSON.stringify(clouds ? 'clouds' : 'gray'))
       },

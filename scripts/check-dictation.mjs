@@ -31,6 +31,7 @@ async function openPage(viewport = { width: 390, height: 844 }, mobile = true, s
   await page.addInitScript((storage) => {
     localStorage.setItem('zju-practice-guide-seen-v1', 'true')
     localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+    localStorage.setItem('zed-motion-hint-seen-v1', 'true')
     localStorage.setItem('lastSeenRelease', JSON.stringify('0.5.0'))
     localStorage.setItem('wholeWordMode', 'false')
     document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'

@@ -22,6 +22,7 @@ async function check(name, run, { width = 1440, height = 900, theme = 'light', t
       ({ type, theme }) => {
         localStorage.setItem('zju-practice-guide-seen-v1', 'true')
         localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+        localStorage.setItem('zed-motion-hint-seen-v1', 'true')
         localStorage.setItem('lastSeenRelease', '"0.5.0"')
         localStorage.setItem('currentDict-zju-english3', '"zju-english-3-unit-5-reading-1"')
         localStorage.setItem('currentChapter', '0')

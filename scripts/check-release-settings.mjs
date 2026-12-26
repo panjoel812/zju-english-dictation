@@ -27,6 +27,7 @@ async function check(name, fn, { width = 1440, height = 1000, seen = '0.5.0', bl
         if (!sessionStorage.getItem('release-test-seeded')) {
           localStorage.setItem('zju-practice-guide-seen-v1', 'true')
           localStorage.setItem('zju-quiz-intro-seen-v1', 'true')
+          localStorage.setItem('zed-motion-hint-seen-v1', 'true')
           document.cookie = 'zju-translation-visible=false; Path=/; SameSite=Lax'
           localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: false }))
           localStorage.setItem('hideWordLength', 'false')

@@ -1,5 +1,5 @@
 import Tooltip from '@/components/Tooltip'
-import { GlassSelect } from '@/components/liquid-glass/glass-select'
+import { GlassSelect } from '@/components/liquid-glass'
 import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import range from '@/utils/range'
 import { useAtom, useAtomValue } from 'jotai'

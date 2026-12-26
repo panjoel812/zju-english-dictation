@@ -1,13 +1,13 @@
 import Keyboard from './keyboard'
 import purple from './purple.json'
 import useWindowSize from '@/hooks/useWindowSize'
-import { isOpenDarkModeAtom } from '@/store'
+import { isOpenDarkModeAtom, motionOffAtom } from '@/store'
 import { BarChart, MapChart } from 'echarts/charts'
 import { GeoComponent, ToolboxComponent, TooltipComponent, VisualMapComponent } from 'echarts/components'
 import * as echarts from 'echarts/core'
 import { UniversalTransition } from 'echarts/features'
 import { CanvasRenderer } from 'echarts/renderers'
-import { useAtom } from 'jotai'
+import { useAtomValue } from 'jotai'
 import type { FC } from 'react'
 import { useEffect, useRef } from 'react'
 
@@ -53,7 +53,8 @@ interface KeyboardWithBarChartsProps {
 }
 
 const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, suffix, name }) => {
-  const [isOpenDarkMode] = useAtom(isOpenDarkModeAtom)
+  const isOpenDarkMode = useAtomValue(isOpenDarkModeAtom)
+  const motionOff = useAtomValue(motionOffAtom)
 
   const chartRef = useRef<HTMLDivElement>(null)
 
@@ -75,6 +76,7 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
     chart = echarts.init(chartRef.current, isOpenDarkMode ? 'purple' : 'light')
 
     const mapOption = {
+      animation: !motionOff,
       tooltip: {
         trigger: 'item',
         showDelay: 0,
@@ -122,6 +124,7 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
     }
 
     const barOption = {
+      animation: !motionOff,
       tooltip: { trigger: 'axis' },
       toolbox: {
         feature: {
@@ -162,7 +165,7 @@ const KeyboardWithBarCharts: FC<KeyboardWithBarChartsProps> = ({ data, title, su
     }
 
     chart.setOption(mapOption)
-  }, [data, title, suffix, name, isOpenDarkMode])
+  }, [data, title, suffix, name, isOpenDarkMode, motionOff])
 
   useEffect(() => {
     if (!chartRef.current) return

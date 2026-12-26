@@ -3,7 +3,7 @@ import type { QuizMode } from './questions'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import ThemeToggle from '@/components/ThemeToggle'
-import { GlassCard, GlassLayer } from '@/components/liquid-glass'
+import { GlassCard } from '@/components/liquid-glass'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import IconCircleCheck from '~icons/tabler/circle-check'
@@ -16,8 +16,7 @@ export function QuizLayout({ children, mode }: { children: ReactNode; mode?: Qui
     <Layout study>
       <Header
         actions={
-          <Link data-glass-host="" to={mode ? '/quiz' : '/'} className="study-button study-primary">
-            <GlassLayer material="tinted" />
+          <Link to={mode ? '/quiz' : '/'} className="study-button study-primary">
             {mode ? '返回小测' : '返回默写'}
           </Link>
         }
@@ -46,7 +45,7 @@ export function QuizResults({
   children: ReactNode
 }) {
   return (
-    <GlassCard live className="study-card p-5 sm:p-8">
+    <GlassCard className="study-card p-5 sm:p-8">
       <div className="flex flex-wrap items-center gap-4">
         <span className="grid h-14 w-14 place-items-center rounded-2xl bg-emerald-50 text-3xl text-emerald-600 dark:bg-emerald-900/50 dark:text-emerald-300">
           <IconCircleCheck aria-hidden="true" />
@@ -65,13 +64,13 @@ export function QuizResults({
         <div className="mt-8 space-y-3">
           <h3 className="pb-1 font-semibold">错题回顾</h3>
           {mistakes.map(({ sentence, answer, response, meaning }) => (
-            <GlassCard live key={sentence} className="study-card space-y-2 p-4 sm:px-5">
+            <div key={sentence} className="study-inset space-y-2 p-4 sm:px-5">
               <p className="text-xl leading-relaxed">{sentence}</p>
               <p className="break-words text-base leading-7 text-gray-500 dark:text-gray-300">
                 你的答案：<span className="text-rose-600 dark:text-rose-300">{response}</span> · 正确答案：
                 <strong className="font-semibold text-emerald-700 dark:text-emerald-300">{answer}</strong>（{meaning}）
               </p>
-            </GlassCard>
+            </div>
           ))}
         </div>
       )}

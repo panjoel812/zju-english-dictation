@@ -119,7 +119,7 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
                 leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
               >
                 <Dialog.Panel className="study-overlay relative transform text-left transition-all">
-                  <GlassCard {...overlayGlass} live className="study-card">
+                  <GlassCard {...overlayGlass} className="study-card">
                     <div className="flex flex-col items-center justify-center pb-10 pl-20 pr-14 pt-20">
                       <button className="absolute right-7 top-5" type="button" onClick={handleClose} title="关闭对话框">
                         <IconXMark className="h-6 w-6 text-gray-400" />

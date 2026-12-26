@@ -94,7 +94,7 @@ export function QuestionPanel({ label, retesting, current, mode, index, total, o
 
   return (
     <div className="mx-auto w-full">
-      <GlassCard live className="study-card study-question">
+      <GlassCard className="study-card study-question">
         <div className="flex items-center justify-between gap-2 text-base font-medium sm:text-lg">
           <span className="study-accent">{label}</span>
           <span className="study-quiet shrink-0 tabular-nums">
@@ -160,7 +160,7 @@ export function QuestionPanel({ label, retesting, current, mode, index, total, o
                 const wrong = submitted && selected && !correct
                 const appearance = optionStyles[right ? 'right' : wrong ? 'wrong' : selected ? 'selected' : 'idle']
                 return (
-                  <GlassCard live key={option} className="study-card min-w-0">
+                  <div key={option} className="study-inset min-w-0">
                     <label
                       className={`relative flex min-h-[54px] items-center gap-3 py-2 pl-2.5 pr-4 font-mono text-xl transition-colors motion-reduce:transition-none sm:min-h-[60px] sm:gap-4 sm:pl-3 sm:text-[22px] ${
                         appearance.row
@@ -190,7 +190,7 @@ export function QuestionPanel({ label, retesting, current, mode, index, total, o
                         <span className="ml-auto h-3 w-3 shrink-0 rounded-full border-[3px] border-white bg-indigo-600 ring-2 ring-indigo-500 dark:border-gray-800" />
                       )}
                     </label>
-                  </GlassCard>
+                  </div>
                 )
               })}
             </fieldset>

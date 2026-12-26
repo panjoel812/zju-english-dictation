@@ -32,7 +32,7 @@ export default function WordPanel() {
   const [isAnswerTranslationVisible, setIsAnswerTranslationVisible] = useState(false)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
-  const cardContent = useWordCardSpring(state.chapterData.index)
+  const cardContent = useWordCardSpring()
   const currentWord = state.chapterData.words[state.chapterData.index]
   const nextWord = state.chapterData.words[state.chapterData.index + 1] as Word | undefined
 
@@ -166,7 +166,7 @@ export default function WordPanel() {
   }, [isAnswerTranslationVisible, isShowTranslation, state.isTransVisible])
 
   return (
-    <GlassCard live className="study-card flex w-full flex-col justify-center">
+    <GlassCard className="study-card flex w-full flex-col justify-center">
       <div ref={cardContent} className="flex w-full shrink-0 flex-col items-center">
         <div
           data-glass-skip=""

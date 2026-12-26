@@ -27,7 +27,6 @@ export default function ViewSetting() {
         description="电脑或手机运行卡顿时可开启，减少卡片弹动和页面过渡。发音和练习记录不受影响。"
         checked={reduceMotion}
         onChange={setReduceMotion}
-        staticControl
       />
       <fieldset className="border-b border-gray-100 pb-4 pt-3 dark:border-gray-700">
         <legend className="pt-3 text-[15px] font-medium">页面背景</legend>

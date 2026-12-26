@@ -1,11 +1,6 @@
 import styles from './index.module.css'
-import { GlassCounter, GlassSelect } from '@/components/liquid-glass'
-import { RangeSlider } from '@/components/liquid-glass/controls/RangeSlider'
-import { Switch } from '@/components/liquid-glass/controls/Switch'
-import { getGlassEngine } from '@/components/liquid-glass/engine'
+import { GlassSelect } from '@/components/liquid-glass'
 import type { GlassSelectProps } from '@/components/liquid-glass/glass-select'
-import { motionOffAtom } from '@/store'
-import { useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
 
 export function SettingRow({ title, description, children }: { title: string; description?: string; children: ReactNode }) {
@@ -26,40 +21,27 @@ export function SettingSwitch({
   checked,
   onChange,
   disabled = false,
-  staticControl = false,
 }: {
   title: string
   description?: string
   checked: boolean
   onChange: (checked: boolean) => void
   disabled?: boolean
-  staticControl?: boolean
 }) {
-  const motionOff = useAtomValue(motionOffAtom)
-  if (staticControl || motionOff || !getGlassEngine()) {
-    return (
-      <SettingRow title={title} description={description}>
-        <button
-          type="button"
-          role="switch"
-          aria-label={title}
-          aria-checked={checked}
-          disabled={disabled}
-          onClick={() => onChange(!checked)}
-          className="flex h-7 w-14 items-center rounded-full bg-neutral-400 p-1 disabled:opacity-50 aria-checked:justify-end aria-checked:bg-blue-600"
-        >
-          <span className="h-5 w-5 rounded-full bg-white shadow-sm" />
-        </button>
-      </SettingRow>
-    )
-  }
   return (
-    <div className={styles.row}>
-      <div className="study-switch min-w-0 flex-1">
-        <Switch labelSide="left" label={title} checked={checked} onChange={onChange} disabled={disabled} color="#155bd5" />
-        {description && <p className={styles.rowDescription}>{description}</p>}
-      </div>
-    </div>
+    <SettingRow title={title} description={description}>
+      <button
+        type="button"
+        role="switch"
+        aria-label={title}
+        aria-checked={checked}
+        disabled={disabled}
+        onClick={() => onChange(!checked)}
+        className="group flex h-7 w-12 items-center rounded-full bg-neutral-400 p-1 transition-colors duration-150 disabled:opacity-50 aria-checked:bg-blue-600"
+      >
+        <span className="h-5 w-5 rounded-full bg-white shadow-sm transition-transform duration-150 group-aria-checked:translate-x-5" />
+      </button>
+    </SettingRow>
   )
 }
 
@@ -86,47 +68,23 @@ export function SettingRange({
   unit?: string
   disabled?: boolean
 }) {
-  const motionOff = useAtomValue(motionOffAtom)
-  if (motionOff || !getGlassEngine()) {
-    return (
-      <SettingRow title={title}>
-        <input
-          type="range"
-          aria-label={title}
-          value={value}
-          min={min}
-          max={max}
-          step={step}
-          disabled={disabled}
-          className="min-w-0 flex-1 accent-blue-600"
-          onChange={(event) => onChange(event.currentTarget.valueAsNumber)}
-        />
-        <span className="text-sm tabular-nums">
-          {value}
-          {unit}
-        </span>
-      </SettingRow>
-    )
-  }
   return (
-    <div className={styles.row}>
-      <fieldset disabled={disabled} inert={disabled} className="study-slider min-w-0 flex-1 disabled:opacity-50">
-        <RangeSlider
-          label={title}
-          value={value}
-          onChange={onChange}
-          min={min}
-          max={max}
-          step={step}
-          showValue={false}
-          size="sm"
-          color="#155bd5"
-        />
-      </fieldset>
-      <span className="study-quiet w-14 text-right text-sm tabular-nums">
-        <GlassCounter value={value} format={{ maximumFractionDigits: 2 }} follow />
+    <SettingRow title={title}>
+      <input
+        type="range"
+        aria-label={title}
+        value={value}
+        min={min}
+        max={max}
+        step={step}
+        disabled={disabled}
+        className="h-7 min-w-0 flex-1 cursor-pointer accent-blue-600 disabled:cursor-default"
+        onChange={(event) => onChange(event.currentTarget.valueAsNumber)}
+      />
+      <span className="study-quiet min-w-[3rem] text-right text-sm tabular-nums">
+        {value}
         {unit}
       </span>
-    </div>
+    </SettingRow>
   )
 }

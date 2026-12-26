@@ -38,7 +38,7 @@ export default function Drawer(props: DrawerProps) {
           leaveFrom="opacity-100"
           leaveTo="opacity-0"
         >
-          <div className="fixed inset-0 bg-slate-900/20 backdrop-blur-sm dark:bg-slate-950/40" aria-hidden="true" />
+          <div className="fixed inset-0 bg-slate-900/30 dark:bg-slate-950/50" aria-hidden="true" />
         </Transition.Child>
 
         <div className="fixed inset-0 h-full w-full">

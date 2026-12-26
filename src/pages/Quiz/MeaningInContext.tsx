@@ -117,7 +117,7 @@ function GroupPractice({
 
   if (!round.length)
     return (
-      <GlassCard live className="study-card space-y-6 p-6 text-center sm:p-8">
+      <GlassCard className="study-card space-y-6 p-6 text-center sm:p-8">
         <p className="text-xl font-semibold">当前范围的题目已全部完成</p>
         <p className="study-quiet">重新测试会从当前范围随机抽取 {Math.min(10, group.length)} 题。</p>
         <div className="study-quiz-actions flex flex-wrap justify-center gap-2 sm:gap-3">{actions}</div>
@@ -221,7 +221,7 @@ export default function PracticePage({ mode }: { mode: QuizMode }) {
               const finished = done === items.length
               const inProgress = done > 0 && !finished
               return (
-                <GlassCard live key={index} className="study-card min-w-0">
+                <div key={index} className="study-surface min-w-0">
                   <Link
                     to={`?unit=${selected.unit}&group=${index + 1}`}
                     className="study-tile block h-full rounded-[inherit] px-3 py-4 sm:p-5"
@@ -269,7 +269,7 @@ export default function PracticePage({ mode }: { mode: QuizMode }) {
                         : `${items.length} 题`}
                     </span>
                   </Link>
-                </GlassCard>
+                </div>
               )
             })}
           </div>

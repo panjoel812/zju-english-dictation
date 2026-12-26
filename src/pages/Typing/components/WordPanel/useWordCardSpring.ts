@@ -4,10 +4,9 @@ import { useAtomValue } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 
 // Measure the unscaled content, and let only the glass and the layout around it flex.
-export function useWordCardSpring(index: number) {
+export function useWordCardSpring() {
   const reduceMotion = useAtomValue(motionOffAtom)
   const content = useRef<HTMLDivElement>(null)
-  const nudge = useRef<() => void>(undefined)
 
   useLayoutEffect(() => {
     const inner = content.current
@@ -29,7 +28,7 @@ export function useWordCardSpring(index: number) {
       frame = moving ? requestAnimationFrame(tick) : 0
     }
 
-    const resize = (newWord: boolean) => {
+    const resize = () => {
       const next = height()
       if (width !== inner.offsetWidth) {
         cancelAnimationFrame(frame)
@@ -40,32 +39,24 @@ export function useWordCardSpring(index: number) {
         card.style.height = ''
         return
       }
-      if (!newWord && next === target) return
+      if (next === target) return
       target = next
       // Keep even a long translation inside the card while the spring catches up.
       spring.x = Math.max(target - 56, spring.x)
-      if (newWord && Math.abs(target - spring.x) < 8) spring.v = -460
       if (!frame) {
         previous = performance.now()
         tick(previous)
       }
     }
 
-    const observer = new ResizeObserver(() => resize(false))
+    const observer = new ResizeObserver(resize)
     observer.observe(inner)
-    nudge.current = () => resize(true)
     return () => {
       observer.disconnect()
       cancelAnimationFrame(frame)
       card.style.height = ''
-      nudge.current = undefined
     }
   }, [reduceMotion])
 
-  const previousIndex = useRef(index)
-  useLayoutEffect(() => {
-    if (index !== previousIndex.current) nudge.current?.()
-    previousIndex.current = index
-  }, [index])
   return content
 }

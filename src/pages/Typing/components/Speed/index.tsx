@@ -1,6 +1,5 @@
 import { TypingContext } from '../../store'
 import InfoBox from './InfoBox'
-import { GlassCard } from '@/components/liquid-glass'
 import { useContext } from 'react'
 
 export default function Speed() {
@@ -13,12 +12,12 @@ export default function Speed() {
   const inputNumber = state.chapterData.correctCount + state.chapterData.wrongCount
 
   return (
-    <GlassCard live className="study-card study-stats" role="group" aria-label="本次练习统计">
+    <div className="study-surface study-stats" role="group" aria-label="本次练习统计">
       <InfoBox info={`${minutesString}:${secondsString}`} description="时间" />
       <InfoBox info={inputNumber} description="输入数" />
       <InfoBox info={state.timerData.wpm} description="WPM" />
       <InfoBox info={state.chapterData.correctCount} description="正确数" />
       <InfoBox info={state.timerData.accuracy} description="正确率" />
-    </GlassCard>
+    </div>
   )
 }

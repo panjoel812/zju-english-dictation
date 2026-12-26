@@ -7,7 +7,6 @@ import RowDetail from './RowDetail'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
 import Layout from '@/components/Layout'
-import { GlassCard } from '@/components/liquid-glass'
 import { db, useDeleteWordRecord } from '@/utils/db'
 import type { WordRecord } from '@/utils/db/record'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
@@ -113,7 +112,7 @@ export function ErrorBook() {
         </div>
 
         <div className="flex w-full flex-1 select-text items-start justify-center overflow-hidden">
-          <GlassCard live className="study-card absolute inset-x-3 bottom-16 top-16 mx-auto flex max-w-6xl flex-col sm:inset-x-8">
+          <div className="study-surface absolute inset-x-3 bottom-16 top-16 mx-auto flex max-w-6xl flex-col sm:inset-x-8">
             <div className="study-error-grid relative z-10 border-b border-gray-400/20 py-3 font-semibold">
               <span>单词</span>
               <span className="hidden md:block">释义</span>
@@ -135,7 +134,7 @@ export function ErrorBook() {
               </ScrollArea.Viewport>
               <ScrollArea.Scrollbar className="flex touch-none select-none bg-transparent" orientation="vertical"></ScrollArea.Scrollbar>
             </ScrollArea.Root>
-          </GlassCard>
+          </div>
         </div>
         <Pagination className="pt-3" page={currentPage} setPage={setPage} totalPages={totalPages} />
       </div>

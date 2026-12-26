@@ -1,8 +1,6 @@
 import StudySegment from './StudySegment'
-import { GlassBadge as Badge, type GlassBadgeProps } from './liquid-glass/glass-badge'
 import { GlassButton as Button, type GlassButtonProps } from './liquid-glass/glass-button'
 import { GlassCounter as Counter, type GlassCounterProps } from './liquid-glass/glass-counter'
-import { type GlassLayerProps, GlassLayer as Layer } from './liquid-glass/glass-layer'
 import { type GlassLensProps, GlassLens as Lens } from './liquid-glass/glass-lens'
 import { type GlassSelectProps, GlassSelect as Select } from './liquid-glass/glass-select'
 import { type GlassTabsProps, GlassTabs as Tabs } from './liquid-glass/glass-tabs'
@@ -13,11 +11,6 @@ import { useAtomValue } from 'jotai'
 import { Children, type ReactElement, type ReactNode, cloneElement } from 'react'
 
 // CSS alone cannot stop the glass engine, animated counters or moving tab lenses.
-export function GlassLayer(props: GlassLayerProps) {
-  const motionOff = useAtomValue(motionOffAtom)
-  return <Layer {...props} disabled={motionOff || props.disabled} />
-}
-
 export function GlassLens(props: GlassLensProps) {
   const motionOff = useAtomValue(motionOffAtom)
   return <Lens {...props} disabled={motionOff || props.disabled} />
@@ -27,12 +20,6 @@ export function GlassCounter(props: GlassCounterProps) {
   const motionOff = useAtomValue(motionOffAtom)
   if (!motionOff) return <Counter {...props} />
   return <span className={props.className}>{new Intl.NumberFormat(props.locales, props.format).format(props.value)}</span>
-}
-
-export function GlassBadge(props: GlassBadgeProps) {
-  const motionOff = useAtomValue(motionOffAtom)
-  if (!motionOff) return <Badge {...props} />
-  return <span className={`inline-flex items-center justify-center rounded-full ${props.className ?? ''}`}>{props.children}</span>
 }
 
 export function GlassButton(props: Omit<GlassButtonProps, 'tint' | 'pull' | 'tempo'>) {

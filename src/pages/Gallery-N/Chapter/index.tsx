@@ -1,5 +1,4 @@
 import { useChapterStats } from '../hooks/useChapterStats'
-import { GlassCard } from '@/components/liquid-glass'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
 import { useEffect, useRef } from 'react'
 import IconCheck from '~icons/tabler/check'
@@ -26,7 +25,7 @@ export default function Chapter({
   }, [checked])
 
   return (
-    <GlassCard live={isVisible} className="study-card min-w-0">
+    <div className="study-inset min-w-0">
       <button
         type="button"
         ref={ref}
@@ -41,6 +40,6 @@ export default function Chapter({
           {chapterStatus ? (chapterStatus.exerciseCount > 0 ? '练习 ' + chapterStatus.exerciseCount + ' 次' : '未练习') : '加载中…'}
         </span>
       </button>
-    </GlassCard>
+    </div>
   )
 }

@@ -155,7 +155,7 @@ export default function Setting() {
                     view === 'release' ? 'max-w-lg' : 'h-[min(40rem,calc(100dvh-24px))] max-w-3xl',
                   )}
                 >
-                  <GlassCard {...overlayGlass} live className="study-card flex min-h-0 flex-auto flex-col">
+                  <GlassCard {...overlayGlass} className="study-card flex min-h-0 flex-auto flex-col">
                     <div className="flex shrink-0 items-center justify-between gap-3 border-b border-gray-100 px-4 py-3 dark:border-gray-700 sm:px-6">
                       <Dialog.Title
                         ref={titleRef}

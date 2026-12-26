@@ -2,7 +2,6 @@ import Layout from '../../components/Layout'
 import ezbdc from '@/assets/friendlinks/ezbdc.jpg'
 import kk from '@/assets/friendlinks/kk.jpg'
 import web_worker from '@/assets/friendlinks/web-worker.png'
-import { GlassCard } from '@/components/liquid-glass'
 import type React from 'react'
 
 export const FriendLinks: React.FC = () => {
@@ -35,7 +34,7 @@ export const FriendLinks: React.FC = () => {
           <div className="mt-5 text-center text-lg font-bold dark:text-gray-50">友情链接</div>
           <div className="links flex w-full flex-col items-center gap-y-8 py-5">
             {links.map((link) => (
-              <GlassCard live key={link.href} className="study-card w-full">
+              <div key={link.href} className="study-surface w-full">
                 <a
                   title={link.title}
                   href={link.href}
@@ -51,7 +50,7 @@ export const FriendLinks: React.FC = () => {
                     <div className="text-xs text-gray-500">{link.description}</div>
                   </div>
                 </a>
-              </GlassCard>
+              </div>
             ))}
           </div>
         </div>

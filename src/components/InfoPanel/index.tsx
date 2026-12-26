@@ -43,7 +43,7 @@ const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, icon: 
               leaveTo="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
             >
               <Dialog.Panel className="relative transform text-left transition-all sm:my-8 sm:w-full sm:max-w-lg">
-                <GlassCard {...overlayGlass} live className="study-card">
+                <GlassCard {...overlayGlass} className="study-card">
                   <div className="px-4 pb-4 pt-5 sm:p-6 sm:pb-4">
                     <div className="sm:flex sm:items-start">
                       <div

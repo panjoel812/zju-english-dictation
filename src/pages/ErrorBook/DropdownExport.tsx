@@ -1,5 +1,4 @@
 import type { groupedWordRecords } from './type'
-import { GlassCard, GlassLayer, overlayGlass } from '@/components/liquid-glass'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -104,13 +103,12 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
     <div className="z-10 justify-self-end">
       <DropdownMenu.Root>
         <DropdownMenu.Trigger asChild>
-          <button type="button" data-glass-host="" className="study-button study-primary" disabled={isExporting}>
-            <GlassLayer material="tinted" />
+          <button type="button" className="study-button study-primary" disabled={isExporting}>
             {isExporting ? '导出中...' : '导出'}
           </button>
         </DropdownMenu.Trigger>
         <DropdownMenu.Content className="mt-1 outline-none">
-          <GlassCard {...overlayGlass} live className="study-card p-2">
+          <div className="rounded-3xl bg-white p-2 shadow-lg dark:bg-slate-800">
             <DropdownMenu.Item
               className="cursor-pointer rounded-full px-4 py-2 hover:bg-blue-400/10 focus:bg-blue-400/20 focus:outline-none"
               onClick={() => handleExport('xlsx')}
@@ -125,7 +123,7 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
             >
               .csv
             </DropdownMenu.Item>
-          </GlassCard>
+          </div>
         </DropdownMenu.Content>
       </DropdownMenu.Root>
     </div>

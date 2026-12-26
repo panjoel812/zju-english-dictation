@@ -5,7 +5,7 @@ import { useWordStats } from './hooks/useWordStats'
 import Header from '@/components/Header'
 import Layout from '@/components/Layout'
 import ThemeToggle from '@/components/ThemeToggle'
-import { GlassButton, GlassCard, GlassCounter, GlassTabs } from '@/components/liquid-glass'
+import { GlassButton, GlassCounter, GlassTabs } from '@/components/liquid-glass'
 import { isOpenDarkModeAtom } from '@/store'
 import dayjs from 'dayjs'
 import { useSetAtom } from 'jotai'
@@ -76,22 +76,22 @@ export default function Analysis() {
         ) : (
           exerciseRecord.length > 0 && (
             <div className="grid min-w-0 gap-6 md:grid-cols-2">
-              <GlassCard live className="study-card min-w-0 p-5 sm:p-8 md:col-span-2">
+              <div className="study-surface min-w-0 p-5 sm:p-8 md:col-span-2">
                 <HeatmapCharts title="过去一年练习次数" data={exerciseRecord} />
-              </GlassCard>
-              <GlassCard live className="study-card min-w-0 p-5 sm:p-8 md:col-span-2">
+              </div>
+              <div className="study-surface min-w-0 p-5 sm:p-8 md:col-span-2">
                 <HeatmapCharts title="过去一年每日练习词数" data={wordRecord} unit="词" />
-              </GlassCard>
-              <GlassCard live className="study-card h-80 min-w-0 p-5">
+              </div>
+              <div className="study-surface h-80 min-w-0 p-5">
                 <LineCharts title="过去一年输入速度" name="WPM" data={wpmRecord} />
-              </GlassCard>
-              <GlassCard live className="study-card h-80 min-w-0 p-5">
+              </div>
+              <div className="study-surface h-80 min-w-0 p-5">
                 <LineCharts title="过去一年正确率" name="正确率(%)" data={accuracyRecord} suffix="%" />
-              </GlassCard>
+              </div>
               {wrongTimeRecord.length > 0 && (
-                <GlassCard live className="study-card h-80 min-w-0 p-5 md:col-span-2">
+                <div className="study-surface h-80 min-w-0 p-5 md:col-span-2">
                   <KeyboardWithBarCharts title="按键错误次数排行" name="错误次数" data={wrongTimeRecord} />
-                </GlassCard>
+                </div>
               )}
             </div>
           )

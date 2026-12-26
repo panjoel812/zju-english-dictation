@@ -1,7 +1,6 @@
 import { QuizLayout } from './QuizLayout'
 import { modes, useProgress, useUnits } from './questions'
 import type { QuizMode } from './questions'
-import { GlassCard } from '@/components/liquid-glass'
 import { Link } from 'react-router-dom'
 import IconArrowRight from '~icons/tabler/arrow-right'
 import IconListCheck from '~icons/tabler/list-check'
@@ -15,7 +14,7 @@ function PracticeLink({ mode }: { mode: QuizMode }) {
   const done = questions.filter(({ id }) => responses[id]).length
   const isVocabulary = mode === 'vocabulary'
   return (
-    <GlassCard live className="study-card min-w-0">
+    <div className="study-surface min-w-0">
       <Link to={path} className="study-tile flex min-w-0 items-center gap-3 rounded-[inherit] p-4 sm:gap-6 sm:p-8">
         <span className="study-accent grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-blue-50 text-2xl dark:bg-slate-700 sm:h-16 sm:w-16 sm:text-3xl">
           {isVocabulary ? <IconListCheck aria-hidden="true" /> : <IconPencil aria-hidden="true" />}
@@ -40,7 +39,7 @@ function PracticeLink({ mode }: { mode: QuizMode }) {
           <IconArrowRight />
         </span>
       </Link>
-    </GlassCard>
+    </div>
   )
 }
 

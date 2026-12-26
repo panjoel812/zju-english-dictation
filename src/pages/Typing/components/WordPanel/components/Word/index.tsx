@@ -9,7 +9,6 @@ import { initialWordState } from './type'
 import type { WordState } from './type'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
-import { GlassCard, overlayGlass } from '@/components/liquid-glass'
 import { EXPLICIT_SPACE } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
@@ -486,10 +485,10 @@ export default function WordComponent({
             {isAnswerPeekOpen ? '收起答案' : '查看答案'}
           </button>
           {isAnswerPeekOpen && (
-            <GlassCard {...overlayGlass} live id={answerPeekId} role="status" className="study-card w-full max-w-lg px-4 py-3 text-center">
+            <div id={answerPeekId} role="status" className="study-inset w-full max-w-lg px-4 py-3 text-center">
               <p className="break-words font-mono text-xl text-indigo-600 dark:text-indigo-300">{word.name}</p>
               <p className="mt-1 break-words text-sm leading-relaxed text-gray-600 dark:text-gray-300">{word.trans.join('；')}</p>
-            </GlassCard>
+            </div>
           )}
         </div>
       )}

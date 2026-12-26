@@ -13,7 +13,6 @@ import { useWordList } from './hooks/useWordList'
 import { TypingContext, TypingStateActionType, initialState, typingReducer } from './store'
 import Header from '@/components/Header'
 import Tooltip from '@/components/Tooltip'
-import { GlassLayer } from '@/components/liquid-glass'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import {
@@ -169,11 +168,9 @@ const App: React.FC = () => {
                   <button
                     type="button"
                     aria-label="跳过该词"
-                    data-glass-host=""
                     className={`study-button ${state.isShowSkip ? 'bg-orange-700 text-white' : 'study-secondary'}`}
                     onClick={skipWord}
                   >
-                    <GlassLayer material="tinted" />
                     跳过
                   </button>
                 </Tooltip>

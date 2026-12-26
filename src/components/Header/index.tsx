@@ -5,7 +5,7 @@ import { NavLink } from 'react-router-dom'
 
 const Header: React.FC<PropsWithChildren<{ actions?: ReactNode }>> = ({ children, actions }) => (
   <header className="study-header relative z-30 mx-auto w-full max-w-[1440px] px-3 py-3 sm:px-6 sm:py-5 lg:px-10 lg:py-6">
-    <GlassCard live className="study-card study-bar">
+    <GlassCard className="study-card study-bar">
       <NavLink className="study-brand" to="/">
         <svg
           aria-hidden="true"

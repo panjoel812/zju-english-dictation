@@ -217,7 +217,7 @@ export default function PracticeGuide({ ready }: { ready: boolean }) {
           {showQuiz && highlight && (
             <Link aria-hidden="true" tabIndex={-1} to="/quiz" onClick={finish} className="fixed rounded-full" style={highlight} />
           )}
-          <GlassCard {...overlayGlass} live className="study-card">
+          <GlassCard {...overlayGlass} className="study-card">
             {showQuiz ? (
               <QuizIntro titleRef={titleRef} dismiss={finish} continueGuide={step === null ? undefined : closeQuizIntro} />
             ) : showMotionHint ? (
